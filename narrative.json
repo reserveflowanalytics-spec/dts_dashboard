@@ -1,102 +1,96 @@
 {
-  "dominant": "AI / Tech",
-  "total_headlines": 57,
-  "fetched_at": "2026-11-28T22:01:09.839775+00:00",
+  "dominant": "No clear dominant narrative",
+  "total_headlines": 54,
+  "fetched_at": "2026-11-29T22:01:16.098102+00:00",
   "topics": [
     {
       "topic": "AI / Tech",
-      "count": 12,
-      "pct": 21.1,
-      "sources": "CNBC(7), MarketWatch(3), FT(1), Bloomberg(1)",
+      "count": 8,
+      "pct": 14.8,
+      "sources": "CNBC(3), MarketWatch(2), FT(2), Bloomberg(1)",
       "sample_headlines": [
         "AI data center boom strains construction labor across the U.S.",
-        "AI shopping agents are having a moment, but Amazon and a growing number of sites threaten to stunt their growth",
-        "Jensen Huang's return did little to ease AI jitters. We used the weakness to buy",
-        "Chinese chip stocks notch biggest ever one-day gains as Beijing signals broader market support",
-        "The Tech Download: Will Jensen Huang\u2019s return be the spark the shaky AI market needs?"
+        "AI is tackling one of healthcare\u2019s least glamorous problems: The staff rota",
+        "Why Friday's market rally, which even lifted Nvidia, looks like a turning point",
+        "I hate that Jensen Huang is back at Nvidia, but I love what it\u2019s done for my 401(k). Am I a hypocrite?",
+        "Salesforce earnings will give a status check on how software stocks are coping with AI turmoil"
       ]
     },
     {
       "topic": "Iran / Middle East conflict",
-      "count": 8,
-      "pct": 14.0,
-      "sources": "CNBC(4), FT(3), Bloomberg(1)",
+      "count": 7,
+      "pct": 13.0,
+      "sources": "Bloomberg(3), MarketWatch(2), CNBC(1), FT(1)",
       "sample_headlines": [
-        "The Iran war could shatter rising expectations of surplus oil supply in coming months",
-        "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls",
-        "Two Italians killed in Kuwait drone attack; Trump says Iran war ends \u2018whenever I want it\u2019",
-        "German software firm SAP is reportedly cutting at least 10,000 jobs in AI push",
-        "Iran hitting same ships twice to deter traffic from Strait of Hormuz"
-      ]
-    },
-    {
-      "topic": "Equities / Market moves",
-      "count": 6,
-      "pct": 10.5,
-      "sources": "CNBC(3), MarketWatch(2), Bloomberg(1)",
-      "sample_headlines": [
-        "The S&P 500 is in a correction. Bear markets and recessions don't always follow",
-        "SpaceX shares jump over 4% amid tech rally and after Musk says he will expand on Trump Account share donations",
-        "The Tech Download: Will Jensen Huang\u2019s return be the spark the shaky AI market needs?",
-        "A 66-year-old nurse is facing down retirement with just $500 saved. Who\u2019s to blame?",
-        "Clearing out my parents\u2019 house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?"
-      ]
-    },
-    {
-      "topic": "Fed / Rates / Inflation",
-      "count": 3,
-      "pct": 5.3,
-      "sources": "CNBC(2), Bloomberg(1)",
-      "sample_headlines": [
-        "Inflation has shoppers hunting for value. That bodes well for Black Friday",
-        "AI shopping agents are having a moment, but Amazon and a growing number of sites threaten to stunt their growth",
-        "Busiest Weekend For Holiday Shopping"
-      ]
-    },
-    {
-      "topic": "Fiscal / Government spending",
-      "count": 3,
-      "pct": 5.3,
-      "sources": "CNBC(2), MarketWatch(1)",
-      "sample_headlines": [
-        "Budget airline Norse Atlantic files for bankruptcy in Europe after failing to secure funding",
-        "EU leaders fail to break $1.7 trillion budget deadlock as political pressure mounts",
-        "What\u2019s the most tax-efficient way to donate to charity?"
+        "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
+        "My friends play \u2018credit-card roulette\u2019 to see who pays for dinner \u2014 but one \u2018winner\u2019 still Venmoed me afterward. Should I say something?",
+        "Salesforce earnings will give a status check on how software stocks are coping with AI turmoil",
+        "No breakthrough in Israel unity government talks",
+        "Israel to Allow First Foreign Peacekeepers to Deploy in Gaza"
       ]
     },
     {
       "topic": "Oil / Energy",
-      "count": 2,
-      "pct": 3.5,
-      "sources": "CNBC(2)",
+      "count": 5,
+      "pct": 9.3,
+      "sources": "Bloomberg(3), CNBC(1), MarketWatch(1)",
       "sample_headlines": [
-        "The Iran war could shatter rising expectations of surplus oil supply in coming months",
-        "Africa\u2019s richest man is taking his mega-refinery public in a blockbuster IPO"
+        "Africa\u2019s richest man is taking his mega-refinery public in a blockbuster IPO",
+        "Salesforce earnings will give a status check on how software stocks are coping with AI turmoil",
+        "IEA Head Says Rosebank Isn\u2019t a \u2018Gamechanger\u2019 for UK Energy",
+        "OPEC+ to Keep Quotas Flat With Audit Fight Rumbling On",
+        "Niger Dispute With Chinese Oil Firms Escalates Over Payments"
       ]
     },
     {
-      "topic": "Recession / Slowdown",
-      "count": 2,
-      "pct": 3.5,
-      "sources": "CNBC(2)",
+      "topic": "Equities / Market moves",
+      "count": 5,
+      "pct": 9.3,
+      "sources": "MarketWatch(2), Bloomberg(2), CNBC(1)",
       "sample_headlines": [
-        "The S&P 500 is in a correction. Bear markets and recessions don't always follow",
-        "Trump demands probe into 'record setting error' after third-quarter GDP data gets massive revision higher"
+        "Why Friday's market rally, which even lifted Nvidia, looks like a turning point",
+        "A 66-year-old nurse is facing down retirement with just $500 saved. Who\u2019s to blame?",
+        "Clearing out my parents\u2019 house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
+        "Brazil\u2019s Wall Street Revels in Getting Its Banker on the Inside",
+        "Entertainment Giants Double Down on Scale"
+      ]
+    },
+    {
+      "topic": "Fed / Rates / Inflation",
+      "count": 4,
+      "pct": 7.4,
+      "sources": "MarketWatch(2), CNBC(1), Bloomberg(1)",
+      "sample_headlines": [
+        "How to limit kids\u2019 smartphone use at home\u2014and raise happier, more successful children, from a psychiatrist",
+        "A stock-market bottom could be forming \u2014 but the Fed remains a wild card",
+        "How to spot online shopping scams like \u2018bogus boutiques\u2019 and AI-generated product images",
+        "Bond Traders Look to Jobs Data for Clues on Fed\u2019s Rate-Hike Path"
       ]
     },
     {
       "topic": "China",
-      "count": 1,
-      "pct": 1.8,
-      "sources": "CNBC(1)",
+      "count": 3,
+      "pct": 5.6,
+      "sources": "Bloomberg(3)",
       "sample_headlines": [
-        "Chinese chip stocks notch biggest ever one-day gains as Beijing signals broader market support"
+        "Louis Vuitton Said to Plan China CEO Change as Sales Weaken",
+        "Niger Dispute With Chinese Oil Firms Escalates Over Payments",
+        "China\u2019s Military Conducts Patrols Near Scarborough Shoal"
+      ]
+    },
+    {
+      "topic": "Trade / Tariffs",
+      "count": 1,
+      "pct": 1.9,
+      "sources": "FT(1)",
+      "sample_headlines": [
+        "Switzerland votes to ease strict arms export laws"
       ]
     },
     {
       "topic": "Crypto",
       "count": 1,
-      "pct": 1.8,
+      "pct": 1.9,
       "sources": "CNBC(1)",
       "sample_headlines": [
         "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%"
