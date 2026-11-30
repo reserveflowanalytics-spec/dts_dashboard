@@ -1,99 +1,107 @@
 {
-  "dominant": "No clear dominant narrative",
-  "total_headlines": 54,
-  "fetched_at": "2026-11-29T22:01:16.098102+00:00",
+  "dominant": "AI / Tech",
+  "total_headlines": 69,
+  "fetched_at": "2026-11-30T22:01:45.756520+00:00",
   "topics": [
     {
       "topic": "AI / Tech",
-      "count": 8,
-      "pct": 14.8,
-      "sources": "CNBC(3), MarketWatch(2), FT(2), Bloomberg(1)",
+      "count": 12,
+      "pct": 17.4,
+      "sources": "CNBC(4), FT(3), Bloomberg(3), MarketWatch(2)",
       "sample_headlines": [
-        "AI data center boom strains construction labor across the U.S.",
-        "AI is tackling one of healthcare\u2019s least glamorous problems: The staff rota",
-        "Why Friday's market rally, which even lifted Nvidia, looks like a turning point",
-        "I hate that Jensen Huang is back at Nvidia, but I love what it\u2019s done for my 401(k). Am I a hypocrite?",
-        "Salesforce earnings will give a status check on how software stocks are coping with AI turmoil"
-      ]
-    },
-    {
-      "topic": "Iran / Middle East conflict",
-      "count": 7,
-      "pct": 13.0,
-      "sources": "Bloomberg(3), MarketWatch(2), CNBC(1), FT(1)",
-      "sample_headlines": [
-        "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
-        "My friends play \u2018credit-card roulette\u2019 to see who pays for dinner \u2014 but one \u2018winner\u2019 still Venmoed me afterward. Should I say something?",
-        "Salesforce earnings will give a status check on how software stocks are coping with AI turmoil",
-        "No breakthrough in Israel unity government talks",
-        "Israel to Allow First Foreign Peacekeepers to Deploy in Gaza"
+        "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs",
+        "The U.S. shut a chip loophole. Could China\u2019s AI momentum stall?",
+        "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
+        "Nvidia-backed Sakana AI CEO says foundation models are among history\u2019s fastest-depreciating assets",
+        "Has AI cracked digital encryption? Cybersecurity stocks are soaring, but the situation isn\u2019t so clear."
       ]
     },
     {
       "topic": "Oil / Energy",
-      "count": 5,
-      "pct": 9.3,
-      "sources": "Bloomberg(3), CNBC(1), MarketWatch(1)",
+      "count": 8,
+      "pct": 11.6,
+      "sources": "Bloomberg(5), CNBC(2), MarketWatch(1)",
       "sample_headlines": [
-        "Africa\u2019s richest man is taking his mega-refinery public in a blockbuster IPO",
-        "Salesforce earnings will give a status check on how software stocks are coping with AI turmoil",
-        "IEA Head Says Rosebank Isn\u2019t a \u2018Gamechanger\u2019 for UK Energy",
-        "OPEC+ to Keep Quotas Flat With Audit Fight Rumbling On",
-        "Niger Dispute With Chinese Oil Firms Escalates Over Payments"
+        "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving",
+        "U.S. crude oil posts biggest monthly loss since March 2020",
+        "Bloom Energy\u2019s stock could more than double from here, this analyst says",
+        "Targa Seals $13.3 Billion Deal for Pipeline Operator Kinetik",
+        "Latest Oil Market News and Analysis for Nov. 30"
+      ]
+    },
+    {
+      "topic": "Iran / Middle East conflict",
+      "count": 6,
+      "pct": 8.7,
+      "sources": "CNBC(3), Google News(1), FT(1), Bloomberg(1)",
+      "sample_headlines": [
+        "S\u00e1nchez's defeat puts Spain on course for a rightward shift \u2014 and a reset with Trump",
+        "Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
+        "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
+        "Peter Schiff Says America Made A 'Deal With The Devil' To Avoid Financial Crisis \u2014 Warns US Economy Is 'One Gigantic Bubble' Waiting To Burst - Yahoo Finance",
+        "Saudi Arabia at war"
       ]
     },
     {
       "topic": "Equities / Market moves",
       "count": 5,
-      "pct": 9.3,
-      "sources": "MarketWatch(2), Bloomberg(2), CNBC(1)",
+      "pct": 7.2,
+      "sources": "Bloomberg(3), MarketWatch(2)",
       "sample_headlines": [
-        "Why Friday's market rally, which even lifted Nvidia, looks like a turning point",
-        "A 66-year-old nurse is facing down retirement with just $500 saved. Who\u2019s to blame?",
+        "The S&P 500\u2019s 200-day moving average used to predict bear markets. Not anymore \u2014 here\u2019s what broke it.",
         "Clearing out my parents\u2019 house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
-        "Brazil\u2019s Wall Street Revels in Getting Its Banker on the Inside",
-        "Entertainment Giants Double Down on Scale"
+        "Anthropic Surges 16% as AI Stocks Rebound From November Selloff | Closing Bell",
+        "Stocks Jump as Bulls Buy Tech Companies, Holiday Shopping Surges",
+        "Stocks Get Tech Lift as AI Rally Picks Up Steam: Markets Wrap"
       ]
     },
     {
       "topic": "Fed / Rates / Inflation",
-      "count": 4,
-      "pct": 7.4,
-      "sources": "MarketWatch(2), CNBC(1), Bloomberg(1)",
-      "sample_headlines": [
-        "How to limit kids\u2019 smartphone use at home\u2014and raise happier, more successful children, from a psychiatrist",
-        "A stock-market bottom could be forming \u2014 but the Fed remains a wild card",
-        "How to spot online shopping scams like \u2018bogus boutiques\u2019 and AI-generated product images",
-        "Bond Traders Look to Jobs Data for Clues on Fed\u2019s Rate-Hike Path"
-      ]
-    },
-    {
-      "topic": "China",
       "count": 3,
-      "pct": 5.6,
-      "sources": "Bloomberg(3)",
+      "pct": 4.3,
+      "sources": "Bloomberg(2), CNBC(1)",
       "sample_headlines": [
-        "Louis Vuitton Said to Plan China CEO Change as Sales Weaken",
-        "Niger Dispute With Chinese Oil Firms Escalates Over Payments",
-        "China\u2019s Military Conducts Patrols Near Scarborough Shoal"
+        "India\u2019s economy expands 7.9%, making room for a central bank rate hike",
+        "Treasuries Fall as Traders Anticipate Jobs Data, Fed Meeting",
+        "Stocks Jump as Bulls Buy Tech Companies, Holiday Shopping Surges"
       ]
     },
     {
       "topic": "Trade / Tariffs",
-      "count": 1,
-      "pct": 1.9,
-      "sources": "FT(1)",
+      "count": 2,
+      "pct": 2.9,
+      "sources": "CNBC(1), FT(1)",
       "sample_headlines": [
-        "Switzerland votes to ease strict arms export laws"
+        "Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties",
+        "Nvidia launches new measures to better comply with US export controls"
+      ]
+    },
+    {
+      "topic": "China",
+      "count": 2,
+      "pct": 2.9,
+      "sources": "CNBC(2)",
+      "sample_headlines": [
+        "The U.S. shut a chip loophole. Could China\u2019s AI momentum stall?",
+        "North Korea\u2019s Kim Jong Un to visit China at Xi\u2019s invitation, state media report"
       ]
     },
     {
       "topic": "Crypto",
       "count": 1,
-      "pct": 1.9,
+      "pct": 1.4,
       "sources": "CNBC(1)",
       "sample_headlines": [
-        "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%"
+        "Trump-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing"
+      ]
+    },
+    {
+      "topic": "Fiscal / Government spending",
+      "count": 1,
+      "pct": 1.4,
+      "sources": "MarketWatch(1)",
+      "sample_headlines": [
+        "This new $1,000 tax break is another great reason to donate on Giving Tuesday \u2014 and beyond"
       ]
     }
   ]
