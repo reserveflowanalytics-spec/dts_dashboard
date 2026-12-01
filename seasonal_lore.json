@@ -2,7 +2,7 @@
  "data": {
   "source": "Yahoo Finance ^GSPC daily closes",
   "first": "1950-01-03",
-  "last": "2026-11-27"
+  "last": "2026-11-30"
  },
  "santa": {
   "all": {
@@ -270,16 +270,16 @@
   "january": {
    "year": 2026,
    "pct": 1.37,
-   "rest_so_far_pct": 5.17,
-   "through": "2026-11-27"
+   "rest_so_far_pct": 5.85,
+   "through": "2026-11-30"
   },
   "cycle": {
    "year": 2026,
    "cycle": 2,
    "name": "Midterm",
-   "through": "2026-11-27",
-   "ytd_pct": 6.6,
-   "above_low_pct": 15.03,
+   "through": "2026-11-30",
+   "ytd_pct": 7.29,
+   "above_low_pct": 15.78,
    "next": {
     "year": 2027,
     "cycle": 3,
