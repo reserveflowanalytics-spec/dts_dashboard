@@ -1,108 +1,86 @@
 {
   "dominant": "AI / Tech",
   "total_headlines": 71,
-  "fetched_at": "2026-12-01T22:01:41.732537+00:00",
+  "fetched_at": "2026-12-02T22:01:30.566902+00:00",
   "topics": [
     {
       "topic": "AI / Tech",
-      "count": 15,
-      "pct": 21.1,
-      "sources": "CNBC(6), MarketWatch(4), Bloomberg(3), FT(2)",
+      "count": 18,
+      "pct": 25.4,
+      "sources": "CNBC(9), Bloomberg(4), MarketWatch(3), FT(2)",
       "sample_headlines": [
-        "Amazon releases open-weight AI model as potential China crackdown looms",
-        "Nvidia\u2019s Jensen Huang says he didn\u2019t believe Alice Huang was a Chinese spy",
-        "SpaceX, CoreWeave tap structured deals as AI financing shifts beyond bonds",
-        "It's a new era for Nvidia as Jensen Huang testifies during the chipmaker's splashy conference",
-        "Nvidia develops GPU system for space that will launch next year with SpaceX"
-      ]
-    },
-    {
-      "topic": "Equities / Market moves",
-      "count": 8,
-      "pct": 11.3,
-      "sources": "CNBC(4), Bloomberg(2), MarketWatch(1), FT(1)",
-      "sample_headlines": [
-        "Amazon releases open-weight AI model as potential China crackdown looms",
-        "Trump\u2019s immigration crackdown is slowing the economy and shrinking the population, report says",
-        "FAA head links 'bad' router installation, faulty cable to nationwide flight halt last month",
-        "S&P 500 bear market, AI defeats inflation? A fund manager's most 'outrageous' 2027 predictions",
-        "Corporate insiders are buying the dip again \u2014 and that\u2019s a good sign for the stock market"
-      ]
-    },
-    {
-      "topic": "Oil / Energy",
-      "count": 5,
-      "pct": 7.0,
-      "sources": "MarketWatch(2), Bloomberg(2), FT(1)",
-      "sample_headlines": [
-        "Bloom Energy\u2019s stock is surging as investors cheer a possible SpaceX deal",
-        "A permitting-reform bill for energy projects is poised to become law \u2014 and generate higher costs for AI data centers",
-        "US poised for sweeping overhaul of energy infrastructure development",
-        "Latest Oil Market News and Analysis for Dec. 1",
-        "SpaceX Data Center Project Risks Straining Bloom Energy\u2019s Output"
-      ]
-    },
-    {
-      "topic": "Fed / Rates / Inflation",
-      "count": 4,
-      "pct": 5.6,
-      "sources": "CNBC(2), Bloomberg(2)",
-      "sample_headlines": [
-        "Black Friday and Cyber Monday spending stays strong despite inflation",
-        "S&P 500 bear market, AI defeats inflation? A fund manager's most 'outrageous' 2027 predictions",
-        "Gold Slips as Strong US Jobs Data Bolsters Fed Rate-Hike Bets",
-        "US 10-Year Yield Tops 5% as Wagers on Fed Rate Hikes Mount"
-      ]
-    },
-    {
-      "topic": "China",
-      "count": 4,
-      "pct": 5.6,
-      "sources": "CNBC(3), FT(1)",
-      "sample_headlines": [
-        "Amazon releases open-weight AI model as potential China crackdown looms",
-        "Nvidia\u2019s Jensen Huang says he didn\u2019t believe Alice Huang was a Chinese spy",
-        "North Korea\u2019s Kim Jong Un holds talks with China\u2019s Xi in historic state visit",
-        "Huang says he did not give sensitive information to suspected Chinese spy"
-      ]
-    },
-    {
-      "topic": "Crypto",
-      "count": 4,
-      "pct": 5.6,
-      "sources": "CNBC(2), Bloomberg(2)",
-      "sample_headlines": [
-        "Crypto may have grown up, but the Trump token crash shows a Wild West flavor remains",
-        "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat",
-        "Two Trump-Linked Crypto Firms Soar After Restructuring Deal",
-        "Brazil Police Probe Former Economy Minister Guedes in Crypto Case"
+        "Warren, Wyden question whether Nvidia changed accounting practices to hide suspect chip sales",
+        "Huang jokes about his ouster on stage from GTC DC: \u2018I missed Nvidia for like two weeks\u2019",
+        "NSA urges faster encryption upgrades as AI discovery raises security risks",
+        "Amazon's Twitch CEO plans to leave livestreaming site after nearly four years",
+        "Lutnick will sit for \u2018transcribed interview\u2019 about Nvidia before Senate banking on Dec. 17"
       ]
     },
     {
       "topic": "Iran / Middle East conflict",
-      "count": 1,
-      "pct": 1.4,
-      "sources": "CNBC(1)",
+      "count": 12,
+      "pct": 16.9,
+      "sources": "CNBC(5), MarketWatch(4), FT(2), Bloomberg(1)",
       "sample_headlines": [
-        "BAAJA permitting bill speeds towards Trump's desk after crucial House vote"
+        "Warren, Wyden question whether Nvidia changed accounting practices to hide suspect chip sales",
+        "LeBron James and other sports superstars remember the lessons Warren Buffett taught them",
+        "Warren Buffett\u2019s wisdom will long outlive him: \u2018You\u2019ll always get back more than you give away\u2019",
+        "Rubio warns Ukraine war \u2018metastasizing\u2019 across Europe as Russia\u2019s neighbors tighten borders",
+        "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade"
       ]
     },
     {
-      "topic": "Trade / Tariffs",
-      "count": 1,
-      "pct": 1.4,
-      "sources": "FT(1)",
+      "topic": "Equities / Market moves",
+      "count": 7,
+      "pct": 9.9,
+      "sources": "CNBC(3), MarketWatch(2), FT(1), Bloomberg(1)",
       "sample_headlines": [
-        "Trump is making his tariff wall impossible to dismantle"
+        "Macy's stock drops 15% as guidance underwhelms Wall Street",
+        "Trump\u2019s immigration crackdown is slowing the economy and shrinking the population, report says",
+        "Mortgage refinance demand plunges 13%, even as rates briefly fall back",
+        "Salesforce\u2019s stock sinks as earnings stoke Wall Street\u2019s fears about AI growth",
+        "Sandisk\u2019s stock may be \u2018underestimated\u2019 even after this year\u2019s big rally"
+      ]
+    },
+    {
+      "topic": "Oil / Energy",
+      "count": 3,
+      "pct": 4.2,
+      "sources": "CNBC(3)",
+      "sample_headlines": [
+        "Trump administration signals it will stop blocking renewable energy after Congress passes permitting reform",
+        "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
+        "House passes BAAJA permitting bill sought by energy, tech sectors"
       ]
     },
     {
       "topic": "Fiscal / Government spending",
+      "count": 3,
+      "pct": 4.2,
+      "sources": "MarketWatch(2), Bloomberg(1)",
+      "sample_headlines": [
+        "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+        "Tesla, Google and Amazon are duking it out with robotaxis on the streets of Miami",
+        "Colombia Seeks Tax Increases to Avoid \u2018Unprecedented\u2019 Crisis"
+      ]
+    },
+    {
+      "topic": "Fed / Rates / Inflation",
+      "count": 2,
+      "pct": 2.8,
+      "sources": "Bloomberg(2)",
+      "sample_headlines": [
+        "It Takes A Globe To Do An IPO: Grippi",
+        "Expect Pause In New Data Center Builds: Grippi"
+      ]
+    },
+    {
+      "topic": "China",
       "count": 1,
       "pct": 1.4,
       "sources": "CNBC(1)",
       "sample_headlines": [
-        "This charitable tax break could be a 'lost deduction' for 2026, advisor says \u2014 how to claim it"
+        "Jensen Huang accused of \u2018willful blindness\u2019 by lawmaker as another says he admitted Nvidia chips were smuggled to China"
       ]
     }
   ]

@@ -24,6 +24,17 @@
           "backtest_median_miss_bn": 26.8
         }
       ]
+    },
+    "2026-12": {
+      "mts_deficit_bn": null,
+      "entries": [
+        {
+          "dts_date": "2026-12-01",
+          "estimate_bn": 159.3,
+          "miss_bn": null,
+          "backtest_median_miss_bn": null
+        }
+      ]
     }
   }
 }
