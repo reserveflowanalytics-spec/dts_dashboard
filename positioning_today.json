@@ -1,16 +1,16 @@
 {
-  "as_of": "2026-12-02",
-  "computed_at": "2026-12-03T22:01:43Z",
+  "as_of": "2026-12-03",
+  "computed_at": "2026-12-04T22:01:39Z",
   "bias": "BULLISH",
   "conviction": "technicals only",
-  "bias_reason": "SPX 7,401 above SMA20 7,375; long since 2026-12-01; fiscal regime Neutral does not agree (reported, not acted on).",
-  "action": "Long since 2026-12-01 (7,404). Stop 7,204, trailing 200 points below the 7,404 highest close. The stop is the only exit; closes below SMA20 (7,375) do not exit.",
-  "stop": 7204.2,
+  "bias_reason": "SPX 7,406 above SMA20 7,361; long since 2026-12-01; fiscal regime Neutral does not agree (reported, not acted on).",
+  "action": "Long since 2026-12-01 (7,404). Stop 7,206, trailing 200 points below the 7,406 highest close. The stop is the only exit; closes below SMA20 (7,361) do not exit.",
+  "stop": 7205.98,
   "signals": {
     "fiscal_regime": "Neutral",
     "tech_regime": "bullish",
-    "tech_close": 7401.26,
-    "tech_sma20": 7374.96,
+    "tech_close": 7405.98,
+    "tech_sma20": 7360.83,
     "rs_conviction_level": "low",
     "rs_conviction_label": "Low \u2014 only 0/11 pairs aligned, mixed signals",
     "rs_aligned_pairs": "0/11",
@@ -20,5 +20,5 @@
   "overweight_pairs": [],
   "underweight_pairs": [],
   "watch_upgrade": "Fiscal regime turns Supportive -> VERY BULLISH (label only)",
-  "watch_downgrade": "Close at or below the 7,204 stop -> exit, flat"
+  "watch_downgrade": "Close at or below the 7,206 stop -> exit, flat"
 }

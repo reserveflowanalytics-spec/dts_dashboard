@@ -1,79 +1,105 @@
 {
   "dominant": "AI / Tech",
   "total_headlines": 70,
-  "fetched_at": "2026-12-03T22:01:28.355514+00:00",
+  "fetched_at": "2026-12-04T22:01:23.923331+00:00",
   "topics": [
     {
       "topic": "AI / Tech",
       "count": 18,
       "pct": 25.7,
-      "sources": "CNBC(9), MarketWatch(4), Bloomberg(3), FT(2)",
+      "sources": "CNBC(8), Bloomberg(4), MarketWatch(3), FT(3)",
       "sample_headlines": [
-        "Jensen Huang hearing takeaways: Nvidia CEO's interrogation shows probe ramping up",
-        "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
-        "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
-        "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
-        "Amazon buys 120 satellite launches with Bezos\u2019 Blue Origin amid rocket capacity crunch"
-      ]
-    },
-    {
-      "topic": "Iran / Middle East conflict",
-      "count": 13,
-      "pct": 18.6,
-      "sources": "CNBC(6), MarketWatch(4), FT(2), Bloomberg(1)",
-      "sample_headlines": [
-        "Trump says he received phone call from Warsh ahead of Fed meeting",
-        "What will happen to Warren Buffett\u2019s $158 billion fortune?",
-        "Cyber stocks soar on new AI fears. How we view the moves in CrowdStrike and Palo Alto",
-        "'Do not ignore this\u2019: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
-        "Apple was one of Warren Buffett's best investments. Here's what made it special"
+        "Nvidia says quarterly earnings filing will be delayed",
+        "OpenAI tells employees it must \u2018lean into the pressures\u2019 of being public company",
+        "Business leaders warn AI boom could be leaving Black Americans behind",
+        "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
+        "AI stocks slide on OpenAI growth jitters. Plus, the latest on Salesforce"
       ]
     },
     {
       "topic": "Equities / Market moves",
-      "count": 9,
-      "pct": 12.9,
-      "sources": "Bloomberg(4), CNBC(2), FT(2), MarketWatch(1)",
+      "count": 12,
+      "pct": 17.1,
+      "sources": "Bloomberg(6), CNBC(3), FT(2), MarketWatch(1)",
       "sample_headlines": [
-        "AI shopping agents surge in popularity, but Black Friday sales were largely a dud",
-        "Victoria\u2019s Secret to wind down operations of Adore Me brand",
-        "Nvidia\u2019s Jensen Huang is battling to defend his stewardship over the AI ecosystem. And here\u2019s how exposed the S&P 500 really is.",
-        "The unlikely policemen of Wall Street\u2019s new money machine",
-        "French government bonds rally on Lisnard polling surge"
-      ]
-    },
-    {
-      "topic": "Crypto",
-      "count": 7,
-      "pct": 10.0,
-      "sources": "CNBC(5), MarketWatch(1), Bloomberg(1)",
-      "sample_headlines": [
-        "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
-        "Bitcoin drops 12% as quantum security worries grow",
-        "Major crypto political donors lend Trump Media $450 million to help repay debt",
-        "Michael Saylor\u2019s Strategy plummets as security scare sends bitcoin far below company's purchase levels",
-        "Gold jumps almost 3% as bitcoin slides on latest encryption panic"
+        "Carl Icahn's stock tumbles nearly 20% on report creditors seeking action",
+        "Potential government shutdown could derail holiday travel",
+        "Bitcoin sell-off tests Trump Media\u2019s new $200 million loan",
+        "Kazakh billionaire and chess chief hit with SEC fraud charges. His company\u2019s Nasdaq-listed stock is plunging.",
+        "Bitcoin plunges below $50,000 on fears AI could crack its security"
       ]
     },
     {
       "topic": "Fed / Rates / Inflation",
-      "count": 3,
-      "pct": 4.3,
-      "sources": "CNBC(2), Bloomberg(1)",
+      "count": 7,
+      "pct": 10.0,
+      "sources": "CNBC(3), Bloomberg(2), MarketWatch(1), FT(1)",
       "sample_headlines": [
-        "Trump says he received phone call from Warsh ahead of Fed meeting",
-        "AI shopping agents surge in popularity, but Black Friday sales were largely a dud",
-        "Kalshi Delays CPI Futures Launch as It Seeks More Institutions"
+        "10-year Treasury yield slides after unexpected November decline in jobs",
+        "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
+        "Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
+        "Treasury yields are falling Friday, but don\u2019t blame the ugly jobs report",
+        "Damien Bertrand, the luxury veteran stepping up at Louis Vuitton"
+      ]
+    },
+    {
+      "topic": "Iran / Middle East conflict",
+      "count": 5,
+      "pct": 7.1,
+      "sources": "CNBC(3), MarketWatch(1), FT(1)",
+      "sample_headlines": [
+        "Business leaders warn AI boom could be leaving Black Americans behind",
+        "Warren Buffett said buying his home was one of his best investments\u2014but not because of how much money it made him",
+        "Schwab, Fidelity tax-aware long-short account changes push some wealthy clients toward rivals",
+        "Oracle shares sink toward their worst year since 2001 as debt fears mount",
+        "The meaning of Warren Buffett"
+      ]
+    },
+    {
+      "topic": "Crypto",
+      "count": 5,
+      "pct": 7.1,
+      "sources": "CNBC(3), FT(1), Bloomberg(1)",
+      "sample_headlines": [
+        "Bitcoin faces a race against time to prepare for quantum threat",
+        "How cryptography guards what matters most: Visualization",
+        "Bitcoin sell-off tests Trump Media\u2019s new $200 million loan",
+        "Bitcoin plunges below $50,000 on fears AI could crack its security",
+        "Bitcoin Tumbles Below $48,000 on AI-Driven Encryption Fears"
+      ]
+    },
+    {
+      "topic": "Fiscal / Government spending",
+      "count": 4,
+      "pct": 5.7,
+      "sources": "CNBC(3), MarketWatch(1)",
+      "sample_headlines": [
+        "10-year Treasury yield slides after unexpected November decline in jobs",
+        "Potential government shutdown could derail holiday travel",
+        "Schwab, Fidelity tax-aware long-short account changes push some wealthy clients toward rivals",
+        "Treasury yields are falling Friday, but don\u2019t blame the ugly jobs report"
       ]
     },
     {
       "topic": "Oil / Energy",
-      "count": 2,
-      "pct": 2.9,
-      "sources": "CNBC(1), Bloomberg(1)",
+      "count": 3,
+      "pct": 4.3,
+      "sources": "Bloomberg(2), CNBC(1)",
       "sample_headlines": [
-        "Trump signs permit reform law to speed energy projects, streamline environmental reviews",
-        "Latest Oil Market News and Analysis for Dec. 3"
+        "Brian Sullivan: Why oil could fall to $60 a barrel next year",
+        "Trump Loses Bid to Sell Seized Oil Tanker in Sanctions Blow",
+        "Hedge Funds Add Bullish Oil Bets at Fastest Pace in Four Months"
+      ]
+    },
+    {
+      "topic": "China",
+      "count": 3,
+      "pct": 4.3,
+      "sources": "CNBC(1), FT(1), Bloomberg(1)",
+      "sample_headlines": [
+        "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is \u2018too cozy\u2019 with China",
+        "Anthropic and OpenAI systems vulnerable to Chinese state hackers",
+        "US to Allow Chinese Critical Minerals Despite Trump Ban"
       ]
     },
     {
@@ -82,16 +108,7 @@
       "pct": 1.4,
       "sources": "Bloomberg(1)",
       "sample_headlines": [
-        "Nvidia Faces Bipartisan Scrutiny Over China Chip Exports as Jensen Huang Testifies | Closing Bell"
-      ]
-    },
-    {
-      "topic": "China",
-      "count": 1,
-      "pct": 1.4,
-      "sources": "Bloomberg(1)",
-      "sample_headlines": [
-        "Nvidia Faces Bipartisan Scrutiny Over China Chip Exports as Jensen Huang Testifies | Closing Bell"
+        "Trump Loses Bid to Sell Seized Oil Tanker in Sanctions Blow"
       ]
     }
   ]

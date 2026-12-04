@@ -1,12 +1,12 @@
 {
-  "computed_at": "2026-12-03T22:01:40Z",
-  "total_signals": 523,
-  "scored_signals": 518,
+  "computed_at": "2026-12-04T22:01:36Z",
+  "total_signals": 524,
+  "scored_signals": 519,
   "summary": {
-    "total_signals": 523,
+    "total_signals": 524,
     "date_range": {
       "first": "2024-10-30",
-      "last": "2026-12-02"
+      "last": "2026-12-03"
     },
     "regime_performance": {
       "Supportive": {
@@ -17,11 +17,11 @@
           "total": 40,
           "rate": 57.5
         },
-        "avg_spx_10d": 1.673,
+        "avg_spx_10d": 1.659,
         "hit_rate_10d": {
-          "hits": 22,
-          "total": 37,
-          "rate": 59.5
+          "hits": 23,
+          "total": 38,
+          "rate": 60.5
         },
         "avg_spx_20d": 1.824,
         "hit_rate_20d": {
@@ -31,7 +31,7 @@
         }
       },
       "Neutral": {
-        "count": 186,
+        "count": 187,
         "avg_spx_5d": 0.18,
         "hit_rate_5d": {
           "hits": 0,
@@ -44,7 +44,7 @@
           "total": 0,
           "rate": null
         },
-        "avg_spx_20d": 0.518,
+        "avg_spx_20d": 0.495,
         "hit_rate_20d": {
           "hits": 0,
           "total": 0,
@@ -53,11 +53,11 @@
       },
       "Restrictive": {
         "count": 297,
-        "avg_spx_5d": 0.333,
+        "avg_spx_5d": 0.342,
         "hit_rate_5d": {
           "hits": 125,
-          "total": 294,
-          "rate": 42.5
+          "total": 295,
+          "rate": 42.4
         },
         "avg_spx_10d": 0.572,
         "hit_rate_10d": {
@@ -75,7 +75,7 @@
     },
     "tech_regime_performance": {
       "bullish": {
-        "count": 275,
+        "count": 276,
         "avg_spx_5d": 0.299,
         "hit_rate_5d": {
           "hits": 159,
@@ -97,23 +97,23 @@
       },
       "bearish": {
         "count": 158,
-        "avg_spx_5d": 0.511,
+        "avg_spx_5d": 0.528,
         "hit_rate_5d": {
           "hits": 62,
-          "total": 155,
-          "rate": 40.0
+          "total": 156,
+          "rate": 39.7
         },
-        "avg_spx_10d": 0.78,
+        "avg_spx_10d": 0.782,
         "hit_rate_10d": {
           "hits": 64,
-          "total": 150,
-          "rate": 42.7
+          "total": 151,
+          "rate": 42.4
         },
-        "avg_spx_20d": 1.893,
+        "avg_spx_20d": 1.854,
         "hit_rate_20d": {
-          "hits": 47,
-          "total": 141,
-          "rate": 33.3
+          "hits": 48,
+          "total": 142,
+          "rate": 33.8
         }
       }
     },
@@ -140,12 +140,12 @@
         }
       },
       "Restrictive + Bearish": {
-        "count": 94,
-        "avg_spx_5d": 0.626,
+        "count": 95,
+        "avg_spx_5d": 0.652,
         "hit_rate_5d": {
           "hits": 39,
-          "total": 94,
-          "rate": 41.5
+          "total": 95,
+          "rate": 41.1
         },
         "avg_spx_10d": 0.717,
         "hit_rate_10d": {
@@ -168,7 +168,7 @@
           "total": 0,
           "rate": null
         },
-        "avg_spx_10d": 2.794,
+        "avg_spx_10d": 2.706,
         "hit_rate_10d": {
           "hits": 0,
           "total": 0,
@@ -227,13 +227,13 @@
         }
       },
       "sp500_extreme_long": {
-        "count": 48,
+        "count": 49,
         "signal": "Extreme Long",
-        "avg_ret_5d": 1.44,
+        "avg_ret_5d": 1.478,
         "hit_rate_5d": {
           "hits": 12,
-          "total": 43,
-          "rate": 27.9
+          "total": 44,
+          "rate": 27.3
         },
         "avg_ret_10d": 1.031,
         "hit_rate_10d": {
@@ -279,11 +279,11 @@
           "total": 48,
           "rate": 52.1
         },
-        "avg_ret_10d": 0.593,
+        "avg_ret_10d": 0.604,
         "hit_rate_10d": {
           "hits": 21,
-          "total": 47,
-          "rate": 44.7
+          "total": 48,
+          "rate": 43.8
         },
         "avg_ret_20d": 1.787,
         "hit_rate_20d": {
@@ -293,13 +293,13 @@
         }
       },
       "10y_extreme_short": {
-        "count": 48,
+        "count": 49,
         "signal": "Extreme Short",
-        "avg_ret_5d": -1.209,
+        "avg_ret_5d": -0.659,
         "hit_rate_5d": {
           "hits": 19,
-          "total": 43,
-          "rate": 44.2
+          "total": 44,
+          "rate": 43.2
         },
         "avg_ret_10d": -3.205,
         "hit_rate_10d": {
@@ -348,8 +348,8 @@
         "avg_ret_10d": 0.959,
         "hit_rate_10d": {
           "hits": 37,
-          "total": 73,
-          "rate": 50.7
+          "total": 74,
+          "rate": 50.0
         },
         "avg_ret_20d": 0.954,
         "hit_rate_20d": {
@@ -403,7 +403,7 @@
         }
       },
       "2y_extreme_long": {
-        "count": 155,
+        "count": 156,
         "signal": "Extreme Long",
         "avg_ret_5d": 1.523,
         "hit_rate_5d": {
@@ -449,11 +449,11 @@
       "2y_elevated_long": {
         "count": 62,
         "signal": "Elevated Long",
-        "avg_ret_5d": -1.049,
+        "avg_ret_5d": -0.629,
         "hit_rate_5d": {
-          "hits": 20,
-          "total": 61,
-          "rate": 32.8
+          "hits": 21,
+          "total": 62,
+          "rate": 33.9
         },
         "avg_ret_10d": -3.807,
         "hit_rate_10d": {
@@ -461,11 +461,11 @@
           "total": 57,
           "rate": 40.4
         },
-        "avg_ret_20d": -0.36,
+        "avg_ret_20d": 0.137,
         "hit_rate_20d": {
-          "hits": 22,
-          "total": 50,
-          "rate": 44.0
+          "hits": 23,
+          "total": 51,
+          "rate": 45.1
         }
       },
       "usd_extreme_short": {
@@ -543,11 +543,11 @@
           "total": 76,
           "rate": 46.1
         },
-        "avg_ret_10d": 0.061,
+        "avg_ret_10d": -0.078,
         "hit_rate_10d": {
           "hits": 44,
-          "total": 71,
-          "rate": 62.0
+          "total": 72,
+          "rate": 61.1
         },
         "avg_ret_20d": 0.327,
         "hit_rate_20d": {
@@ -646,12 +646,12 @@
         }
       },
       "Restrictive + Crowd Long": {
-        "count": 59,
-        "avg_spx_5d": 0.891,
+        "count": 60,
+        "avg_spx_5d": 0.928,
         "hit_rate_5d": {
           "hits": 21,
-          "total": 59,
-          "rate": 35.6
+          "total": 60,
+          "rate": 35.0
         },
         "avg_spx_10d": 0.633,
         "hit_rate_10d": {
@@ -669,16 +669,16 @@
     },
     "market_map_performance": {
       "equities": {
-        "count": 142,
+        "count": 143,
         "hit_rate_5d": {
           "hits": 75,
-          "total": 142,
-          "rate": 52.8
+          "total": 143,
+          "rate": 52.4
         },
         "hit_rate_10d": {
-          "hits": 73,
-          "total": 137,
-          "rate": 53.3
+          "hits": 74,
+          "total": 138,
+          "rate": 53.6
         },
         "hit_rate_20d": {
           "hits": 50,
@@ -705,21 +705,21 @@
         }
       },
       "front_end": {
-        "count": 182,
+        "count": 183,
         "hit_rate_5d": {
-          "hits": 92,
-          "total": 182,
-          "rate": 50.5
+          "hits": 93,
+          "total": 183,
+          "rate": 50.8
         },
         "hit_rate_10d": {
-          "hits": 99,
-          "total": 177,
-          "rate": 55.9
+          "hits": 100,
+          "total": 178,
+          "rate": 56.2
         },
         "hit_rate_20d": {
-          "hits": 96,
-          "total": 167,
-          "rate": 57.5
+          "hits": 97,
+          "total": 168,
+          "rate": 57.7
         }
       }
     },
@@ -737,7 +737,7 @@
           "vix_median": 15.2
         },
         "mid_vix": {
-          "count": 204,
+          "count": 205,
           "vix_min": 14.2,
           "vix_max": 20.9,
           "vix_median": 17.1
@@ -764,25 +764,25 @@
             "n_20d": 144
           },
           "mid_vix": {
-            "count": 204,
+            "count": 205,
             "spx_up_rate_5d": 62.1,
             "avg_spx_5d": 0.332,
             "n_5d": 203,
             "spx_up_rate_10d": 66.0,
             "avg_spx_10d": 0.486,
             "n_10d": 203,
-            "spx_up_rate_20d": 66.8,
-            "avg_spx_20d": 0.737,
-            "n_20d": 202
+            "spx_up_rate_20d": 66.5,
+            "avg_spx_20d": 0.716,
+            "n_20d": 203
           },
           "high_vix": {
             "count": 173,
-            "spx_up_rate_5d": 60.9,
-            "avg_spx_5d": 0.588,
-            "n_5d": 169,
-            "spx_up_rate_10d": 57.9,
-            "avg_spx_10d": 0.866,
-            "n_10d": 164,
+            "spx_up_rate_5d": 61.2,
+            "avg_spx_5d": 0.602,
+            "n_5d": 170,
+            "spx_up_rate_10d": 58.2,
+            "avg_spx_10d": 0.867,
+            "n_10d": 165,
             "spx_up_rate_20d": 62.8,
             "avg_spx_20d": 1.918,
             "n_20d": 156
@@ -811,7 +811,7 @@
             "avg_spx_20d": 0.461
           },
           "mid_vix": {
-            "count": 135,
+            "count": 136,
             "hit_rate_5d": {
               "hits": 81,
               "total": 134,
@@ -890,26 +890,26 @@
             },
             "avg_spx_10d": 1.092,
             "hit_rate_20d": {
-              "hits": 9,
-              "total": 33,
-              "rate": 27.3
+              "hits": 10,
+              "total": 34,
+              "rate": 29.4
             },
-            "avg_spx_20d": 0.904
+            "avg_spx_20d": 0.769
           },
           "high_vix": {
             "count": 108,
             "hit_rate_5d": {
               "hits": 46,
-              "total": 105,
-              "rate": 43.8
+              "total": 106,
+              "rate": 43.4
             },
-            "avg_spx_5d": 0.335,
+            "avg_spx_5d": 0.362,
             "hit_rate_10d": {
               "hits": 50,
-              "total": 100,
-              "rate": 50.0
+              "total": 101,
+              "rate": 49.5
             },
-            "avg_spx_10d": 0.589,
+            "avg_spx_10d": 0.594,
             "hit_rate_20d": {
               "hits": 34,
               "total": 92,
@@ -984,7 +984,7 @@
           }
         }
       },
-      "total_with_vix": 521
+      "total_with_vix": 522
     }
   },
   "signals": [
@@ -95976,9 +95976,9 @@
           "fwd_10d": 4.8,
           "fwd_10d_date": "2026-11-18",
           "ret_10d": 19.0,
-          "fwd_20d": null,
-          "fwd_20d_date": null,
-          "ret_20d": null
+          "fwd_20d": 4.86,
+          "fwd_20d_date": "2026-12-03",
+          "ret_20d": 25.0
         },
         "ust10y": {
           "base": 4.95,
@@ -95989,9 +95989,9 @@
           "fwd_10d": 5.07,
           "fwd_10d_date": "2026-11-18",
           "ret_10d": 12.0,
-          "fwd_20d": null,
-          "fwd_20d_date": null,
-          "ret_20d": null
+          "fwd_20d": 5.08,
+          "fwd_20d_date": "2026-12-03",
+          "ret_20d": 13.0
         },
         "usd": {
           "base": 121.8084,
@@ -96039,7 +96039,7 @@
         "front_end": {
           "5d": "hit",
           "10d": "hit",
-          "20d": null
+          "20d": "hit"
         },
         "term_premium": {
           "5d": null,
@@ -96061,7 +96061,7 @@
         "2y": {
           "5d": "hit",
           "10d": "hit",
-          "20d": null
+          "20d": "hit"
         },
         "usd": {
           "5d": null,
@@ -96157,9 +96157,9 @@
           "fwd_10d": 7323.63,
           "fwd_10d_date": "2026-11-18",
           "ret_10d": -4.747,
-          "fwd_20d": null,
-          "fwd_20d_date": null,
-          "ret_20d": null
+          "fwd_20d": 7405.98,
+          "fwd_20d_date": "2026-12-03",
+          "ret_20d": -3.676
         },
         "ust2y": {
           "base": 4.58,
@@ -96285,7 +96285,7 @@
       "tech_hits": {
         "5d": "hit",
         "10d": "hit",
-        "20d": null
+        "20d": "hit"
       },
       "fiscal_tech": {
         "5d": {
@@ -96403,9 +96403,9 @@
           "fwd_10d": 28.44,
           "fwd_10d_date": "2026-11-19",
           "ret_10d": 0.26,
-          "fwd_20d": null,
-          "fwd_20d_date": null,
-          "ret_20d": null
+          "fwd_20d": 18.46,
+          "fwd_20d_date": "2026-12-03",
+          "ret_20d": -9.72
         }
       },
       "regime_hits": {
@@ -97900,9 +97900,9 @@
           "fwd_5d": 7182.78,
           "fwd_5d_date": "2026-11-25",
           "ret_5d": -1.923,
-          "fwd_10d": null,
-          "fwd_10d_date": null,
-          "ret_10d": null,
+          "fwd_10d": 7405.98,
+          "fwd_10d_date": "2026-12-03",
+          "ret_10d": 1.124,
           "fwd_20d": null,
           "fwd_20d_date": null,
           "ret_20d": null
@@ -97913,9 +97913,9 @@
           "fwd_5d": 4.61,
           "fwd_5d_date": "2026-11-25",
           "ret_5d": -19.0,
-          "fwd_10d": null,
-          "fwd_10d_date": null,
-          "ret_10d": null,
+          "fwd_10d": 4.86,
+          "fwd_10d_date": "2026-12-03",
+          "ret_10d": 6.0,
           "fwd_20d": null,
           "fwd_20d_date": null,
           "ret_20d": null
@@ -97926,9 +97926,9 @@
           "fwd_5d": 4.85,
           "fwd_5d_date": "2026-11-25",
           "ret_5d": -22.0,
-          "fwd_10d": null,
-          "fwd_10d_date": null,
-          "ret_10d": null,
+          "fwd_10d": 5.08,
+          "fwd_10d_date": "2026-12-03",
+          "ret_10d": 1.0,
           "fwd_20d": null,
           "fwd_20d_date": null,
           "ret_20d": null
@@ -97962,13 +97962,13 @@
       },
       "regime_hits": {
         "5d": "miss",
-        "10d": null,
+        "10d": "hit",
         "20d": null
       },
       "map_hits": {
         "equities": {
           "5d": "miss",
-          "10d": null,
+          "10d": "hit",
           "20d": null
         },
         "usd": {
@@ -97978,7 +97978,7 @@
         },
         "front_end": {
           "5d": "miss",
-          "10d": null,
+          "10d": "hit",
           "20d": null
         },
         "term_premium": {
@@ -97990,12 +97990,12 @@
       "cot_hits": {
         "sp500": {
           "5d": "hit",
-          "10d": null,
+          "10d": "miss",
           "20d": null
         },
         "10y": {
           "5d": "hit",
-          "10d": null,
+          "10d": "miss",
           "20d": null
         },
         "2y": {
@@ -98020,7 +98020,7 @@
           "result": null
         },
         "10d": {
-          "label": null,
+          "label": "Supportive + Crowd Long (no contrarian edge)",
           "result": null
         },
         "20d": {
@@ -98030,7 +98030,7 @@
       },
       "tech_hits": {
         "5d": "hit",
-        "10d": null,
+        "10d": "miss",
         "20d": null
       },
       "fiscal_tech": {
@@ -98039,7 +98039,7 @@
           "result": null
         },
         "10d": {
-          "label": null,
+          "label": "Supportive + Bearish",
           "result": null
         },
         "20d": {
@@ -98146,9 +98146,9 @@
           "fwd_5d": 26.8,
           "fwd_5d_date": "2026-11-26",
           "ret_5d": -1.64,
-          "fwd_10d": null,
-          "fwd_10d_date": null,
-          "ret_10d": null,
+          "fwd_10d": 18.46,
+          "fwd_10d_date": "2026-12-03",
+          "ret_10d": -9.98,
           "fwd_20d": null,
           "fwd_20d_date": null,
           "ret_20d": null
@@ -98204,7 +98204,7 @@
         },
         "vix": {
           "5d": "miss",
-          "10d": null,
+          "10d": "miss",
           "20d": null
         }
       },
@@ -98867,9 +98867,9 @@
         "spx": {
           "base": 7182.78,
           "base_date": "2026-11-25",
-          "fwd_5d": null,
-          "fwd_5d_date": null,
-          "ret_5d": null,
+          "fwd_5d": 7405.98,
+          "fwd_5d_date": "2026-12-03",
+          "ret_5d": 3.107,
           "fwd_10d": null,
           "fwd_10d_date": null,
           "ret_10d": null,
@@ -98880,9 +98880,9 @@
         "ust2y": {
           "base": 4.61,
           "base_date": "2026-11-25",
-          "fwd_5d": null,
-          "fwd_5d_date": null,
-          "ret_5d": null,
+          "fwd_5d": 4.86,
+          "fwd_5d_date": "2026-12-03",
+          "ret_5d": 25.0,
           "fwd_10d": null,
           "fwd_10d_date": null,
           "ret_10d": null,
@@ -98893,9 +98893,9 @@
         "ust10y": {
           "base": 4.85,
           "base_date": "2026-11-25",
-          "fwd_5d": null,
-          "fwd_5d_date": null,
-          "ret_5d": null,
+          "fwd_5d": 5.08,
+          "fwd_5d_date": "2026-12-03",
+          "ret_5d": 23.0,
           "fwd_10d": null,
           "fwd_10d_date": null,
           "ret_10d": null,
@@ -98931,13 +98931,13 @@
         }
       },
       "regime_hits": {
-        "5d": null,
+        "5d": "miss",
         "10d": null,
         "20d": null
       },
       "map_hits": {
         "equities": {
-          "5d": null,
+          "5d": "miss",
           "10d": null,
           "20d": null
         },
@@ -98947,7 +98947,7 @@
           "20d": null
         },
         "front_end": {
-          "5d": null,
+          "5d": "hit",
           "10d": null,
           "20d": null
         },
@@ -98959,17 +98959,17 @@
       },
       "cot_hits": {
         "sp500": {
-          "5d": null,
+          "5d": "miss",
           "10d": null,
           "20d": null
         },
         "10y": {
-          "5d": null,
+          "5d": "miss",
           "10d": null,
           "20d": null
         },
         "2y": {
-          "5d": null,
+          "5d": "hit",
           "10d": null,
           "20d": null
         },
@@ -98986,8 +98986,8 @@
       },
       "combined": {
         "5d": {
-          "label": null,
-          "result": null
+          "label": "Restrictive + Crowd Long (highest conviction short)",
+          "result": "miss"
         },
         "10d": {
           "label": null,
@@ -98999,14 +98999,14 @@
         }
       },
       "tech_hits": {
-        "5d": null,
+        "5d": "miss",
         "10d": null,
         "20d": null
       },
       "fiscal_tech": {
         "5d": {
-          "label": null,
-          "result": null
+          "label": "Restrictive + Bearish",
+          "result": "miss"
         },
         "10d": {
           "label": null,
@@ -99686,6 +99686,197 @@
         "vix": {
           "base": 18.38,
           "base_date": "2026-12-02",
+          "fwd_5d": null,
+          "fwd_5d_date": null,
+          "ret_5d": null,
+          "fwd_10d": null,
+          "fwd_10d_date": null,
+          "ret_10d": null,
+          "fwd_20d": null,
+          "fwd_20d_date": null,
+          "ret_20d": null
+        }
+      },
+      "regime_hits": {
+        "5d": null,
+        "10d": null,
+        "20d": null
+      },
+      "map_hits": {
+        "equities": {
+          "5d": null,
+          "10d": null,
+          "20d": null
+        },
+        "usd": {
+          "5d": null,
+          "10d": null,
+          "20d": null
+        },
+        "front_end": {
+          "5d": null,
+          "10d": null,
+          "20d": null
+        },
+        "term_premium": {
+          "5d": null,
+          "10d": null,
+          "20d": null
+        }
+      },
+      "cot_hits": {
+        "sp500": {
+          "5d": null,
+          "10d": null,
+          "20d": null
+        },
+        "10y": {
+          "5d": null,
+          "10d": null,
+          "20d": null
+        },
+        "2y": {
+          "5d": null,
+          "10d": null,
+          "20d": null
+        },
+        "usd": {
+          "5d": null,
+          "10d": null,
+          "20d": null
+        },
+        "vix": {
+          "5d": null,
+          "10d": null,
+          "20d": null
+        }
+      },
+      "combined": {
+        "5d": {
+          "label": null,
+          "result": null
+        },
+        "10d": {
+          "label": null,
+          "result": null
+        },
+        "20d": {
+          "label": null,
+          "result": null
+        }
+      },
+      "tech_hits": {
+        "5d": null,
+        "10d": null,
+        "20d": null
+      },
+      "fiscal_tech": {
+        "5d": {
+          "label": null,
+          "result": null
+        },
+        "10d": {
+          "label": null,
+          "result": null
+        },
+        "20d": {
+          "label": null,
+          "result": null
+        }
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "logged_at": "2026-12-04T22:01:33Z",
+      "regime": "Neutral",
+      "regime_momentum": "Accelerating",
+      "tga_level": 888.1,
+      "tga_trend": "Drawing",
+      "net_fiscal_injection_5d": 26210.0,
+      "net_fiscal_injection_20d": 15580.0,
+      "market_map_equities": "Neutral bias",
+      "market_map_front_end": "Front-end: Upward pressure",
+      "market_map_term_premium": "Long-end: Duration supply pressure",
+      "market_map_usd": "Softer USD bias",
+      "market_map_credit": "Neutral",
+      "cot_sp500_zscore": 2.0,
+      "cot_10y_zscore": -2.21,
+      "cot_2y_zscore": 1.53,
+      "cot_usd_zscore": null,
+      "cot_vix_zscore": -0.44,
+      "cot_sp500_signal": "Extreme Long",
+      "cot_10y_signal": "Extreme Short",
+      "cot_2y_signal": "Extreme Long",
+      "cot_usd_signal": "No data",
+      "cot_vix_signal": "Neutral",
+      "tech_regime": "bullish",
+      "margin_debt_bn": 1448.4,
+      "margin_mom_pct": -2.14,
+      "margin_trend": "Rising",
+      "margin_net_balance_bn": -1025.2,
+      "margin_z_score": 1.3,
+      "margin_signal": "Elevated Leverage",
+      "composite_score": -9.8,
+      "composite_label": "Conditions are mixed",
+      "etf_overweight": "",
+      "etf_underweight": "",
+      "etf_watchlist": "",
+      "etf_tilt_summary": "Mixed fiscal conditions produce no strong directional tilts. Reserve adds and drains are roughly balanced.",
+      "etf_top_overweight": "",
+      "dominant_narrative": "AI / Tech",
+      "returns": {
+        "spx": {
+          "base": 7405.98,
+          "base_date": "2026-12-03",
+          "fwd_5d": null,
+          "fwd_5d_date": null,
+          "ret_5d": null,
+          "fwd_10d": null,
+          "fwd_10d_date": null,
+          "ret_10d": null,
+          "fwd_20d": null,
+          "fwd_20d_date": null,
+          "ret_20d": null
+        },
+        "ust2y": {
+          "base": 4.86,
+          "base_date": "2026-12-03",
+          "fwd_5d": null,
+          "fwd_5d_date": null,
+          "ret_5d": null,
+          "fwd_10d": null,
+          "fwd_10d_date": null,
+          "ret_10d": null,
+          "fwd_20d": null,
+          "fwd_20d_date": null,
+          "ret_20d": null
+        },
+        "ust10y": {
+          "base": 5.08,
+          "base_date": "2026-12-03",
+          "fwd_5d": null,
+          "fwd_5d_date": null,
+          "ret_5d": null,
+          "fwd_10d": null,
+          "fwd_10d_date": null,
+          "ret_10d": null,
+          "fwd_20d": null,
+          "fwd_20d_date": null,
+          "ret_20d": null
+        },
+        "usd": {
+          "base": null,
+          "base_date": null,
+          "fwd_5d": null,
+          "ret_5d": null,
+          "fwd_10d": null,
+          "ret_10d": null,
+          "fwd_20d": null,
+          "ret_20d": null
+        },
+        "vix": {
+          "base": 18.46,
+          "base_date": "2026-12-03",
           "fwd_5d": null,
           "fwd_5d_date": null,
           "ret_5d": null,
