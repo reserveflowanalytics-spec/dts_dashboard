@@ -1,112 +1,111 @@
 {
-  "dominant": "AI / Tech",
-  "total_headlines": 70,
-  "fetched_at": "2026-12-08T22:01:45.375509+00:00",
+  "dominant": "Fed / Rates / Inflation",
+  "total_headlines": 71,
+  "fetched_at": "2026-12-09T22:01:44.641965+00:00",
   "topics": [
     {
-      "topic": "AI / Tech",
-      "count": 15,
-      "pct": 21.4,
-      "sources": "CNBC(8), FT(3), MarketWatch(2), Bloomberg(2)",
+      "topic": "Fed / Rates / Inflation",
+      "count": 21,
+      "pct": 29.6,
+      "sources": "Bloomberg(9), CNBC(8), MarketWatch(2), FT(2)",
       "sample_headlines": [
-        "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
-        "Anthropic restricts Claude AI models from being used to break cryptography",
-        "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
-        "Amazon testing four-legged delivery robots in Austin",
-        "Amazon signs content creator Kai Cenat to multiyear deal spanning Twitch and Prime Video"
+        "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+        "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
+        "DoubleLine\u2019s Gundlach warns of \u2018classic signs of credit deterioration\u2019 as Fed points to more rate hikes ahead",
+        "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
+        "Fed raises rates: What it means for your credit cards, mortgages, car loans and savings"
       ]
     },
     {
-      "topic": "Fed / Rates / Inflation",
-      "count": 9,
-      "pct": 12.9,
-      "sources": "CNBC(5), MarketWatch(2), Bloomberg(2)",
+      "topic": "AI / Tech",
+      "count": 15,
+      "pct": 21.1,
+      "sources": "CNBC(9), Bloomberg(3), MarketWatch(2), FT(1)",
       "sample_headlines": [
-        "Peterson: Why this could be the last boring Fed meeting",
-        "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
-        "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
-        "Fed survey: After a December hike, inflation worries point to another one by spring",
-        "\u2018Take your 5%\u2019: Why the market may keep moving into bonds through the Fed's next rate hike"
+        "Nvidia files delayed 10-Q report after missing last week\u2019s deadline",
+        "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+        "OpenAI announces ChatGPT interventions to limit potentially harmful situations",
+        "AI chip export controls added to defense bill with days before possible shutdown",
+        "Options Action live trading: Fed, Nvidia 10-Q, Broadcom earnings"
+      ]
+    },
+    {
+      "topic": "Iran / Middle East conflict",
+      "count": 11,
+      "pct": 15.5,
+      "sources": "CNBC(4), FT(3), MarketWatch(2), Bloomberg(2)",
+      "sample_headlines": [
+        "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+        "DoubleLine\u2019s Gundlach warns of \u2018classic signs of credit deterioration\u2019 as Fed points to more rate hikes ahead",
+        "Rubio warns Venezuela opposition against cancelling U.S. oil deals",
+        "Iran orders nationwide shutdown amid flu surge and fuel shortages",
+        "Adobe\u2019s stock falls as weak outlook adds to the software sector\u2019s gloom"
       ]
     },
     {
       "topic": "Equities / Market moves",
       "count": 9,
-      "pct": 12.9,
-      "sources": "CNBC(6), Bloomberg(2), MarketWatch(1)",
+      "pct": 12.7,
+      "sources": "CNBC(5), MarketWatch(2), Bloomberg(2)",
       "sample_headlines": [
-        "Congress scrambles to avoid government shutdown looming days away",
-        "Stocks are in a rocky patch as 2026 winds down. Revamp your bond holdings to boost returns",
-        "White House communications director Steven Cheung to step down",
-        "Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk",
-        "Santoli: S&P 500 heads for just an average return year after Nvidia, Tesla and bitcoin turmoil"
-      ]
-    },
-    {
-      "topic": "Iran / Middle East conflict",
-      "count": 6,
-      "pct": 8.6,
-      "sources": "CNBC(2), FT(2), MarketWatch(1), Bloomberg(1)",
-      "sample_headlines": [
-        "Bessent says 'Iran is in a depression' as U.S. ratchets up economic pressure",
-        "Trafigura to pay $8 billion to 1,400 traders, executives on Iran war windfall",
-        "Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
-        "Germany elects first far-right state premier since second world war",
-        "US diesel prices expected to remain elevated in 2027 as Iran war reverberates"
-      ]
-    },
-    {
-      "topic": "Fiscal / Government spending",
-      "count": 6,
-      "pct": 8.6,
-      "sources": "CNBC(2), Bloomberg(2), MarketWatch(1), FT(1)",
-      "sample_headlines": [
-        "Congress scrambles to avoid government shutdown looming days away",
-        "NYC pied-\u00e0-terre tax: The biggest bills and taxpayers",
-        "Trump failed to stop rising trade deficits \u2014 but there\u2019s a big silver lining for the U.S. economy",
-        "Mamdani proposes $8bn in new taxes on New York City\u2019s wealthiest residents",
-        "Brazilian Assets Slump on Doubts Lula Plan Can Curb Budget Woes"
+        "AI chip export controls added to defense bill with days before possible shutdown",
+        "House advances government shutdown patch, as Senate mulls dueling proposal",
+        "November home sales plunge nearly 15%, even as prices finally fall",
+        "Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000",
+        "Iran orders nationwide shutdown amid flu surge and fuel shortages"
       ]
     },
     {
       "topic": "Oil / Energy",
       "count": 4,
-      "pct": 5.7,
-      "sources": "Bloomberg(3), CNBC(1)",
+      "pct": 5.6,
+      "sources": "FT(2), CNBC(1), Bloomberg(1)",
       "sample_headlines": [
-        "Santoli: S&P 500 heads for just an average return year after Nvidia, Tesla and bitcoin turmoil",
-        "US Invites Oil Traders to Talk Boosting Mideast Energy Flows",
-        "Permitting Reform 'De-Risking' Energy Investments, Says David Slater",
-        "Latest Oil Market News and Analysis for Dec. 8"
+        "Rubio warns Venezuela opposition against cancelling U.S. oil deals",
+        "Apollo chief warns Nvidia turmoil could undermine AI investment boom",
+        "US urges traders and shipowners to send more oil through Strait of Hormuz",
+        "Latest Oil Market News and Analysis for Dec. 9"
       ]
     },
     {
       "topic": "China",
-      "count": 2,
-      "pct": 2.9,
-      "sources": "CNBC(1), MarketWatch(1)",
+      "count": 3,
+      "pct": 4.2,
+      "sources": "CNBC(2), FT(1)",
       "sample_headlines": [
-        "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
-        "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company."
+        "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
+        "House Intel Chair Crawford to press Jensen Huang on Chinese espionage risks",
+        "China shock 2.0 is shaking global trade"
       ]
     },
     {
       "topic": "Crypto",
-      "count": 2,
-      "pct": 2.9,
-      "sources": "CNBC(2)",
+      "count": 3,
+      "pct": 4.2,
+      "sources": "CNBC(2), FT(1)",
       "sample_headlines": [
-        "Anthropic restricts Claude AI models from being used to break cryptography",
-        "Santoli: S&P 500 heads for just an average return year after Nvidia, Tesla and bitcoin turmoil"
+        "Palo Alto CEO calls post-quantum cryptography shift a 'Y2K event' as AI strains cyber teams",
+        "Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000",
+        "Trump media group\u2019s $2.5bn bitcoin bet\u00a0unravels as crypto prices plummet"
       ]
     },
     {
-      "topic": "Recession / Slowdown",
+      "topic": "Trade / Tariffs",
+      "count": 2,
+      "pct": 2.8,
+      "sources": "CNBC(1), Bloomberg(1)",
+      "sample_headlines": [
+        "AI chip export controls added to defense bill with days before possible shutdown",
+        "EU Set to Keep Brazilian Poultry Import Ban After Vote Fails"
+      ]
+    },
+    {
+      "topic": "Fiscal / Government spending",
       "count": 1,
       "pct": 1.4,
-      "sources": "Bloomberg(1)",
+      "sources": "CNBC(1)",
       "sample_headlines": [
-        "Australia in Grip of Stagflation-Like Forces, Testing RBA Policy"
+        "House advances government shutdown patch, as Senate mulls dueling proposal"
       ]
     }
   ]
