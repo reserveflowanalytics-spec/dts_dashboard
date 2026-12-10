@@ -1,102 +1,90 @@
 {
-  "dominant": "Fed / Rates / Inflation",
+  "dominant": "AI / Tech",
   "total_headlines": 71,
-  "fetched_at": "2026-12-10T19:39:59.470843+00:00",
+  "fetched_at": "2026-12-10T22:01:57.190651+00:00",
   "topics": [
     {
-      "topic": "Fed / Rates / Inflation",
-      "count": 16,
-      "pct": 22.5,
-      "sources": "Bloomberg(7), CNBC(4), MarketWatch(3), FT(2)",
+      "topic": "AI / Tech",
+      "count": 20,
+      "pct": 28.2,
+      "sources": "CNBC(8), Bloomberg(6), MarketWatch(5), FT(1)",
       "sample_headlines": [
-        "Trump says Fed Chairman Warsh \u2018doesn\u2019t want to take on the board\u2019",
-        "Here's the inflation breakdown for November 2026 \u2014 in one chart",
-        "Trump wants the world\u2019s lowest interest rates. Here\u2019s how Switzerland is staying at zero",
-        "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
-        "The Iran war is costing American families $2,340 each. The Fed\u2019s rate hikes could make things worse."
+        "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
+        "Nvidia\u2019s China problem: A map through the indictments",
+        "The stock at the center of the AI collapse is cracking. Options traders are pouncing",
+        "Chip export control bills in peril as House fails to advance defense authorization measure",
+        "We're making two buys into Thursday's ugly tape \u2014 an AI name and a self-help story"
       ]
     },
     {
-      "topic": "AI / Tech",
-      "count": 15,
-      "pct": 21.1,
-      "sources": "CNBC(7), Bloomberg(6), MarketWatch(1), FT(1)",
+      "topic": "Fed / Rates / Inflation",
+      "count": 14,
+      "pct": 19.7,
+      "sources": "Bloomberg(7), CNBC(4), MarketWatch(2), FT(1)",
       "sample_headlines": [
-        "Congress tries to squeeze chip export controls through year-end logjam",
-        "Nvidia\u2019s China problem: A map through the indictments",
-        "Sullivan: Four power-related stocks to play the next stage of the AI buildout",
-        "Mamdani-backed Amazon delivery bill faces vote next week, targeting tech giant\u2019s NYC network",
-        "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain"
+        "Here's the inflation breakdown for November 2026 \u2014 in one chart",
+        "Trump says Fed Chairman Warsh \u2018doesn\u2019t want to take on the board\u2019",
+        "Trump wants the world\u2019s lowest interest rates. Here\u2019s how Switzerland is staying at zero",
+        "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
+        "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so."
       ]
     },
     {
       "topic": "Equities / Market moves",
       "count": 11,
       "pct": 15.5,
-      "sources": "Bloomberg(5), CNBC(3), MarketWatch(2), FT(1)",
+      "sources": "Bloomberg(4), CNBC(3), MarketWatch(3), FT(1)",
       "sample_headlines": [
         "Here's the inflation breakdown for November 2026 \u2014 in one chart",
+        "Nasdaq, Cboe accelerate Wall Street\u2019s push into tokenized securities",
         "What bitcoin ETFs are signaling about crypto investor pain tolerance as prices plunge",
-        "Peterson: Kevin Warsh isn't riding to Wall Street's rescue \u2014 or doing Trump any favors",
-        "Caterpillar\u2019s stock weighs down the Dow and shows that AI pressures extend far beyond tech",
-        "Why the bull market is likely to survive the Fed\u2019s latest interest-rate hike"
+        "Has Nvidia reached \u2018peak negativity\u2019? Wall Street is divided as 10-Q lays bare the mounting risks.",
+        "Caterpillar\u2019s stock weighs down the Dow and shows that AI pressures extend far beyond tech"
       ]
     },
     {
       "topic": "Iran / Middle East conflict",
       "count": 8,
       "pct": 11.3,
-      "sources": "CNBC(3), MarketWatch(3), FT(2)",
+      "sources": "FT(5), CNBC(2), Bloomberg(1)",
       "sample_headlines": [
+        "Skydance strikes exclusive partnership with James Cameron\u2019s Lightstorm",
         "Trump says Fed Chairman Warsh \u2018doesn\u2019t want to take on the board\u2019",
-        "Rubio says Zelenskyy \u2018ungrateful\u2019 to Trump, offers grim view of talks to end Russia-Ukraine war",
-        "Peterson: Kevin Warsh isn't riding to Wall Street's rescue \u2014 or doing Trump any favors",
-        "The Iran war is costing American families $2,340 each. The Fed\u2019s rate hikes could make things worse.",
-        "Fed rate hikes are flattening the yield curve again. Could a recession warning be next?"
+        "Gadi Eisenkot wins confidence vote to form new government in Israel",
+        "Who\u2019s who in Israel\u2019s new government",
+        "How the plan to topple Iran\u2019s regime fell apart"
       ]
     },
     {
       "topic": "China",
-      "count": 5,
-      "pct": 7.0,
-      "sources": "CNBC(3), FT(1), Bloomberg(1)",
+      "count": 3,
+      "pct": 4.2,
+      "sources": "CNBC(3)",
       "sample_headlines": [
         "Nvidia\u2019s China problem: A map through the indictments",
-        "Stellantis' Maserati turnaround plan includes Chinese tie-ups, new products and an island in Dubai",
-        "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
-        "Trump says US and China will extend trade truce",
-        "Soybeans Briefly Rise as Trump Says China Will \u2018Buy a Lot More\u2019"
+        "Michigan auto industry under pressure from China, Southern states",
+        "Stellantis' Maserati turnaround plan includes Chinese tie-ups, new products and an island in Dubai"
       ]
     },
     {
       "topic": "Fiscal / Government spending",
       "count": 3,
       "pct": 4.2,
-      "sources": "CNBC(2), MarketWatch(1)",
+      "sources": "CNBC(2), Bloomberg(1)",
       "sample_headlines": [
         "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
         "Wealthy New Yorkers could face a nearly 55% tax rate under Mamdani\u2019s plan",
-        "Over 65? You have 2 years left to convert to a Roth with this tax break."
+        "NYC Rich Bristle at Mamdani, Hochul Wealth Taxes"
       ]
     },
     {
       "topic": "Oil / Energy",
       "count": 2,
       "pct": 2.8,
-      "sources": "Bloomberg(2)",
+      "sources": "FT(1), Bloomberg(1)",
       "sample_headlines": [
-        "Energy Infrastructure\u2019s $100 Trillion Opportunity",
-        "Repsol, Reliance, ONGC Close to Signing Venezuela Oil Deal"
-      ]
-    },
-    {
-      "topic": "Recession / Slowdown",
-      "count": 2,
-      "pct": 2.8,
-      "sources": "CNBC(1), MarketWatch(1)",
-      "sample_headlines": [
-        "Unemployment cyberattacks disrupt state benefits websites. What jobless workers should know",
-        "Fed rate hikes are flattening the yield curve again. Could a recession warning be next?"
+        "Law firms Hogan Lovells and Cahill set to merge as hiring wars roil industry",
+        "Latest Oil Market News and Analysis for Dec. 10"
       ]
     },
     {
@@ -105,18 +93,26 @@
       "pct": 2.8,
       "sources": "CNBC(1), FT(1)",
       "sample_headlines": [
-        "Congress tries to squeeze chip export controls through year-end logjam",
+        "Chip export control bills in peril as House fails to advance defense authorization measure",
         "Why Trump\u2019s targeted tariffs are needed"
       ]
     },
     {
-      "topic": "Crypto",
-      "count": 2,
-      "pct": 2.8,
-      "sources": "CNBC(1), MarketWatch(1)",
+      "topic": "Recession / Slowdown",
+      "count": 1,
+      "pct": 1.4,
+      "sources": "CNBC(1)",
       "sample_headlines": [
-        "What bitcoin ETFs are signaling about crypto investor pain tolerance as prices plunge",
-        "Could you stomach a bitcoin-funded retirement right now?"
+        "Unemployment cyberattacks disrupt state benefits websites. What jobless workers should know"
+      ]
+    },
+    {
+      "topic": "Crypto",
+      "count": 1,
+      "pct": 1.4,
+      "sources": "CNBC(1)",
+      "sample_headlines": [
+        "What bitcoin ETFs are signaling about crypto investor pain tolerance as prices plunge"
       ]
     }
   ]
