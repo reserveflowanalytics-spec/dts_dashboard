@@ -22,19 +22,46 @@
       "claim": "Weak auctions push yields up on the day",
       "rule": "Lower bid-to-cover than the previous 6 auctions goes with a larger rise in yield from the prior close to the auction-day close",
       "verdict": "Supported",
-      "sample": "2009 to 2026, 644 10-, 20- and 30-year auctions",
-      "evidence": "Correlation -0.15 (p=0.0003); weakest tenth of auctions +1.2bp on the day against +0.1bp for the rest.",
+      "sample": "2009 to 2026, 495 10-, 20- and 30-year auctions",
+      "evidence": "Correlation -0.23 (p=0.0001); weakest tenth of auctions +2.4bp on the day against -0.1bp for the rest. Corrected 2026-12-10: inflation-protected (TIPS) auctions share the 10- and 30-year labels and were mixed in; removed, the sample fell from 644 to 495 auctions and the correlation strengthened from -0.15.",
       "script": "scripts/research/auction_demand_test.py",
-      "run_date": "2026-11-28"
+      "run_date": "2026-12-10"
     },
     {
       "claim": "Weak auctions keep pushing yields up",
       "rule": "The same demand surprise predicts the yield change over the next 5 trading days",
       "verdict": "Not supported",
-      "sample": "2009 to 2026, 644 10-, 20- and 30-year auctions",
-      "evidence": "Correlation +0.03 (p=0.47); after the weakest tenth, yields moved -1.1bp over the next week against -0.3bp. Priced within the day.",
+      "sample": "2009 to 2026, 495 10-, 20- and 30-year auctions",
+      "evidence": "Correlation +0.01 (p=0.79); after the weakest tenth, yields moved -2.4bp over the next week against +0.3bp. Priced within the day.",
       "script": "scripts/research/auction_demand_test.py",
-      "run_date": "2026-11-28"
+      "run_date": "2026-12-10"
+    },
+    {
+      "claim": "Yields rise into Treasury auctions",
+      "rule": "The 10-year yield rises over the 5 sessions before a 10-year note auction by more than over random 5-day windows (published effect, Lou, Yan and Zhang 2013, tested after their sample)",
+      "verdict": "Supported",
+      "sample": "Designed on 2009 to 2017 (108 auctions), confirmed once on 2018 to Oct 2026 (108 auctions)",
+      "evidence": "Holdout: +1.9bp above random windows (p=0.048), up 63% of the time against 50%. Marginal: half the effect falls on jobs-report days, which sit in the same week (without them +0.9bp, p=0.20), and the give-back after the auction did not repeat. Small next to a typical 12bp weekly move.",
+      "script": "scripts/research/auction_runup_test.py",
+      "run_date": "2026-12-10"
+    },
+    {
+      "claim": "Scheduled releases make the S&P 500 day bigger than volatility models expect",
+      "rule": "Adding FOMC, CPI and jobs-report day markers to a forecast built from recent daily ranges and the VIX lowers the forecast error on those days (fitted 1997-2014, scored once on 2015-2026)",
+      "verdict": "Supported",
+      "sample": "Designed on 1997 to 2014, confirmed once on 2015 to 2026 (3,002 days, 378 event days)",
+      "evidence": "Event-day forecast error 6.8% lower (Diebold-Mariano p=0.001), no loss on other days. Day range against the benchmark: FOMC 1.32x, jobs report 1.23x, CPI 1.14x, other days 1.07x. Failed in the 2009-2014 design period (CPI then ran 0.98x).",
+      "script": "scripts/research/event_vol_band_test.py",
+      "run_date": "2026-12-10"
+    },
+    {
+      "claim": "Buy the S&P 500 when the VIX spikes",
+      "rule": "After the first VIX close above 30 in 60 sessions, the S&P 500 gains more over the next 20 sessions than over random 20-session windows",
+      "verdict": "Weak",
+      "sample": "Designed on 1990 to 2007 (9 episodes), confirmed once on 2008 to 2026 (13 episodes)",
+      "evidence": "Holdout: +1.7% against +0.8% for random windows (p=0.25), up 77% of the time against 66%. Two of 13 episodes fell about 25% before recovering (September 2008, February 2020). Higher on average, not separable from chance, with a tail no leveraged account survives.",
+      "script": "scripts/research/vix_spike_test.py",
+      "run_date": "2026-12-10"
     },
     {
       "claim": "Record margin debt signals a market top",

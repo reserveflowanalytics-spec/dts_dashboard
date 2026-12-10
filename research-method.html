@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How Claims Are Tested</title>
+<meta name="description" content="How Reserve Flow tests widely repeated market and economic claims: rules fixed in advance, a design period, one confirmation run, every attempt counted.">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=JetBrains+Mono:wght@400;500&display=swap');
+:root{--paper:#faf6ef;--panel:#f5f0e6;--hair:#d8d0c2;--ink:#1c1a17;--sec:#4a453d;--mut:#6b6459;--ox:#8c2332}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#efe9df;font-family:'Source Serif 4',Georgia,serif;color:var(--ink);padding:28px 16px;
+  -webkit-font-smoothing:antialiased}
+.page{max-width:720px;margin:0 auto;background:var(--paper);border:1px solid var(--hair);padding:36px 44px 30px}
+.mono,code{font-family:'JetBrains Mono',monospace;font-size:.88em}
+.mast{border-bottom:2.5px solid var(--ink);padding-bottom:12px;margin-bottom:6px}
+.mast .k{font-size:10px;letter-spacing:2.5px;text-transform:uppercase;color:var(--ox);font-weight:600}
+.mast h1{font-size:26px;margin-top:4px}
+.meta{font-size:11px;color:var(--mut);margin:6px 0 22px}
+h2{font-size:10px;letter-spacing:2.5px;text-transform:uppercase;color:var(--ox);font-weight:600;
+  border-top:1px solid var(--ink);padding-top:8px;margin:26px 0 10px}
+p,li{font-size:13.5px;line-height:1.68;color:#2e2a24}
+p{margin-bottom:10px}
+ol,ul{margin:0 0 10px 20px}
+li{margin-bottom:5px}
+table{width:100%;border-collapse:collapse;font-size:11.5px;margin:6px 0 10px}
+th{text-align:right;font-size:9px;letter-spacing:1px;text-transform:uppercase;color:var(--mut);
+  border-bottom:1px solid var(--ink);padding:4px 6px;font-weight:600}
+td{text-align:right;padding:4px 6px;border-bottom:1px solid var(--hair);font-variant-numeric:tabular-nums}
+th:first-child,td:first-child{text-align:left}
+.box{background:var(--panel);border-left:3px solid var(--ox);padding:9px 13px;margin:8px 0 12px;font-size:13px;line-height:1.6}
+.cap{font-size:11px;font-style:italic;color:var(--mut)}
+a{color:var(--ox)}
+.foot{border-top:2.5px solid var(--ink);margin-top:28px;padding-top:9px;font-size:10px;color:var(--mut);
+  letter-spacing:1px;text-transform:uppercase;display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px}
+@media(max-width:640px){.page{padding:24px 18px}.mast h1{font-size:22px}table{font-size:10.5px}}
+@media print{body{background:#fff;padding:0}.page{border:none;max-width:none;padding:0 6mm}a{color:var(--ink)}}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="mast">
+    <div class="k">Reserve Flow &middot; Methodology note</div>
+    <h1>How claims are tested</h1>
+  </div>
+  <div class="meta">Version 1, 10 December 2026. Applies to every claim in
+    <a href="https://reserveflow.info/">reserveflow.info</a> section III from that date.</div>
+
+  <div class="box"><b>In one paragraph.</b> A result found by trying ideas on a set of data will look good on
+    that data whether or not it is real. So each test is written down before it is run: the rule, the sample,
+    the comparison and the bar it must clear. A test may be adjusted while it is being designed, but only on an
+    earlier stretch of history set aside for that, and every attempt is counted. The verdict comes from one run
+    on later data the design never saw. That run cannot be repeated. Results are published whatever they show.</div>
+
+  <h2>Three periods</h2>
+  <table>
+    <tr><th>Period</th><th>Use</th><th>Looked at</th></tr>
+    <tr><td>Design</td><td>Build the test, try variants listed in advance</td><td>Freely; every run counted</td></tr>
+    <tr><td>Confirmation</td><td>One run of the frozen test; gives the verdict</td><td>Once</td></tr>
+    <tr><td>Forward</td><td>Record from the day after the confirmation period</td><td>As it happens</td></tr>
+  </table>
+  <p>The dates of all three are fixed in the written plan before any data for the test is fetched.</p>
+
+  <h2>What the written plan fixes</h2>
+  <ol>
+    <li><b>The mechanism:</b> who has to act, or what information arrives, and why the effect would last once
+      known. A pattern with no mechanism is not tested.</li>
+    <li><b>The unit:</b> the independent event (an auction, a meeting, a volatility spike), never the day.
+      Overlapping windows count as one observation, because counting them separately overstates the evidence.</li>
+    <li><b>The comparison:</b> what the result would look like by chance, usually the same window drawn at random
+      from the same period many thousands of times.</li>
+    <li><b>The bar:</b> a significance level and a minimum size, so a result that is real but too small to matter
+      reads as such. A control check, where there is one, has its own bar.</li>
+    <li><b>The variants allowed in design,</b> listed by name.</li>
+  </ol>
+  <p>Every run is logged with the time, the variant, the result and a fingerprint (hash) of the written plan as
+    it stood, so a plan edited after the fact shows up in the log. Changes made during design are written into the
+    plan's change log with the reason.</p>
+
+  <h2>Tests run this way</h2>
+  <table>
+    <tr><th>Claim</th><th>Design</th><th>Attempts</th><th>Confirmation, run once</th><th>Verdict</th></tr>
+    <tr><td>Yields rise into Treasury auctions</td><td>2009&ndash;2017</td><td>2</td><td>2018&ndash;Oct 2026, 108 auctions</td><td>Supported, marginal</td></tr>
+    <tr><td>Scheduled releases make the S&amp;P 500 day bigger</td><td>1997&ndash;2014</td><td>1</td><td>2015&ndash;2026, 3,002 days</td><td>Supported</td></tr>
+    <tr><td>Buy the S&amp;P 500 when the VIX spikes</td><td>1990&ndash;2007</td><td>1</td><td>2008&ndash;2026, 13 episodes</td><td>Weak</td></tr>
+  </table>
+  <p class="cap">Claims tested before 10 December 2026 had their rule fixed in advance but were run on the whole
+    sample without a separate confirmation period. Their verdicts stand; the stricter process applies from this
+    date.</p>
+
+  <h2>What a verdict means</h2>
+  <p><b>Supported:</b> cleared every condition in the plan on the confirmation run. <b>Weak:</b> pointed the
+    claimed way but missed a condition, usually significance. <b>Not supported:</b> no effect, or the opposite
+    one. A verdict covers the stated rule and sample only.</p>
+  <p>Many claims are tested, so a few will pass by chance. Each test answers one question once, which limits
+    that; read any single marginal pass with that in mind.</p>
+
+  <h2>Corrections</h2>
+  <p><b>10 December 2026.</b> "Weak auctions push yields up on the day": Treasury's auction data gives
+    inflation-protected (TIPS) auctions the same 10- and 30-year labels as nominal notes and bonds, and they had
+    been included. With them removed the sample fell from 644 to 495 auctions and the result strengthened
+    (correlation from &minus;0.15 to &minus;0.23). The verdict did not change.</p>
+
+  <h2>Citing</h2>
+  <p>Reserve Flow Analytics, "How claims are tested", reserveflow.info, with the claim and its run date.</p>
+  <p>Descriptive research on public data, not investment advice. Questions and corrections:
+    <a href="mailto:reserveflowanalytics@gmail.com">reserveflowanalytics@gmail.com</a>.</p>
+
+  <div class="foot"><span>Sources: FRED, US Treasury, Yahoo Finance, Federal Reserve</span><span>Reserve Flow Analytics</span>
+    <span><a href="https://reserveflow.info/">reserveflow.info</a></span></div>
+</div>
+</body>
+</html>
