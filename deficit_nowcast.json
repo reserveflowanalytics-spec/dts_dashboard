@@ -3,24 +3,24 @@
   "basis": "cash (DTS); non-cash MTS items not visible",
   "months": {
     "2026-11": {
-      "mts_deficit_bn": null,
+      "mts_deficit_bn": 182.6,
       "entries": [
         {
           "dts_date": "2026-11-25",
           "estimate_bn": 174.1,
-          "miss_bn": null,
+          "miss_bn": -8.5,
           "backtest_median_miss_bn": 26.8
         },
         {
           "dts_date": "2026-11-27",
           "estimate_bn": 157.4,
-          "miss_bn": null,
+          "miss_bn": -25.2,
           "backtest_median_miss_bn": 26.8
         },
         {
           "dts_date": "2026-11-30",
           "estimate_bn": 153.8,
-          "miss_bn": null,
+          "miss_bn": -28.8,
           "backtest_median_miss_bn": 26.8
         }
       ]

@@ -1,159 +1,159 @@
 {
-  "latest_release": "2026-10-31",
+  "latest_release": "2026-11-30",
   "last_fy_release": "2026-09-30",
   "definitions": "MTS net outlays by budget function; receipts net of refunds",
   "fytd": [
     {
       "line": "Social Security",
-      "current_bn": 142.7,
-      "prior_bn": 134.1,
-      "change_bn": 8.6,
-      "change_pct": 6.4,
-      "source": "MTS Table 9, 2026-10-31, FYTD columns"
+      "current_bn": 284.8,
+      "prior_bn": 268.1,
+      "change_bn": 16.7,
+      "change_pct": 6.2,
+      "source": "MTS Table 9, 2026-11-30, FYTD columns"
     },
     {
       "line": "Medicare",
-      "current_bn": 170.0,
-      "prior_bn": 150.6,
-      "change_bn": 19.5,
-      "change_pct": 12.9,
-      "source": "MTS Table 9, 2026-10-31, FYTD columns"
+      "current_bn": 201.1,
+      "prior_bn": 175.7,
+      "change_bn": 25.5,
+      "change_pct": 14.5,
+      "source": "MTS Table 9, 2026-11-30, FYTD columns"
     },
     {
       "line": "Health",
-      "current_bn": 93.5,
-      "prior_bn": 88.1,
-      "change_bn": 5.4,
-      "change_pct": 6.2,
-      "source": "MTS Table 9, 2026-10-31, FYTD columns"
+      "current_bn": 173.0,
+      "prior_bn": 169.5,
+      "change_bn": 3.5,
+      "change_pct": 2.1,
+      "source": "MTS Table 9, 2026-11-30, FYTD columns"
     },
     {
       "line": "Net Interest",
-      "current_bn": 103.1,
-      "prior_bn": 90.9,
-      "change_bn": 12.2,
-      "change_pct": 13.4,
-      "source": "MTS Table 9, 2026-10-31, FYTD columns"
+      "current_bn": 210.2,
+      "prior_bn": 178.7,
+      "change_bn": 31.5,
+      "change_pct": 17.6,
+      "source": "MTS Table 9, 2026-11-30, FYTD columns"
     },
     {
       "line": "National Defense",
-      "current_bn": 128.9,
-      "prior_bn": 99.9,
-      "change_bn": 28.9,
-      "change_pct": 29.0,
-      "source": "MTS Table 9, 2026-10-31, FYTD columns"
+      "current_bn": 205.6,
+      "prior_bn": 165.4,
+      "change_bn": 40.2,
+      "change_pct": 24.3,
+      "source": "MTS Table 9, 2026-11-30, FYTD columns"
     },
     {
       "line": "Income Security",
-      "current_bn": 58.5,
-      "prior_bn": 62.2,
-      "change_bn": -3.7,
-      "change_pct": -5.9,
-      "source": "MTS Table 9, 2026-10-31, FYTD columns"
+      "current_bn": 96.7,
+      "prior_bn": 100.5,
+      "change_bn": -3.8,
+      "change_pct": -3.8,
+      "source": "MTS Table 9, 2026-11-30, FYTD columns"
     },
     {
       "line": "Veterans Benefits and Services",
-      "current_bn": 54.3,
-      "prior_bn": 49.7,
-      "change_bn": 4.6,
-      "change_pct": 9.2,
-      "source": "MTS Table 9, 2026-10-31, FYTD columns"
+      "current_bn": 70.9,
+      "prior_bn": 64.0,
+      "change_bn": 7.0,
+      "change_pct": 10.9,
+      "source": "MTS Table 9, 2026-11-30, FYTD columns"
     },
     {
       "line": "Education, Training, Employment, and Social Services",
-      "current_bn": 13.7,
-      "prior_bn": 21.2,
-      "change_bn": -7.5,
-      "change_pct": -35.2,
-      "source": "MTS Table 9, 2026-10-31, FYTD columns"
+      "current_bn": 22.7,
+      "prior_bn": 30.1,
+      "change_bn": -7.4,
+      "change_pct": -24.6,
+      "source": "MTS Table 9, 2026-11-30, FYTD columns"
     },
     {
       "line": "Transportation",
-      "current_bn": 13.0,
-      "prior_bn": 10.9,
-      "change_bn": 2.1,
-      "change_pct": 18.8,
-      "source": "MTS Table 9, 2026-10-31, FYTD columns"
+      "current_bn": 24.5,
+      "prior_bn": 21.5,
+      "change_bn": 3.1,
+      "change_pct": 14.3,
+      "source": "MTS Table 9, 2026-11-30, FYTD columns"
     },
     {
       "line": "Agriculture",
-      "current_bn": 17.6,
-      "prior_bn": 4.8,
-      "change_bn": 12.8,
-      "change_pct": 266.8,
-      "source": "MTS Table 9, 2026-10-31, FYTD columns"
+      "current_bn": 23.1,
+      "prior_bn": 12.4,
+      "change_bn": 10.7,
+      "change_pct": 86.2,
+      "source": "MTS Table 9, 2026-11-30, FYTD columns"
     },
     {
       "line": "Total outlays",
-      "current_bn": 773.0,
-      "prior_bn": 688.7,
-      "change_bn": 84.3,
-      "change_pct": 12.2,
-      "source": "MTS Table 9, 2026-10-31, FYTD columns"
+      "current_bn": 1312.7,
+      "prior_bn": 1198.0,
+      "change_bn": 114.7,
+      "change_pct": 9.6,
+      "source": "MTS Table 9, 2026-11-30, FYTD columns"
     },
     {
       "line": "Individual Income Taxes",
-      "current_bn": 186.4,
-      "prior_bn": 217.0,
-      "change_bn": -30.6,
-      "change_pct": -14.1,
-      "source": "MTS Table 9, 2026-10-31, FYTD columns"
+      "current_bn": 366.0,
+      "prior_bn": 363.9,
+      "change_bn": 2.1,
+      "change_pct": 0.6,
+      "source": "MTS Table 9, 2026-11-30, FYTD columns"
     },
     {
       "line": "Employment and General Retirement",
-      "current_bn": 128.6,
-      "prior_bn": 123.9,
-      "change_bn": 4.8,
+      "current_bn": 268.1,
+      "prior_bn": 258.1,
+      "change_bn": 10.0,
       "change_pct": 3.9,
-      "source": "MTS Table 9, 2026-10-31, FYTD columns"
+      "source": "MTS Table 9, 2026-11-30, FYTD columns"
     },
     {
       "line": "Corporation Income Taxes",
-      "current_bn": 18.0,
-      "prior_bn": 15.1,
-      "change_bn": 3.0,
-      "change_pct": 19.7,
-      "source": "MTS Table 9, 2026-10-31, FYTD columns"
+      "current_bn": 16.7,
+      "prior_bn": 22.2,
+      "change_bn": -5.6,
+      "change_pct": -25.1,
+      "source": "MTS Table 9, 2026-11-30, FYTD columns"
     },
     {
       "line": "Customs Duties",
-      "current_bn": 19.2,
-      "prior_bn": 31.4,
-      "change_bn": -12.1,
-      "change_pct": -38.7,
-      "source": "MTS Table 9, 2026-10-31, FYTD columns"
+      "current_bn": 39.1,
+      "prior_bn": 62.1,
+      "change_bn": -23.0,
+      "change_pct": -37.0,
+      "source": "MTS Table 9, 2026-11-30, FYTD columns"
     },
     {
       "line": "Excise Taxes",
-      "current_bn": 5.9,
-      "prior_bn": 6.0,
-      "change_bn": -0.1,
-      "change_pct": -0.9,
-      "source": "MTS Table 9, 2026-10-31, FYTD columns"
+      "current_bn": 14.5,
+      "prior_bn": 14.4,
+      "change_bn": 0.1,
+      "change_pct": 0.5,
+      "source": "MTS Table 9, 2026-11-30, FYTD columns"
     },
     {
       "line": "Estate and Gift Taxes",
-      "current_bn": 3.8,
-      "prior_bn": 3.7,
-      "change_bn": 0.0,
-      "change_pct": 1.2,
-      "source": "MTS Table 9, 2026-10-31, FYTD columns"
+      "current_bn": 6.1,
+      "prior_bn": 6.7,
+      "change_bn": -0.6,
+      "change_pct": -9.1,
+      "source": "MTS Table 9, 2026-11-30, FYTD columns"
     },
     {
       "line": "Miscellaneous Receipts",
-      "current_bn": 4.1,
-      "prior_bn": 3.5,
-      "change_bn": 0.6,
-      "change_pct": 18.1,
-      "source": "MTS Table 9, 2026-10-31, FYTD columns"
+      "current_bn": 7.5,
+      "prior_bn": 5.4,
+      "change_bn": 2.1,
+      "change_pct": 39.1,
+      "source": "MTS Table 9, 2026-11-30, FYTD columns"
     },
     {
       "line": "Total receipts",
-      "current_bn": 368.9,
-      "prior_bn": 404.4,
-      "change_bn": -35.4,
-      "change_pct": -8.8,
-      "source": "MTS Table 9, 2026-10-31, FYTD columns"
+      "current_bn": 726.0,
+      "prior_bn": 740.4,
+      "change_bn": -14.3,
+      "change_pct": -1.9,
+      "source": "MTS Table 9, 2026-11-30, FYTD columns"
     }
   ],
   "last_fy": [
@@ -313,309 +313,309 @@
   "ttm": [
     {
       "line": "Social Security",
-      "current_bn": 1675.6,
-      "prior_bn": 1589.9,
-      "change_bn": 85.7,
-      "change_pct": 5.4,
-      "source": "MTS Table 9, releases 2025-11-30..2026-10-31 vs 2024-11-30..2025-10-31"
+      "current_bn": 1683.8,
+      "prior_bn": 1599.1,
+      "change_bn": 84.7,
+      "change_pct": 5.3,
+      "source": "MTS Table 9, releases 2025-12-31..2026-11-30 vs 2024-12-31..2025-11-30"
     },
     {
       "line": "Medicare",
-      "current_bn": 1092.1,
-      "prior_bn": 1070.1,
-      "change_bn": 22.0,
-      "change_pct": 2.1,
-      "source": "MTS Table 9, releases 2025-11-30..2026-10-31 vs 2024-11-30..2025-10-31"
+      "current_bn": 1098.1,
+      "prior_bn": 966.5,
+      "change_bn": 131.6,
+      "change_pct": 13.6,
+      "source": "MTS Table 9, releases 2025-12-31..2026-11-30 vs 2024-12-31..2025-11-30"
     },
     {
       "line": "Health",
-      "current_bn": 1031.0,
-      "prior_bn": 982.0,
-      "change_bn": 49.0,
-      "change_pct": 5.0,
-      "source": "MTS Table 9, releases 2025-11-30..2026-10-31 vs 2024-11-30..2025-10-31"
+      "current_bn": 1029.1,
+      "prior_bn": 983.8,
+      "change_bn": 45.2,
+      "change_pct": 4.6,
+      "source": "MTS Table 9, releases 2025-12-31..2026-11-30 vs 2024-12-31..2025-11-30"
     },
     {
       "line": "Net Interest",
-      "current_bn": 1064.0,
-      "prior_bn": 981.2,
-      "change_bn": 82.7,
-      "change_pct": 8.4,
-      "source": "MTS Table 9, releases 2025-11-30..2026-10-31 vs 2024-11-30..2025-10-31"
+      "current_bn": 1083.2,
+      "prior_bn": 989.7,
+      "change_bn": 93.5,
+      "change_pct": 9.5,
+      "source": "MTS Table 9, releases 2025-12-31..2026-11-30 vs 2024-12-31..2025-11-30"
     },
     {
       "line": "National Defense",
-      "current_bn": 994.1,
-      "prior_bn": 913.1,
-      "change_bn": 81.0,
-      "change_pct": 8.9,
-      "source": "MTS Table 9, releases 2025-11-30..2026-10-31 vs 2024-11-30..2025-10-31"
+      "current_bn": 1005.4,
+      "prior_bn": 902.9,
+      "change_bn": 102.5,
+      "change_pct": 11.3,
+      "source": "MTS Table 9, releases 2025-12-31..2026-11-30 vs 2024-12-31..2025-11-30"
     },
     {
       "line": "Income Security",
-      "current_bn": 690.5,
-      "prior_bn": 718.5,
-      "change_bn": -28.0,
-      "change_pct": -3.9,
-      "source": "MTS Table 9, releases 2025-11-30..2026-10-31 vs 2024-11-30..2025-10-31"
+      "current_bn": 690.4,
+      "prior_bn": 693.5,
+      "change_bn": -3.1,
+      "change_pct": -0.4,
+      "source": "MTS Table 9, releases 2025-12-31..2026-11-30 vs 2024-12-31..2025-11-30"
     },
     {
       "line": "Veterans Benefits and Services",
-      "current_bn": 420.8,
-      "prior_bn": 395.9,
-      "change_bn": 24.8,
-      "change_pct": 6.3,
-      "source": "MTS Table 9, releases 2025-11-30..2026-10-31 vs 2024-11-30..2025-10-31"
+      "current_bn": 423.2,
+      "prior_bn": 365.9,
+      "change_bn": 57.3,
+      "change_pct": 15.7,
+      "source": "MTS Table 9, releases 2025-12-31..2026-11-30 vs 2024-12-31..2025-11-30"
     },
     {
       "line": "Education, Training, Employment, and Social Services",
       "current_bn": 100.1,
-      "prior_bn": 64.2,
-      "change_bn": 35.9,
-      "change_pct": 55.8,
-      "source": "MTS Table 9, releases 2025-11-30..2026-10-31 vs 2024-11-30..2025-10-31"
+      "prior_bn": 60.9,
+      "change_bn": 39.3,
+      "change_pct": 64.5,
+      "source": "MTS Table 9, releases 2025-12-31..2026-11-30 vs 2024-12-31..2025-11-30"
     },
     {
       "line": "Transportation",
-      "current_bn": 144.9,
-      "prior_bn": 145.3,
-      "change_bn": -0.4,
-      "change_pct": -0.3,
-      "source": "MTS Table 9, releases 2025-11-30..2026-10-31 vs 2024-11-30..2025-10-31"
+      "current_bn": 145.9,
+      "prior_bn": 144.6,
+      "change_bn": 1.3,
+      "change_pct": 0.9,
+      "source": "MTS Table 9, releases 2025-12-31..2026-11-30 vs 2024-12-31..2025-11-30"
     },
     {
       "line": "Agriculture",
-      "current_bn": 65.4,
-      "prior_bn": 46.3,
-      "change_bn": 19.1,
-      "change_pct": 41.2,
-      "source": "MTS Table 9, releases 2025-11-30..2026-10-31 vs 2024-11-30..2025-10-31"
+      "current_bn": 63.2,
+      "prior_bn": 46.8,
+      "change_bn": 16.5,
+      "change_pct": 35.2,
+      "source": "MTS Table 9, releases 2025-12-31..2026-11-30 vs 2024-12-31..2025-11-30"
     },
     {
       "line": "Total outlays",
-      "current_bn": 7480.0,
-      "prior_bn": 7114.8,
-      "change_bn": 365.2,
-      "change_pct": 5.1,
-      "source": "MTS Table 9, releases 2025-11-30..2026-10-31 vs 2024-11-30..2025-10-31"
+      "current_bn": 7510.4,
+      "prior_bn": 6955.6,
+      "change_bn": 554.8,
+      "change_pct": 8.0,
+      "source": "MTS Table 9, releases 2025-12-31..2026-11-30 vs 2024-12-31..2025-11-30"
     },
     {
       "line": "Individual Income Taxes",
-      "current_bn": 2815.0,
-      "prior_bn": 2705.0,
-      "change_bn": 110.0,
-      "change_pct": 4.1,
-      "source": "MTS Table 9, releases 2025-11-30..2026-10-31 vs 2024-11-30..2025-10-31"
+      "current_bn": 2847.6,
+      "prior_bn": 2713.5,
+      "change_bn": 134.1,
+      "change_pct": 4.9,
+      "source": "MTS Table 9, releases 2025-12-31..2026-11-30 vs 2024-12-31..2025-11-30"
     },
     {
       "line": "Employment and General Retirement",
-      "current_bn": 1759.0,
-      "prior_bn": 1691.1,
-      "change_bn": 68.0,
+      "current_bn": 1764.3,
+      "prior_bn": 1697.1,
+      "change_bn": 67.1,
       "change_pct": 4.0,
-      "source": "MTS Table 9, releases 2025-11-30..2026-10-31 vs 2024-11-30..2025-10-31"
+      "source": "MTS Table 9, releases 2025-12-31..2026-11-30 vs 2024-12-31..2025-11-30"
     },
     {
       "line": "Corporation Income Taxes",
-      "current_bn": 384.4,
-      "prior_bn": 454.3,
-      "change_bn": -69.9,
-      "change_pct": -15.4,
-      "source": "MTS Table 9, releases 2025-11-30..2026-10-31 vs 2024-11-30..2025-10-31"
+      "current_bn": 375.8,
+      "prior_bn": 452.1,
+      "change_bn": -76.3,
+      "change_pct": -16.9,
+      "source": "MTS Table 9, releases 2025-12-31..2026-11-30 vs 2024-12-31..2025-11-30"
     },
     {
       "line": "Customs Duties",
-      "current_bn": 161.1,
-      "prior_bn": 218.9,
-      "change_bn": -57.8,
-      "change_pct": -26.4,
-      "source": "MTS Table 9, releases 2025-11-30..2026-10-31 vs 2024-11-30..2025-10-31"
+      "current_bn": 150.2,
+      "prior_bn": 243.0,
+      "change_bn": -92.7,
+      "change_pct": -38.2,
+      "source": "MTS Table 9, releases 2025-12-31..2026-11-30 vs 2024-12-31..2025-11-30"
     },
     {
       "line": "Excise Taxes",
-      "current_bn": 105.9,
-      "prior_bn": 101.5,
-      "change_bn": 4.5,
-      "change_pct": 4.4,
-      "source": "MTS Table 9, releases 2025-11-30..2026-10-31 vs 2024-11-30..2025-10-31"
+      "current_bn": 106.1,
+      "prior_bn": 100.3,
+      "change_bn": 5.7,
+      "change_pct": 5.7,
+      "source": "MTS Table 9, releases 2025-12-31..2026-11-30 vs 2024-12-31..2025-11-30"
     },
     {
       "line": "Estate and Gift Taxes",
-      "current_bn": 38.8,
-      "prior_bn": 30.4,
-      "change_bn": 8.4,
-      "change_pct": 27.5,
-      "source": "MTS Table 9, releases 2025-11-30..2026-10-31 vs 2024-11-30..2025-10-31"
+      "current_bn": 38.1,
+      "prior_bn": 31.2,
+      "change_bn": 7.0,
+      "change_pct": 22.3,
+      "source": "MTS Table 9, releases 2025-12-31..2026-11-30 vs 2024-12-31..2025-11-30"
     },
     {
       "line": "Miscellaneous Receipts",
-      "current_bn": 47.2,
-      "prior_bn": 48.4,
-      "change_bn": -1.2,
-      "change_pct": -2.5,
-      "source": "MTS Table 9, releases 2025-11-30..2026-10-31 vs 2024-11-30..2025-10-31"
+      "current_bn": 48.6,
+      "prior_bn": 46.3,
+      "change_bn": 2.3,
+      "change_pct": 5.0,
+      "source": "MTS Table 9, releases 2025-12-31..2026-11-30 vs 2024-12-31..2025-11-30"
     },
     {
       "line": "Total receipts",
-      "current_bn": 5367.8,
-      "prior_bn": 5312.2,
-      "change_bn": 55.6,
-      "change_pct": 1.0,
-      "source": "MTS Table 9, releases 2025-11-30..2026-10-31 vs 2024-11-30..2025-10-31"
+      "current_bn": 5388.9,
+      "prior_bn": 5346.5,
+      "change_bn": 42.4,
+      "change_pct": 0.8,
+      "source": "MTS Table 9, releases 2025-12-31..2026-11-30 vs 2024-12-31..2025-11-30"
     }
   ],
   "month": [
     {
       "line": "Social Security",
-      "current_bn": 142.7,
-      "prior_bn": 134.1,
-      "change_bn": 8.6,
-      "change_pct": 6.4,
-      "source": "MTS Table 9, 2026-10-31 vs 2025-10-31"
+      "current_bn": 142.1,
+      "prior_bn": 134.0,
+      "change_bn": 8.2,
+      "change_pct": 6.1,
+      "source": "MTS Table 9, 2026-11-30 vs 2025-11-30"
     },
     {
       "line": "Medicare",
-      "current_bn": 170.0,
-      "prior_bn": 150.6,
-      "change_bn": 19.5,
-      "change_pct": 12.9,
-      "source": "MTS Table 9, 2026-10-31 vs 2025-10-31"
+      "current_bn": 31.1,
+      "prior_bn": 25.1,
+      "change_bn": 6.0,
+      "change_pct": 23.9,
+      "source": "MTS Table 9, 2026-11-30 vs 2025-11-30"
     },
     {
       "line": "Health",
-      "current_bn": 93.5,
-      "prior_bn": 88.1,
-      "change_bn": 5.4,
-      "change_pct": 6.2,
-      "source": "MTS Table 9, 2026-10-31 vs 2025-10-31"
+      "current_bn": 79.5,
+      "prior_bn": 81.4,
+      "change_bn": -1.9,
+      "change_pct": -2.4,
+      "source": "MTS Table 9, 2026-11-30 vs 2025-11-30"
     },
     {
       "line": "Net Interest",
-      "current_bn": 103.1,
-      "prior_bn": 90.9,
-      "change_bn": 12.2,
-      "change_pct": 13.4,
-      "source": "MTS Table 9, 2026-10-31 vs 2025-10-31"
+      "current_bn": 107.1,
+      "prior_bn": 87.9,
+      "change_bn": 19.3,
+      "change_pct": 21.9,
+      "source": "MTS Table 9, 2026-11-30 vs 2025-11-30"
     },
     {
       "line": "National Defense",
-      "current_bn": 128.9,
-      "prior_bn": 99.9,
-      "change_bn": 28.9,
-      "change_pct": 29.0,
-      "source": "MTS Table 9, 2026-10-31 vs 2025-10-31"
+      "current_bn": 76.8,
+      "prior_bn": 65.5,
+      "change_bn": 11.3,
+      "change_pct": 17.2,
+      "source": "MTS Table 9, 2026-11-30 vs 2025-11-30"
     },
     {
       "line": "Income Security",
-      "current_bn": 58.5,
-      "prior_bn": 62.2,
-      "change_bn": -3.7,
-      "change_pct": -5.9,
-      "source": "MTS Table 9, 2026-10-31 vs 2025-10-31"
+      "current_bn": 38.2,
+      "prior_bn": 38.3,
+      "change_bn": -0.1,
+      "change_pct": -0.3,
+      "source": "MTS Table 9, 2026-11-30 vs 2025-11-30"
     },
     {
       "line": "Veterans Benefits and Services",
-      "current_bn": 54.3,
-      "prior_bn": 49.7,
-      "change_bn": 4.6,
-      "change_pct": 9.2,
-      "source": "MTS Table 9, 2026-10-31 vs 2025-10-31"
+      "current_bn": 16.6,
+      "prior_bn": 14.2,
+      "change_bn": 2.4,
+      "change_pct": 16.9,
+      "source": "MTS Table 9, 2026-11-30 vs 2025-11-30"
     },
     {
       "line": "Education, Training, Employment, and Social Services",
-      "current_bn": 13.7,
-      "prior_bn": 21.2,
-      "change_bn": -7.5,
-      "change_pct": -35.2,
-      "source": "MTS Table 9, 2026-10-31 vs 2025-10-31"
+      "current_bn": 9.0,
+      "prior_bn": 9.0,
+      "change_bn": 0.0,
+      "change_pct": 0.4,
+      "source": "MTS Table 9, 2026-11-30 vs 2025-11-30"
     },
     {
       "line": "Transportation",
-      "current_bn": 13.0,
-      "prior_bn": 10.9,
-      "change_bn": 2.1,
-      "change_pct": 18.8,
-      "source": "MTS Table 9, 2026-10-31 vs 2025-10-31"
+      "current_bn": 11.5,
+      "prior_bn": 10.5,
+      "change_bn": 1.0,
+      "change_pct": 9.7,
+      "source": "MTS Table 9, 2026-11-30 vs 2025-11-30"
     },
     {
       "line": "Agriculture",
-      "current_bn": 17.6,
-      "prior_bn": 4.8,
-      "change_bn": 12.8,
-      "change_pct": 266.8,
-      "source": "MTS Table 9, 2026-10-31 vs 2025-10-31"
+      "current_bn": 5.5,
+      "prior_bn": 7.6,
+      "change_bn": -2.1,
+      "change_pct": -28.0,
+      "source": "MTS Table 9, 2026-11-30 vs 2025-11-30"
     },
     {
       "line": "Total outlays",
-      "current_bn": 773.0,
-      "prior_bn": 688.7,
-      "change_bn": 84.3,
-      "change_pct": 12.2,
-      "source": "MTS Table 9, 2026-10-31 vs 2025-10-31"
+      "current_bn": 539.7,
+      "prior_bn": 509.3,
+      "change_bn": 30.4,
+      "change_pct": 6.0,
+      "source": "MTS Table 9, 2026-11-30 vs 2025-11-30"
     },
     {
       "line": "Individual Income Taxes",
-      "current_bn": 186.4,
-      "prior_bn": 217.0,
-      "change_bn": -30.6,
-      "change_pct": -14.1,
-      "source": "MTS Table 9, 2026-10-31 vs 2025-10-31"
+      "current_bn": 179.6,
+      "prior_bn": 147.0,
+      "change_bn": 32.6,
+      "change_pct": 22.2,
+      "source": "MTS Table 9, 2026-11-30 vs 2025-11-30"
     },
     {
       "line": "Employment and General Retirement",
-      "current_bn": 128.6,
-      "prior_bn": 123.9,
-      "change_bn": 4.8,
+      "current_bn": 139.5,
+      "prior_bn": 134.3,
+      "change_bn": 5.2,
       "change_pct": 3.9,
-      "source": "MTS Table 9, 2026-10-31 vs 2025-10-31"
+      "source": "MTS Table 9, 2026-11-30 vs 2025-11-30"
     },
     {
       "line": "Corporation Income Taxes",
-      "current_bn": 18.0,
-      "prior_bn": 15.1,
-      "change_bn": 3.0,
-      "change_pct": 19.7,
-      "source": "MTS Table 9, 2026-10-31 vs 2025-10-31"
+      "current_bn": -1.4,
+      "prior_bn": 7.2,
+      "change_bn": -8.6,
+      "change_pct": -119.4,
+      "source": "MTS Table 9, 2026-11-30 vs 2025-11-30"
     },
     {
       "line": "Customs Duties",
-      "current_bn": 19.2,
-      "prior_bn": 31.4,
-      "change_bn": -12.1,
-      "change_pct": -38.7,
-      "source": "MTS Table 9, 2026-10-31 vs 2025-10-31"
+      "current_bn": 19.9,
+      "prior_bn": 30.8,
+      "change_bn": -10.9,
+      "change_pct": -35.3,
+      "source": "MTS Table 9, 2026-11-30 vs 2025-11-30"
     },
     {
       "line": "Excise Taxes",
-      "current_bn": 5.9,
-      "prior_bn": 6.0,
-      "change_bn": -0.1,
-      "change_pct": -0.9,
-      "source": "MTS Table 9, 2026-10-31 vs 2025-10-31"
+      "current_bn": 8.6,
+      "prior_bn": 8.5,
+      "change_bn": 0.1,
+      "change_pct": 1.6,
+      "source": "MTS Table 9, 2026-11-30 vs 2025-11-30"
     },
     {
       "line": "Estate and Gift Taxes",
-      "current_bn": 3.8,
-      "prior_bn": 3.7,
-      "change_bn": 0.0,
-      "change_pct": 1.2,
-      "source": "MTS Table 9, 2026-10-31 vs 2025-10-31"
+      "current_bn": 2.3,
+      "prior_bn": 3.0,
+      "change_bn": -0.7,
+      "change_pct": -21.8,
+      "source": "MTS Table 9, 2026-11-30 vs 2025-11-30"
     },
     {
       "line": "Miscellaneous Receipts",
-      "current_bn": 4.1,
-      "prior_bn": 3.5,
-      "change_bn": 0.6,
-      "change_pct": 18.1,
-      "source": "MTS Table 9, 2026-10-31 vs 2025-10-31"
+      "current_bn": 3.4,
+      "prior_bn": 1.9,
+      "change_bn": 1.5,
+      "change_pct": 78.2,
+      "source": "MTS Table 9, 2026-11-30 vs 2025-11-30"
     },
     {
       "line": "Total receipts",
-      "current_bn": 368.9,
-      "prior_bn": 404.4,
-      "change_bn": -35.4,
-      "change_pct": -8.8,
-      "source": "MTS Table 9, 2026-10-31 vs 2025-10-31"
+      "current_bn": 357.1,
+      "prior_bn": 336.0,
+      "change_bn": 21.1,
+      "change_pct": 6.3,
+      "source": "MTS Table 9, 2026-11-30 vs 2025-11-30"
     }
   ]
 }

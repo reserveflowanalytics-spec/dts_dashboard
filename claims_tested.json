@@ -89,6 +89,15 @@
       "evidence": "4 of 5 inversions were followed by a recession and 4 of 4 recessions were preceded by one. False alarm: 2022-11. One hit, 2020, was the pandemic. A record, not a significance test.",
       "script": "scripts/research/folklore_market_tests.py",
       "run_date": "2026-11-28"
+    },
+    {
+      "claim": "In a tightening cycle, a long/short trend rule beats holding the Nasdaq",
+      "rule": "Long the Nasdaq 100 when its 50-day average is above the 200-day, short below (earning bill interest), against holding, on days when the Fed's last rate move was a hike",
+      "verdict": "Not supported",
+      "sample": "Designed on 1986 to 2007 (7 tightening spells), confirmed once on 2008 to 2026 (3 spells)",
+      "evidence": "Tightening days, 2008-2026: long/short +7.9% a year against +12.8% for holding; 1986-2007: +4.4% against +15.6%. It beat holding in 2 of 10 spells (1999-2000 and 2022-24). Staying long or in bills (no short) cut the worst fall from 30% to 20% in 2008-2026 at a small cost in return.",
+      "script": "scripts/research/tightening_long_short_test.py",
+      "run_date": "2026-12-10"
     }
   ]
 }
