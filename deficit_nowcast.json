@@ -69,6 +69,12 @@
           "estimate_bn": 175.0,
           "miss_bn": null,
           "backtest_median_miss_bn": 33.8
+        },
+        {
+          "dts_date": "2026-12-10",
+          "estimate_bn": 189.5,
+          "miss_bn": null,
+          "backtest_median_miss_bn": 31.3
         }
       ]
     }

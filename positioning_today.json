@@ -1,30 +1,41 @@
 {
-  "as_of": "2026-12-09",
-  "computed_at": "2026-12-10T22:02:16Z",
-  "bias": "HOLD LONG",
-  "conviction": "below SMA20, stop not hit",
-  "bias_reason": "SPX 7,258 below SMA20 7,322; long since 2026-12-01, stop 7,206 not hit, so the position holds.",
-  "action": "Long since 2026-12-01 (7,404). Stop 7,206, trailing 200 points below the 7,406 highest close. The stop is the only exit; closes below SMA20 (7,322) do not exit.",
-  "stop": 7205.98,
+  "as_of": "2026-12-10",
+  "computed_at": "2026-12-11T22:01:56Z",
+  "bias": "FLAT",
+  "conviction": "n/a",
+  "bias_reason": "SPX 7,047 at or below SMA20 7,294; flat, never short.",
+  "action": "Flat. No shorts. Enters long on a close above SMA20 (7,294).",
+  "stop": null,
   "signals": {
     "fiscal_regime": "Restrictive",
     "tech_regime": "bearish",
-    "tech_close": 7258.07,
-    "tech_sma20": 7322.49,
+    "tech_close": 7046.57,
+    "tech_sma20": 7293.85,
     "rs_conviction_level": "low",
-    "rs_conviction_label": "Low \u2014 only 1/11 pairs aligned, mixed signals",
-    "rs_aligned_pairs": "1/11",
+    "rs_conviction_label": "Low \u2014 only 3/11 pairs aligned, mixed signals",
+    "rs_aligned_pairs": "3/11",
     "tier1_open": true,
     "macro_confluence": "0/3"
   },
-  "overweight_pairs": [],
+  "overweight_pairs": [
+    {
+      "pair": "GLD/SPY",
+      "rationale": "Hard asset vs equity",
+      "roc_20d": 0.01
+    }
+  ],
   "underweight_pairs": [
+    {
+      "pair": "XLI/XLP",
+      "rationale": "Industrials vs staples",
+      "roc_20d": -3.35
+    },
     {
       "pair": "XLY/XLP",
       "rationale": "Consumer discretionary vs staples",
-      "roc_20d": -3.97
+      "roc_20d": -3.86
     }
   ],
-  "watch_upgrade": "Close back above SMA20 -> BULLISH",
-  "watch_downgrade": "Close at or below the 7,206 stop -> exit, flat"
+  "watch_upgrade": "Close above SMA20 -> BULLISH",
+  "watch_downgrade": "n/a (already flat)"
 }
