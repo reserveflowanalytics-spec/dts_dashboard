@@ -1,90 +1,108 @@
 {
-  "dominant": "Equities / Market moves",
-  "total_headlines": 74,
-  "fetched_at": "2026-12-11T22:01:37.729948+00:00",
+  "dominant": "AI / Tech",
+  "total_headlines": 72,
+  "fetched_at": "2026-12-12T22:01:07.255000+00:00",
   "topics": [
     {
-      "topic": "Equities / Market moves",
-      "count": 13,
-      "pct": 17.6,
-      "sources": "Bloomberg(6), FT(3), MarketWatch(2), Google News(2)",
+      "topic": "AI / Tech",
+      "count": 15,
+      "pct": 20.8,
+      "sources": "CNBC(9), Bloomberg(4), FT(2)",
       "sample_headlines": [
-        "Congress looks poised to avert a government shutdown \u2014 but get ready for more budget battles next year",
-        "The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began",
-        "Trump blames Fed for steep stock market sell-off, calls Fed interest rate policy 'insane' - Yahoo Finance",
-        "How the Fed just crushed the stock market - Yahoo Finance",
-        "Oil tumbles to four-month low over Iran peace hopes"
+        "Trump\u2019s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
+        "Amazon\u2019s Fauna wants to build \u2018robots for everyone.\u2019 Its humanoids still have a way to go",
+        "Bill Gates says cyberattacks will be \u2018happening every week\u2019 as AI proliferates",
+        "16-year-old \u2018stayed up all night\u2019 to build an AI side hustle\u2014it brought in $23,000 in one day",
+        "AI financing fears and a hawkish Fed hammer stocks. Here's what we're buying and selling"
       ]
     },
     {
       "topic": "Iran / Middle East conflict",
-      "count": 10,
-      "pct": 13.5,
-      "sources": "CNBC(6), FT(4)",
-      "sample_headlines": [
-        "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
-        "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
-        "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
-        "Trump says Putin agreed to \u2018Holiday Ceasefire\u2019 in war on Ukraine",
-        "Who is Gadi Eisenkot, Israel\u2019s new prime minister?"
-      ]
-    },
-    {
-      "topic": "AI / Tech",
-      "count": 10,
-      "pct": 13.5,
-      "sources": "CNBC(7), Bloomberg(2), MarketWatch(1)",
-      "sample_headlines": [
-        "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
-        "Bill Gates says cyberattacks will be \u2018happening every week\u2019 as AI proliferates",
-        "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups",
-        "Meta soars in a tough week for the market. What's going right there",
-        "Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says"
-      ]
-    },
-    {
-      "topic": "Oil / Energy",
       "count": 9,
-      "pct": 12.2,
-      "sources": "Bloomberg(6), CNBC(2), FT(1)",
+      "pct": 12.5,
+      "sources": "CNBC(6), MarketWatch(1), FT(1), Bloomberg(1)",
       "sample_headlines": [
-        "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
-        "Oil falls 6% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
-        "Oil tumbles to four-month low over Iran peace hopes",
-        "Tech Stocks Drive Wall Street Gains as Oil Tumbles: Markets Wrap",
-        "US Stocks Rally After Thursday\u2019s Rout as Oil Falls, Tech Gains"
+        "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
+        "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
+        "Trump says Putin agreed to \u2018Holiday Ceasefire\u2019 in war on Ukraine",
+        "Forward-deployed engineers: The six-figure AI job companies can\u2019t fill",
+        "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue"
+      ]
+    },
+    {
+      "topic": "Equities / Market moves",
+      "count": 9,
+      "pct": 12.5,
+      "sources": "Bloomberg(4), CNBC(3), Google News(2)",
+      "sample_headlines": [
+        "Senate passes funding bill, averting government shutdown with hours to spare",
+        "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
+        "'Dunesday' tickets for $300? Movie resale listings surge ahead of 'Avengers' and 'Dune' premieres",
+        "Bank stocks are crashing. 8 of America's biggest banks are now in a bear market. - Yahoo Finance",
+        "Trump blames Fed for steep stock market sell-off, calls Fed interest rate policy 'insane' - Yahoo Finance"
       ]
     },
     {
       "topic": "Fed / Rates / Inflation",
-      "count": 9,
-      "pct": 12.2,
-      "sources": "Bloomberg(4), CNBC(2), Google News(2), MarketWatch(1)",
+      "count": 4,
+      "pct": 5.6,
+      "sources": "CNBC(2), MarketWatch(1), Google News(1)",
       "sample_headlines": [
+        "AI financing fears and a hawkish Fed hammer stocks. Here's what we're buying and selling",
         "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
-        "Default risk: Private credit's $107 billion refinancing test looms as interest rates climb",
-        "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
-        "Trump blames Fed for steep stock market sell-off, calls Fed interest rate policy 'insane' - Yahoo Finance",
-        "How the Fed just crushed the stock market - Yahoo Finance"
+        "The Iran war is costing American families $2,340 each. The Fed\u2019s rate hikes could make things worse.",
+        "Trump blames Fed for steep stock market sell-off, calls Fed interest rate policy 'insane' - Yahoo Finance"
+      ]
+    },
+    {
+      "topic": "Oil / Energy",
+      "count": 3,
+      "pct": 4.2,
+      "sources": "CNBC(2), FT(1)",
+      "sample_headlines": [
+        "Europe is betting on homegrown energy startups to power its AI ambitions",
+        "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
+        "Iran expands attacks to throttle Gulf oil exports"
       ]
     },
     {
       "topic": "Fiscal / Government spending",
-      "count": 2,
-      "pct": 2.7,
-      "sources": "MarketWatch(2)",
+      "count": 3,
+      "pct": 4.2,
+      "sources": "MarketWatch(2), CNBC(1)",
       "sample_headlines": [
-        "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
-        "Congress looks poised to avert a government shutdown \u2014 but get ready for more budget battles next year"
+        "Senate passes funding bill, averting government shutdown with hours to spare",
+        "Over 65? You have 2 years left to convert to a Roth with this tax break.",
+        "Is tax-loss harvesting worth it as markets dip? Here\u2019s when this tax play makes sense."
       ]
     },
     {
       "topic": "Trade / Tariffs",
+      "count": 2,
+      "pct": 2.8,
+      "sources": "CNBC(1), FT(1)",
+      "sample_headlines": [
+        "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
+        "Iran expands attacks to throttle Gulf oil exports"
+      ]
+    },
+    {
+      "topic": "China",
+      "count": 2,
+      "pct": 2.8,
+      "sources": "CNBC(1), Bloomberg(1)",
+      "sample_headlines": [
+        "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
+        "China Details Fentanyl-Linked Crackdown Before Xi\u2019s US Visit"
+      ]
+    },
+    {
+      "topic": "Crypto",
       "count": 1,
       "pct": 1.4,
       "sources": "Bloomberg(1)",
       "sample_headlines": [
-        "India's Modi Arrives in Toronto to Seek Canada Trade Deal"
+        "The Bitcoin Faithful Are Losing Their Religion and Cashing Out"
       ]
     }
   ]

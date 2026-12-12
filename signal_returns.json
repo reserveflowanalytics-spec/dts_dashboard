@@ -1,7 +1,7 @@
 {
-  "computed_at": "2026-12-11T22:01:53Z",
+  "computed_at": "2026-12-12T22:01:21Z",
   "total_signals": 529,
-  "scored_signals": 524,
+  "scored_signals": 525,
   "summary": {
     "total_signals": 529,
     "date_range": {
@@ -32,7 +32,7 @@
       },
       "Neutral": {
         "count": 189,
-        "avg_spx_5d": 0.13,
+        "avg_spx_5d": 0.113,
         "hit_rate_5d": {
           "hits": 0,
           "total": 0,
@@ -59,28 +59,28 @@
           "total": 297,
           "rate": 42.8
         },
-        "avg_spx_10d": 0.563,
+        "avg_spx_10d": 0.551,
         "hit_rate_10d": {
-          "hits": 110,
-          "total": 295,
-          "rate": 37.3
+          "hits": 111,
+          "total": 296,
+          "rate": 37.5
         },
-        "avg_spx_20d": 1.196,
+        "avg_spx_20d": 1.168,
         "hit_rate_20d": {
-          "hits": 99,
-          "total": 290,
-          "rate": 34.1
+          "hits": 100,
+          "total": 291,
+          "rate": 34.4
         }
       }
     },
     "tech_regime_performance": {
       "bullish": {
         "count": 277,
-        "avg_spx_5d": 0.264,
+        "avg_spx_5d": 0.252,
         "hit_rate_5d": {
           "hits": 159,
-          "total": 276,
-          "rate": 57.6
+          "total": 277,
+          "rate": 57.4
         },
         "avg_spx_10d": 0.608,
         "hit_rate_10d": {
@@ -103,17 +103,17 @@
           "total": 158,
           "rate": 40.5
         },
-        "avg_spx_10d": 0.792,
+        "avg_spx_10d": 0.766,
         "hit_rate_10d": {
-          "hits": 65,
-          "total": 156,
-          "rate": 41.7
+          "hits": 66,
+          "total": 157,
+          "rate": 42.0
         },
-        "avg_spx_20d": 1.733,
+        "avg_spx_20d": 1.674,
         "hit_rate_20d": {
-          "hits": 52,
-          "total": 146,
-          "rate": 35.6
+          "hits": 53,
+          "total": 147,
+          "rate": 36.1
         }
       }
     },
@@ -147,17 +147,17 @@
           "total": 97,
           "rate": 42.3
         },
-        "avg_spx_10d": 0.686,
+        "avg_spx_10d": 0.646,
         "hit_rate_10d": {
-          "hits": 38,
-          "total": 95,
-          "rate": 40.0
+          "hits": 39,
+          "total": 96,
+          "rate": 40.6
         },
-        "avg_spx_20d": 2.147,
+        "avg_spx_20d": 2.047,
         "hit_rate_20d": {
-          "hits": 26,
-          "total": 90,
-          "rate": 28.9
+          "hits": 27,
+          "total": 91,
+          "rate": 29.7
         }
       },
       "Supportive + Bearish": {
@@ -229,17 +229,17 @@
       "sp500_extreme_long": {
         "count": 54,
         "signal": "Extreme Long",
-        "avg_ret_5d": 1.114,
+        "avg_ret_5d": 1.029,
         "hit_rate_5d": {
-          "hits": 17,
-          "total": 49,
-          "rate": 34.7
+          "hits": 18,
+          "total": 50,
+          "rate": 36.0
         },
-        "avg_ret_10d": 1.036,
+        "avg_ret_10d": 0.943,
         "hit_rate_10d": {
-          "hits": 19,
-          "total": 44,
-          "rate": 43.2
+          "hits": 20,
+          "total": 45,
+          "rate": 44.4
         },
         "avg_ret_20d": 0.793,
         "hit_rate_20d": {
@@ -653,11 +653,11 @@
           "total": 62,
           "rate": 37.1
         },
-        "avg_spx_10d": 0.588,
+        "avg_spx_10d": 0.526,
         "hit_rate_10d": {
-          "hits": 25,
-          "total": 60,
-          "rate": 41.7
+          "hits": 26,
+          "total": 61,
+          "rate": 42.6
         },
         "avg_spx_20d": 1.128,
         "hit_rate_20d": {
@@ -676,14 +676,14 @@
           "rate": 53.1
         },
         "hit_rate_10d": {
-          "hits": 77,
-          "total": 143,
-          "rate": 53.8
+          "hits": 78,
+          "total": 144,
+          "rate": 54.2
         },
         "hit_rate_20d": {
-          "hits": 53,
-          "total": 133,
-          "rate": 39.8
+          "hits": 54,
+          "total": 134,
+          "rate": 40.3
         }
       },
       "usd": {
@@ -777,15 +777,15 @@
           },
           "high_vix": {
             "count": 178,
-            "spx_up_rate_5d": 60.1,
-            "avg_spx_5d": 0.571,
-            "n_5d": 173,
-            "spx_up_rate_10d": 58.8,
-            "avg_spx_10d": 0.873,
-            "n_10d": 170,
-            "spx_up_rate_20d": 61.3,
-            "avg_spx_20d": 1.806,
-            "n_20d": 160
+            "spx_up_rate_5d": 59.8,
+            "avg_spx_5d": 0.549,
+            "n_5d": 174,
+            "spx_up_rate_10d": 58.5,
+            "avg_spx_10d": 0.85,
+            "n_10d": 171,
+            "spx_up_rate_20d": 60.9,
+            "avg_spx_20d": 1.751,
+            "n_20d": 161
           }
         },
         "tech_bullish": {
@@ -835,10 +835,10 @@
             "count": 30,
             "hit_rate_5d": {
               "hits": 24,
-              "total": 29,
-              "rate": 82.8
+              "total": 30,
+              "rate": 80.0
             },
-            "avg_spx_5d": 1.853,
+            "avg_spx_5d": 1.686,
             "hit_rate_10d": {
               "hits": 23,
               "total": 28,
@@ -905,17 +905,17 @@
             },
             "avg_spx_5d": 0.339,
             "hit_rate_10d": {
-              "hits": 51,
-              "total": 106,
-              "rate": 48.1
+              "hits": 52,
+              "total": 107,
+              "rate": 48.6
             },
-            "avg_spx_10d": 0.617,
+            "avg_spx_10d": 0.582,
             "hit_rate_20d": {
-              "hits": 38,
-              "total": 96,
-              "rate": 39.6
+              "hits": 39,
+              "total": 97,
+              "rate": 40.2
             },
-            "avg_spx_20d": 1.99
+            "avg_spx_20d": 1.898
           }
         },
         "cot_crowd_short": {
@@ -97127,9 +97127,9 @@
           "fwd_10d": 7297.49,
           "fwd_10d_date": "2026-11-27",
           "ret_10d": -3.884,
-          "fwd_20d": null,
-          "fwd_20d_date": null,
-          "ret_20d": null
+          "fwd_20d": 7066.17,
+          "fwd_20d_date": "2026-12-11",
+          "ret_20d": -6.931
         },
         "ust2y": {
           "base": 4.86,
@@ -97187,13 +97187,13 @@
       "regime_hits": {
         "5d": "hit",
         "10d": "hit",
-        "20d": null
+        "20d": "hit"
       },
       "map_hits": {
         "equities": {
           "5d": "hit",
           "10d": "hit",
-          "20d": null
+          "20d": "hit"
         },
         "usd": {
           "5d": "miss",
@@ -97255,7 +97255,7 @@
       "tech_hits": {
         "5d": "hit",
         "10d": "hit",
-        "20d": null
+        "20d": "hit"
       },
       "fiscal_tech": {
         "5d": {
@@ -97267,8 +97267,8 @@
           "result": "hit"
         },
         "20d": {
-          "label": null,
-          "result": null
+          "label": "Restrictive + Bearish",
+          "result": "hit"
         }
       }
     },
@@ -99064,9 +99064,9 @@
           "fwd_5d": 7297.07,
           "fwd_5d_date": "2026-12-04",
           "ret_5d": -0.006,
-          "fwd_10d": null,
-          "fwd_10d_date": null,
-          "ret_10d": null,
+          "fwd_10d": 7066.17,
+          "fwd_10d_date": "2026-12-11",
+          "ret_10d": -3.17,
           "fwd_20d": null,
           "fwd_20d_date": null,
           "ret_20d": null
@@ -99126,13 +99126,13 @@
       },
       "regime_hits": {
         "5d": "hit",
-        "10d": null,
+        "10d": "hit",
         "20d": null
       },
       "map_hits": {
         "equities": {
           "5d": "hit",
-          "10d": null,
+          "10d": "hit",
           "20d": null
         },
         "usd": {
@@ -99154,7 +99154,7 @@
       "cot_hits": {
         "sp500": {
           "5d": "hit",
-          "10d": null,
+          "10d": "hit",
           "20d": null
         },
         "10y": {
@@ -99184,8 +99184,8 @@
           "result": "hit"
         },
         "10d": {
-          "label": null,
-          "result": null
+          "label": "Restrictive + Crowd Long (highest conviction short)",
+          "result": "hit"
         },
         "20d": {
           "label": null,
@@ -99194,7 +99194,7 @@
       },
       "tech_hits": {
         "5d": "hit",
-        "10d": null,
+        "10d": "hit",
         "20d": null
       },
       "fiscal_tech": {
@@ -99203,8 +99203,8 @@
           "result": "hit"
         },
         "10d": {
-          "label": null,
-          "result": null
+          "label": "Restrictive + Bearish",
+          "result": "hit"
         },
         "20d": {
           "label": null,
@@ -100031,9 +100031,9 @@
         "spx": {
           "base": 7297.07,
           "base_date": "2026-12-04",
-          "fwd_5d": null,
-          "fwd_5d_date": null,
-          "ret_5d": null,
+          "fwd_5d": 7066.17,
+          "fwd_5d_date": "2026-12-11",
+          "ret_5d": -3.164,
           "fwd_10d": null,
           "fwd_10d_date": null,
           "ret_10d": null,
@@ -100123,7 +100123,7 @@
       },
       "cot_hits": {
         "sp500": {
-          "5d": null,
+          "5d": "hit",
           "10d": null,
           "20d": null
         },
@@ -100163,7 +100163,7 @@
         }
       },
       "tech_hits": {
-        "5d": null,
+        "5d": "miss",
         "10d": null,
         "20d": null
       },
