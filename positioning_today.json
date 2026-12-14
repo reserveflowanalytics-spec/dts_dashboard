@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-10",
-  "computed_at": "2026-12-14T13:28:09Z",
+  "as_of": "2026-12-11",
+  "computed_at": "2026-12-14T22:01:57Z",
   "bias": "FLAT",
   "conviction": "n/a",
   "bias_reason": "SPX 7,066 at or below SMA20 7,268; flat, never short.",
@@ -12,30 +12,13 @@
     "tech_close": 7066.17,
     "tech_sma20": 7267.54,
     "rs_conviction_level": "low",
-    "rs_conviction_label": "Low \u2014 only 3/11 pairs aligned, mixed signals",
-    "rs_aligned_pairs": "3/11",
+    "rs_conviction_label": "Low \u2014 only 0/11 pairs aligned, mixed signals",
+    "rs_aligned_pairs": "0/11",
     "tier1_open": true,
     "macro_confluence": "0/3"
   },
-  "overweight_pairs": [
-    {
-      "pair": "GLD/SPY",
-      "rationale": "Hard asset vs equity",
-      "roc_20d": 0.01
-    }
-  ],
-  "underweight_pairs": [
-    {
-      "pair": "XLI/XLP",
-      "rationale": "Industrials vs staples",
-      "roc_20d": -3.35
-    },
-    {
-      "pair": "XLY/XLP",
-      "rationale": "Consumer discretionary vs staples",
-      "roc_20d": -3.86
-    }
-  ],
+  "overweight_pairs": [],
+  "underweight_pairs": [],
   "watch_upgrade": "Close above SMA20 -> BULLISH",
   "watch_downgrade": "n/a (already flat)"
 }

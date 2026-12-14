@@ -1,57 +1,66 @@
 {
   "dominant": "AI / Tech",
   "total_headlines": 69,
-  "fetched_at": "2026-12-14T13:27:55.227474+00:00",
+  "fetched_at": "2026-12-14T22:01:37.185772+00:00",
   "topics": [
     {
       "topic": "AI / Tech",
-      "count": 18,
-      "pct": 26.1,
-      "sources": "CNBC(9), MarketWatch(4), Bloomberg(3), FT(2)",
+      "count": 15,
+      "pct": 21.7,
+      "sources": "CNBC(11), MarketWatch(2), FT(2)",
       "sample_headlines": [
-        "Meta outage disrupts Instagram, Facebook and WhatsApp",
-        "AI is not making hedge funds better investors, but allowing them to cut back-office staff, Goldman finds",
-        "India's largest airline cancels hundreds of flights amid global Microsoft outage",
-        "Rio Tinto bets $4 billion on copper growth despite AI jitters",
-        "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates"
+        "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
+        "Apple delays AI listening features for Apple Watch to 'address feedback'",
+        "OpenAI rolls out AI that lets users control a computer by talking to it",
+        "If AI volatility is wrecking your portfolio, check out this sleepy industrial giant, says Mike Khouw",
+        "Meta outage disrupts Instagram, Facebook and WhatsApp"
       ]
     },
     {
       "topic": "Equities / Market moves",
-      "count": 12,
-      "pct": 17.4,
-      "sources": "MarketWatch(4), CNBC(3), Bloomberg(3), FT(2)",
+      "count": 5,
+      "pct": 7.2,
+      "sources": "FT(3), MarketWatch(2)",
       "sample_headlines": [
-        "Hedge funds gave an early hint about the rapid repricing of risk in the 2026 stock market",
-        "4 big things we're watching in the stock market this week",
-        "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
-        "The S&P 500 will rise 21% next year, according to these strategists. Here\u2019s what investors are getting wrong about tech stocks.",
-        "The quiet period on Anthropic is over. How Wall Street banks are valuing the AI giant."
+        "Why this stock-market correction still hasn\u2019t hit bottom",
+        "Stock-market selloff is nearing a critical breaking point, as analysts see few signs of imminent rebound ahead",
+        "Putin appearance at G20 overshadows Trump\u2019s Miami summit",
+        "US stocks to shake off AI jitters with double-digit gains in 2027, say Wall Street banks",
+        "AI-powered hacking tools behind recent surge in attacks"
       ]
     },
     {
       "topic": "Oil / Energy",
-      "count": 8,
-      "pct": 11.6,
-      "sources": "Bloomberg(5), CNBC(2), FT(1)",
+      "count": 4,
+      "pct": 5.8,
+      "sources": "Bloomberg(3), FT(1)",
       "sample_headlines": [
-        "UK says Russia \u2018almost certainly\u2019 behind energy cyberattack",
-        "U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz",
         "Russian spies attacked UK energy sector this summer, says Burnham",
-        "Russian Crude Oil Output Resumed Decline in November, OPEC Says",
-        "Saudis Tell OPEC That Crude Production Retreated 12% Last Month"
+        "HRTG Acquires $29 Billion Energy Infrastructure Investor EIG",
+        "Treasuries Rise as Gains Fade for US Stocks and Oil Prices",
+        "Latest Oil Market News and Analysis for Dec. 14"
+      ]
+    },
+    {
+      "topic": "Trade / Tariffs",
+      "count": 4,
+      "pct": 5.8,
+      "sources": "Bloomberg(3), CNBC(1)",
+      "sample_headlines": [
+        "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump\u2019s G20",
+        "Vietnam Cuts Most Tariffs in New Trade Deal With US",
+        "US Signs $500 Billion Trade Deal With India at G20",
+        "Trump, Xi at Odds Over Tariffs as G20 Begins"
       ]
     },
     {
       "topic": "Iran / Middle East conflict",
-      "count": 7,
-      "pct": 10.1,
-      "sources": "CNBC(4), FT(2), Bloomberg(1)",
+      "count": 3,
+      "pct": 4.3,
+      "sources": "CNBC(2), FT(1)",
       "sample_headlines": [
+        "Fed's Warsh may not be able to avoid the Cook case much longer",
         "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
-        "Microsoft president warns lack of public trust could hold back AI innovation",
-        "U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz",
-        "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
         "How Eisenkot can turn the page on Israel\u2019s Netanyahu era"
       ]
     },
@@ -59,31 +68,32 @@
       "topic": "Fed / Rates / Inflation",
       "count": 3,
       "pct": 4.3,
-      "sources": "Bloomberg(2), MarketWatch(1)",
+      "sources": "CNBC(2), Bloomberg(1)",
       "sample_headlines": [
-        "Morgan Stanley strategist says peak hawkishness is serving up a second \u2018fat pitch\u2019 for stocks",
-        "Amundi Bond Head Says Market Risks Getting Inflation Wrong Again",
-        "Goldman\u2019s Bell Says Falling Inflation Key For European Stocks"
-      ]
-    },
-    {
-      "topic": "Trade / Tariffs",
-      "count": 2,
-      "pct": 2.9,
-      "sources": "CNBC(1), Bloomberg(1)",
-      "sample_headlines": [
-        "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
-        "Sugar Rises Most in Two Months After India Eases Import Rules"
+        "Fed's Warsh may not be able to avoid the Cook case much longer",
+        "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
+        "Emerging-Market Currencies Drop as Fed Rate Path Boosts Dollar"
       ]
     },
     {
       "topic": "China",
+      "count": 3,
+      "pct": 4.3,
+      "sources": "MarketWatch(1), FT(1), Bloomberg(1)",
+      "sample_headlines": [
+        "Senators push for an immediate halt of Nvidia AI chip sales to China and Southeast Asia",
+        "China keeps disappointing even the pessimists",
+        "Soy Falls as Traders Watch G20 Summit for US-China Trade Clarity"
+      ]
+    },
+    {
+      "topic": "Fiscal / Government spending",
       "count": 2,
       "pct": 2.9,
-      "sources": "CNBC(1), FT(1)",
+      "sources": "Bloomberg(2)",
       "sample_headlines": [
-        "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
-        "China keeps disappointing even the pessimists"
+        "Tax Loophole at Center of US ETF Industry to Cost $240B",
+        "Senegal\u2019s Faye Enacts 2027 Budget by Decree, Clearing IMF Hurdle"
       ]
     }
   ]
