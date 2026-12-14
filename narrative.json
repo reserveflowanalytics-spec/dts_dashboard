@@ -1,99 +1,89 @@
 {
   "dominant": "AI / Tech",
-  "total_headlines": 67,
-  "fetched_at": "2026-12-13T22:01:17.445478+00:00",
+  "total_headlines": 69,
+  "fetched_at": "2026-12-14T13:27:55.227474+00:00",
   "topics": [
     {
       "topic": "AI / Tech",
-      "count": 11,
-      "pct": 16.4,
-      "sources": "CNBC(7), Bloomberg(2), MarketWatch(1), FT(1)",
+      "count": 18,
+      "pct": 26.1,
+      "sources": "CNBC(9), MarketWatch(4), Bloomberg(3), FT(2)",
       "sample_headlines": [
-        "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
-        "What is neuralese? Why Microsoft is worried about how AI agents communicate",
-        "AI is changing how shoppers find gifts this holiday season",
-        "Using AI can change the way you think, says neuroscientist: \u2018You should be in control of what your brain is doing\u2019",
-        "Amazon\u2019s Fauna wants to build \u2018robots for everyone.\u2019 Its humanoids still have a way to go"
-      ]
-    },
-    {
-      "topic": "Iran / Middle East conflict",
-      "count": 10,
-      "pct": 14.9,
-      "sources": "CNBC(4), Bloomberg(4), MarketWatch(1), FT(1)",
-      "sample_headlines": [
-        "U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz",
-        "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
-        "BP weathered takeover talk. Now investors want to know what it\u2019ll do with its Iran war windfall",
-        "Warsh killed the Fed put. Here's how that changes our approach to stocks",
-        "The Iran war is costing American families $2,340 each. The Fed\u2019s rate hikes could make things worse."
+        "Meta outage disrupts Instagram, Facebook and WhatsApp",
+        "AI is not making hedge funds better investors, but allowing them to cut back-office staff, Goldman finds",
+        "India's largest airline cancels hundreds of flights amid global Microsoft outage",
+        "Rio Tinto bets $4 billion on copper growth despite AI jitters",
+        "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates"
       ]
     },
     {
       "topic": "Equities / Market moves",
-      "count": 9,
-      "pct": 13.4,
-      "sources": "CNBC(4), Bloomberg(4), MarketWatch(1)",
+      "count": 12,
+      "pct": 17.4,
+      "sources": "MarketWatch(4), CNBC(3), Bloomberg(3), FT(2)",
       "sample_headlines": [
         "Hedge funds gave an early hint about the rapid repricing of risk in the 2026 stock market",
+        "4 big things we're watching in the stock market this week",
         "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
-        "Trump signs funding bill to avoid government shutdown",
-        "'Dunesday' tickets for $300? Movie resale listings surge ahead of 'Avengers' and 'Dune' premieres",
-        "Micron could bump Nvidia as the S&P 500\u2019s top profit grower this year. Its next big test is this week."
-      ]
-    },
-    {
-      "topic": "Fed / Rates / Inflation",
-      "count": 4,
-      "pct": 6.0,
-      "sources": "MarketWatch(3), CNBC(1)",
-      "sample_headlines": [
-        "Warsh killed the Fed put. Here's how that changes our approach to stocks",
-        "What made the Fed change its tune on inflation \u2014 and start talking tough about raising rates",
-        "Markets fear tighter Fed policy will choke economic growth. These gauges show it\u2019s already happening.",
-        "The Iran war is costing American families $2,340 each. The Fed\u2019s rate hikes could make things worse."
+        "The S&P 500 will rise 21% next year, according to these strategists. Here\u2019s what investors are getting wrong about tech stocks.",
+        "The quiet period on Anthropic is over. How Wall Street banks are valuing the AI giant."
       ]
     },
     {
       "topic": "Oil / Energy",
-      "count": 3,
-      "pct": 4.5,
-      "sources": "Bloomberg(2), CNBC(1)",
+      "count": 8,
+      "pct": 11.6,
+      "sources": "Bloomberg(5), CNBC(2), FT(1)",
       "sample_headlines": [
+        "UK says Russia \u2018almost certainly\u2019 behind energy cyberattack",
         "U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz",
-        "Iraq Says It Will Remain OPEC Member Despite Oil Quotas Deadlock",
-        "Fermat Gains 10% as Bets on Catastrophe Bonds Defy Market Turmoil"
+        "Russian spies attacked UK energy sector this summer, says Burnham",
+        "Russian Crude Oil Output Resumed Decline in November, OPEC Says",
+        "Saudis Tell OPEC That Crude Production Retreated 12% Last Month"
       ]
     },
     {
-      "topic": "China",
-      "count": 3,
-      "pct": 4.5,
-      "sources": "CNBC(1), FT(1), Bloomberg(1)",
+      "topic": "Iran / Middle East conflict",
+      "count": 7,
+      "pct": 10.1,
+      "sources": "CNBC(4), FT(2), Bloomberg(1)",
       "sample_headlines": [
-        "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
-        "US-China AI dialogue stalled ahead of Xi-Trump meeting in Miami",
-        "Burns Warns Chip Curbs Could Trigger China Retaliation"
+        "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
+        "Microsoft president warns lack of public trust could hold back AI innovation",
+        "U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz",
+        "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
+        "How Eisenkot can turn the page on Israel\u2019s Netanyahu era"
       ]
     },
     {
-      "topic": "Fiscal / Government spending",
+      "topic": "Fed / Rates / Inflation",
       "count": 3,
-      "pct": 4.5,
-      "sources": "CNBC(1), MarketWatch(1), Bloomberg(1)",
+      "pct": 4.3,
+      "sources": "Bloomberg(2), MarketWatch(1)",
       "sample_headlines": [
-        "Trump signs funding bill to avoid government shutdown",
-        "Over 65? You have 2 years left to convert to a Roth with this tax break.",
-        "Mamdani Pushes for Higher Taxes on NYC Millionaires"
+        "Morgan Stanley strategist says peak hawkishness is serving up a second \u2018fat pitch\u2019 for stocks",
+        "Amundi Bond Head Says Market Risks Getting Inflation Wrong Again",
+        "Goldman\u2019s Bell Says Falling Inflation Key For European Stocks"
       ]
     },
     {
       "topic": "Trade / Tariffs",
-      "count": 1,
-      "pct": 1.5,
-      "sources": "CNBC(1)",
+      "count": 2,
+      "pct": 2.9,
+      "sources": "CNBC(1), Bloomberg(1)",
       "sample_headlines": [
-        "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit"
+        "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
+        "Sugar Rises Most in Two Months After India Eases Import Rules"
+      ]
+    },
+    {
+      "topic": "China",
+      "count": 2,
+      "pct": 2.9,
+      "sources": "CNBC(1), FT(1)",
+      "sample_headlines": [
+        "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
+        "China keeps disappointing even the pessimists"
       ]
     }
   ]
