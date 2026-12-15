@@ -1,99 +1,99 @@
 {
   "dominant": "AI / Tech",
   "total_headlines": 69,
-  "fetched_at": "2026-12-14T22:01:37.185772+00:00",
+  "fetched_at": "2026-12-15T22:01:28.732948+00:00",
   "topics": [
     {
       "topic": "AI / Tech",
-      "count": 15,
-      "pct": 21.7,
-      "sources": "CNBC(11), MarketWatch(2), FT(2)",
+      "count": 16,
+      "pct": 23.2,
+      "sources": "CNBC(6), Bloomberg(5), FT(3), MarketWatch(2)",
       "sample_headlines": [
-        "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
-        "Apple delays AI listening features for Apple Watch to 'address feedback'",
-        "OpenAI rolls out AI that lets users control a computer by talking to it",
-        "If AI volatility is wrecking your portfolio, check out this sleepy industrial giant, says Mike Khouw",
-        "Meta outage disrupts Instagram, Facebook and WhatsApp"
+        "People from all walks of life are using AI more than ever before, CNBC survey finds",
+        "As the AI trade cracks, Apple's options are doing something unusual. Here's one way to play it",
+        "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
+        "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
+        "OpenAI's Altman, Brockman try to shape DC's AI regulation push"
       ]
     },
     {
       "topic": "Equities / Market moves",
-      "count": 5,
-      "pct": 7.2,
-      "sources": "FT(3), MarketWatch(2)",
+      "count": 12,
+      "pct": 17.4,
+      "sources": "Bloomberg(5), CNBC(4), MarketWatch(3)",
       "sample_headlines": [
-        "Why this stock-market correction still hasn\u2019t hit bottom",
-        "Stock-market selloff is nearing a critical breaking point, as analysts see few signs of imminent rebound ahead",
-        "Putin appearance at G20 overshadows Trump\u2019s Miami summit",
-        "US stocks to shake off AI jitters with double-digit gains in 2027, say Wall Street banks",
-        "AI-powered hacking tools behind recent surge in attacks"
+        "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
+        "Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
+        "Lakers accuse Charter of possible \u2018theft\u2019 after company threatens to shut down TV deal: Read the letter",
+        "Santoli: How the stock market lost its mojo instead of getting a normal year-end bid",
+        "Dow and Nasdaq turn negative for 2026 as sellers seize control of the stock market"
+      ]
+    },
+    {
+      "topic": "Fed / Rates / Inflation",
+      "count": 8,
+      "pct": 11.6,
+      "sources": "CNBC(6), Bloomberg(2)",
+      "sample_headlines": [
+        "New York Fed President Williams points to more rate hikes, cites AI's impact",
+        "IRS staffing shortages limit in-person help for taxpayers, federal watchdog says",
+        "How falling oil prices can take pressure off the Fed and help stocks",
+        "Higher gift prices loom over holiday shopping, but few shoppers plan to spend more, CNBC survey finds",
+        "Apple starts shipping first U.S.-made Mac minis from Houston"
       ]
     },
     {
       "topic": "Oil / Energy",
-      "count": 4,
-      "pct": 5.8,
-      "sources": "Bloomberg(3), FT(1)",
+      "count": 7,
+      "pct": 10.1,
+      "sources": "Bloomberg(4), CNBC(3)",
       "sample_headlines": [
-        "Russian spies attacked UK energy sector this summer, says Burnham",
-        "HRTG Acquires $29 Billion Energy Infrastructure Investor EIG",
-        "Treasuries Rise as Gains Fade for US Stocks and Oil Prices",
-        "Latest Oil Market News and Analysis for Dec. 14"
-      ]
-    },
-    {
-      "topic": "Trade / Tariffs",
-      "count": 4,
-      "pct": 5.8,
-      "sources": "Bloomberg(3), CNBC(1)",
-      "sample_headlines": [
-        "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump\u2019s G20",
-        "Vietnam Cuts Most Tariffs in New Trade Deal With US",
-        "US Signs $500 Billion Trade Deal With India at G20",
-        "Trump, Xi at Odds Over Tariffs as G20 Begins"
+        "Gas prices fall to the lowest since early March but are stubbornly high for mid-December",
+        "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+        "How falling oil prices can take pressure off the Fed and help stocks",
+        "Millennium to Establish New Team in Physical Energy Trading Push",
+        "How An Energy Squeeze Led The US To Overhaul Building"
       ]
     },
     {
       "topic": "Iran / Middle East conflict",
       "count": 3,
       "pct": 4.3,
-      "sources": "CNBC(2), FT(1)",
-      "sample_headlines": [
-        "Fed's Warsh may not be able to avoid the Cook case much longer",
-        "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
-        "How Eisenkot can turn the page on Israel\u2019s Netanyahu era"
-      ]
-    },
-    {
-      "topic": "Fed / Rates / Inflation",
-      "count": 3,
-      "pct": 4.3,
       "sources": "CNBC(2), Bloomberg(1)",
       "sample_headlines": [
-        "Fed's Warsh may not be able to avoid the Cook case much longer",
-        "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
-        "Emerging-Market Currencies Drop as Fed Rate Path Boosts Dollar"
-      ]
-    },
-    {
-      "topic": "China",
-      "count": 3,
-      "pct": 4.3,
-      "sources": "MarketWatch(1), FT(1), Bloomberg(1)",
-      "sample_headlines": [
-        "Senators push for an immediate halt of Nvidia AI chip sales to China and Southeast Asia",
-        "China keeps disappointing even the pessimists",
-        "Soy Falls as Traders Watch G20 Summit for US-China Trade Clarity"
+        "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
+        "Startup raises $41 million to put mini data centers inside existing office buildings, hotels and warehouses",
+        "US Natural Gas Futures Fall After Midday Forecasts Shift Warmer"
       ]
     },
     {
       "topic": "Fiscal / Government spending",
+      "count": 3,
+      "pct": 4.3,
+      "sources": "CNBC(3)",
+      "sample_headlines": [
+        "H&R Block to pay $5 million in refunds in free tax filing settlement",
+        "IRS staffing shortages limit in-person help for taxpayers, federal watchdog says",
+        "How Harvard prof, top Obama economist Jason Furman is tweaking Vanguard portfolio to save on taxes"
+      ]
+    },
+    {
+      "topic": "Recession / Slowdown",
       "count": 2,
       "pct": 2.9,
-      "sources": "Bloomberg(2)",
+      "sources": "CNBC(1), MarketWatch(1)",
       "sample_headlines": [
-        "Tax Loophole at Center of US ETF Industry to Cost $240B",
-        "Senegal\u2019s Faye Enacts 2027 Budget by Decree, Clearing IMF Hurdle"
+        "Layoff and buyout packages are shrinking: How workers can negotiate better terms",
+        "Micron\u2019s earnings will put a new memory-chip debate on display as downturn fears creep in"
+      ]
+    },
+    {
+      "topic": "Trade / Tariffs",
+      "count": 1,
+      "pct": 1.4,
+      "sources": "Bloomberg(1)",
+      "sample_headlines": [
+        "US Pens Trade Deal With Vietnam at G20"
       ]
     }
   ]
