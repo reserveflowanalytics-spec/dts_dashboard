@@ -1,99 +1,95 @@
 {
   "dominant": "AI / Tech",
-  "total_headlines": 69,
-  "fetched_at": "2026-12-15T22:01:28.732948+00:00",
+  "total_headlines": 70,
+  "fetched_at": "2026-12-16T22:01:44.736776+00:00",
   "topics": [
     {
       "topic": "AI / Tech",
-      "count": 16,
-      "pct": 23.2,
-      "sources": "CNBC(6), Bloomberg(5), FT(3), MarketWatch(2)",
+      "count": 20,
+      "pct": 28.6,
+      "sources": "CNBC(10), Bloomberg(5), FT(4), MarketWatch(1)",
       "sample_headlines": [
-        "People from all walks of life are using AI more than ever before, CNBC survey finds",
-        "As the AI trade cracks, Apple's options are doing something unusual. Here's one way to play it",
-        "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
-        "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
-        "OpenAI's Altman, Brockman try to shape DC's AI regulation push"
-      ]
-    },
-    {
-      "topic": "Equities / Market moves",
-      "count": 12,
-      "pct": 17.4,
-      "sources": "Bloomberg(5), CNBC(4), MarketWatch(3)",
-      "sample_headlines": [
-        "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
-        "Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
-        "Lakers accuse Charter of possible \u2018theft\u2019 after company threatens to shut down TV deal: Read the letter",
-        "Santoli: How the stock market lost its mojo instead of getting a normal year-end bid",
-        "Dow and Nasdaq turn negative for 2026 as sellers seize control of the stock market"
-      ]
-    },
-    {
-      "topic": "Fed / Rates / Inflation",
-      "count": 8,
-      "pct": 11.6,
-      "sources": "CNBC(6), Bloomberg(2)",
-      "sample_headlines": [
-        "New York Fed President Williams points to more rate hikes, cites AI's impact",
-        "IRS staffing shortages limit in-person help for taxpayers, federal watchdog says",
-        "How falling oil prices can take pressure off the Fed and help stocks",
-        "Higher gift prices loom over holiday shopping, but few shoppers plan to spend more, CNBC survey finds",
-        "Apple starts shipping first U.S.-made Mac minis from Houston"
-      ]
-    },
-    {
-      "topic": "Oil / Energy",
-      "count": 7,
-      "pct": 10.1,
-      "sources": "Bloomberg(4), CNBC(3)",
-      "sample_headlines": [
-        "Gas prices fall to the lowest since early March but are stubbornly high for mid-December",
-        "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
-        "How falling oil prices can take pressure off the Fed and help stocks",
-        "Millennium to Establish New Team in Physical Energy Trading Push",
-        "How An Energy Squeeze Led The US To Overhaul Building"
+        "Principal CEO: Signs \u2018AI was involved\u2019 in cyberattack",
+        "Nvidia\u2019s Huang admitted to affairs with more foreign nationals, sources say",
+        "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
+        "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
+        "Google launches its most powerful cyber AI model as rival labs weigh hacking risks"
       ]
     },
     {
       "topic": "Iran / Middle East conflict",
-      "count": 3,
-      "pct": 4.3,
-      "sources": "CNBC(2), Bloomberg(1)",
+      "count": 9,
+      "pct": 12.9,
+      "sources": "FT(4), CNBC(2), MarketWatch(2), Bloomberg(1)",
       "sample_headlines": [
-        "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
-        "Startup raises $41 million to put mini data centers inside existing office buildings, hotels and warehouses",
-        "US Natural Gas Futures Fall After Midday Forecasts Shift Warmer"
+        "Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low",
+        "Howard Lutnick will testify Thursday. He's already started answering questions",
+        "These hardware stocks look like the safest bets in an \u2018AI doomsday\u2019 scenario, analyst says",
+        "Bond-market warnings about an economic slowdown are growing louder by the day",
+        "Alleged conman inserted himself into US-Iran talks"
       ]
     },
     {
-      "topic": "Fiscal / Government spending",
-      "count": 3,
-      "pct": 4.3,
-      "sources": "CNBC(3)",
+      "topic": "Equities / Market moves",
+      "count": 8,
+      "pct": 11.4,
+      "sources": "MarketWatch(3), CNBC(2), Bloomberg(2), FT(1)",
       "sample_headlines": [
-        "H&R Block to pay $5 million in refunds in free tax filing settlement",
-        "IRS staffing shortages limit in-person help for taxpayers, federal watchdog says",
-        "How Harvard prof, top Obama economist Jason Furman is tweaking Vanguard portfolio to save on taxes"
+        "Banks\u2019 record losing streak plunges sector into bear market. Two major worries plague the industry",
+        "The 'Santa Claus' rally looks in doubt. Here's how to hedge",
+        "Micron\u2019s earnings report is expected to show major growth \u2014 but Wall Street is jittery",
+        "For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year",
+        "Bond-market warnings about an economic slowdown are growing louder by the day"
       ]
     },
     {
-      "topic": "Recession / Slowdown",
+      "topic": "Oil / Energy",
+      "count": 3,
+      "pct": 4.3,
+      "sources": "FT(2), Bloomberg(1)",
+      "sample_headlines": [
+        "Iran steps up attacks on tankers around Strait of Hormuz to squeeze oil trade",
+        "US extends $5bn loan to geothermal group with ties to energy secretary",
+        "Latest Oil Market News and Analysis for Dec. 16"
+      ]
+    },
+    {
+      "topic": "Fed / Rates / Inflation",
       "count": 2,
       "pct": 2.9,
-      "sources": "CNBC(1), MarketWatch(1)",
+      "sources": "CNBC(1), FT(1)",
       "sample_headlines": [
-        "Layoff and buyout packages are shrinking: How workers can negotiate better terms",
-        "Micron\u2019s earnings will put a new memory-chip debate on display as downturn fears creep in"
+        "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
+        "Top Fed official warns of threat to financial stability from AI boom"
       ]
     },
     {
       "topic": "Trade / Tariffs",
+      "count": 2,
+      "pct": 2.9,
+      "sources": "FT(1), Bloomberg(1)",
+      "sample_headlines": [
+        "Nvidia executive takes on duties of employee Huang had affair with",
+        "Dollar Jumps to Highest Since Trump\u2019s 2025 Tariffs Unveiled"
+      ]
+    },
+    {
+      "topic": "Crypto",
+      "count": 2,
+      "pct": 2.9,
+      "sources": "CNBC(2)",
+      "sample_headlines": [
+        "Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000",
+        "Trump made a fortune in crypto. Now billions in family wealth are evaporating"
+      ]
+    },
+    {
+      "topic": "Recession / Slowdown",
       "count": 1,
       "pct": 1.4,
-      "sources": "Bloomberg(1)",
+      "sources": "MarketWatch(1)",
       "sample_headlines": [
-        "US Pens Trade Deal With Vietnam at G20"
+        "Bond-market warnings about an economic slowdown are growing louder by the day"
       ]
     }
   ]
