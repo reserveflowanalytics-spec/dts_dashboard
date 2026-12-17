@@ -1,38 +1,44 @@
 {
-  "as_of": "2026-12-15",
-  "computed_at": "2026-12-16T22:01:58Z",
+  "as_of": "2026-12-16",
+  "computed_at": "2026-12-17T22:02:11Z",
   "bias": "FLAT",
   "conviction": "n/a",
-  "bias_reason": "SPX 6,893 at or below SMA20 7,213; flat, never short.",
-  "action": "Flat. No shorts. Enters long on a close above SMA20 (7,213).",
+  "bias_reason": "SPX 6,974 at or below SMA20 7,194; flat, never short.",
+  "action": "Flat. No shorts. Enters long on a close above SMA20 (7,194).",
   "stop": null,
   "signals": {
     "fiscal_regime": "Restrictive",
     "tech_regime": "bearish",
-    "tech_close": 6893.46,
-    "tech_sma20": 7212.53,
-    "rs_conviction_level": "low",
-    "rs_conviction_label": "Low \u2014 only 3/11 pairs aligned, mixed signals",
-    "rs_aligned_pairs": "3/11",
+    "tech_close": 6974.08,
+    "tech_sma20": 7194.21,
+    "rs_conviction_level": "unknown",
+    "rs_conviction_label": "Moderate \u2014 5/11 pairs aligned with regime",
+    "rs_aligned_pairs": "5/11",
     "tier1_open": true,
     "macro_confluence": "0/3"
   },
-  "overweight_pairs": [],
+  "overweight_pairs": [
+    {
+      "pair": "GLD/SPY",
+      "rationale": "Hard asset vs equity",
+      "roc_20d": 0.02
+    }
+  ],
   "underweight_pairs": [
     {
       "pair": "XLB/XLRE",
       "rationale": "Materials vs real estate",
-      "roc_20d": -5.16
-    },
-    {
-      "pair": "HYG/TLT",
-      "rationale": "Credit risk appetite vs duration safety",
-      "roc_20d": -4.3
+      "roc_20d": -6.07
     },
     {
       "pair": "KRE/XLU",
       "rationale": "Regional banks vs utilities",
-      "roc_20d": -12.11
+      "roc_20d": -11.58
+    },
+    {
+      "pair": "HYG/TLT",
+      "rationale": "Credit risk appetite vs duration safety",
+      "roc_20d": -3.15
     }
   ],
   "watch_upgrade": "Close above SMA20 -> BULLISH",

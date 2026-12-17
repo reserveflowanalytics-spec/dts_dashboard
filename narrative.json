@@ -1,95 +1,96 @@
 {
   "dominant": "AI / Tech",
   "total_headlines": 70,
-  "fetched_at": "2026-12-16T22:01:44.736776+00:00",
+  "fetched_at": "2026-12-17T22:01:50.898292+00:00",
   "topics": [
     {
       "topic": "AI / Tech",
       "count": 20,
       "pct": 28.6,
-      "sources": "CNBC(10), Bloomberg(5), FT(4), MarketWatch(1)",
+      "sources": "CNBC(9), MarketWatch(4), FT(4), Bloomberg(3)",
       "sample_headlines": [
-        "Principal CEO: Signs \u2018AI was involved\u2019 in cyberattack",
-        "Nvidia\u2019s Huang admitted to affairs with more foreign nationals, sources say",
-        "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
-        "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
-        "Google launches its most powerful cyber AI model as rival labs weigh hacking risks"
-      ]
-    },
-    {
-      "topic": "Iran / Middle East conflict",
-      "count": 9,
-      "pct": 12.9,
-      "sources": "FT(4), CNBC(2), MarketWatch(2), Bloomberg(1)",
-      "sample_headlines": [
-        "Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low",
-        "Howard Lutnick will testify Thursday. He's already started answering questions",
-        "These hardware stocks look like the safest bets in an \u2018AI doomsday\u2019 scenario, analyst says",
-        "Bond-market warnings about an economic slowdown are growing louder by the day",
-        "Alleged conman inserted himself into US-Iran talks"
+        "NYC Council passes delivery bill that targets Amazon\u2019s package network",
+        "Nvidia options did something interesting during Lutnick's testimony",
+        "How to protect your money and data from AI threats \u2014 and prepare for outages",
+        "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+        "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch"
       ]
     },
     {
       "topic": "Equities / Market moves",
-      "count": 8,
-      "pct": 11.4,
-      "sources": "MarketWatch(3), CNBC(2), Bloomberg(2), FT(1)",
+      "count": 9,
+      "pct": 12.9,
+      "sources": "Bloomberg(5), FT(2), CNBC(1), MarketWatch(1)",
       "sample_headlines": [
-        "Banks\u2019 record losing streak plunges sector into bear market. Two major worries plague the industry",
-        "The 'Santa Claus' rally looks in doubt. Here's how to hedge",
-        "Micron\u2019s earnings report is expected to show major growth \u2014 but Wall Street is jittery",
-        "For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year",
-        "Bond-market warnings about an economic slowdown are growing louder by the day"
+        "Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
+        "How Friday\u2019s record $9 trillion \u2018triple witching\u2019 could clear a path for a monster year-end rally",
+        "Nasdaq soars as traders pivot back into AI stocks in late-year rally",
+        "AI\u2019s new model: Breaking windows and then getting paid to fix them",
+        "Tech Stocks Surge as AI Optimism Returns and Nvidia Shares Soar"
+      ]
+    },
+    {
+      "topic": "Iran / Middle East conflict",
+      "count": 6,
+      "pct": 8.6,
+      "sources": "CNBC(4), MarketWatch(2)",
+      "sample_headlines": [
+        "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
+        "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+        "Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
+        "'Dunesday' pits Disney against Warner Bros. on Hollywood's highly anticipated opening weekend",
+        "Census data flashes a warning for Social Security and healthcare"
+      ]
+    },
+    {
+      "topic": "Fed / Rates / Inflation",
+      "count": 6,
+      "pct": 8.6,
+      "sources": "CNBC(5), FT(1)",
+      "sample_headlines": [
+        "Peterson: The financial system\u2019s biggest cyber risk is the Fed\u2019s $5 trillion-a-day Venmo on steroids",
+        "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+        "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
+        "The VIP events topping the calendar for the ultra-wealthy in 2027",
+        "European Central Bank follows Fed with rate hike after surprise UK hold"
       ]
     },
     {
       "topic": "Oil / Energy",
       "count": 3,
       "pct": 4.3,
-      "sources": "FT(2), Bloomberg(1)",
+      "sources": "Bloomberg(2), CNBC(1)",
       "sample_headlines": [
-        "Iran steps up attacks on tankers around Strait of Hormuz to squeeze oil trade",
-        "US extends $5bn loan to geothermal group with ties to energy secretary",
-        "Latest Oil Market News and Analysis for Dec. 16"
-      ]
-    },
-    {
-      "topic": "Fed / Rates / Inflation",
-      "count": 2,
-      "pct": 2.9,
-      "sources": "CNBC(1), FT(1)",
-      "sample_headlines": [
-        "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
-        "Top Fed official warns of threat to financial stability from AI boom"
-      ]
-    },
-    {
-      "topic": "Trade / Tariffs",
-      "count": 2,
-      "pct": 2.9,
-      "sources": "FT(1), Bloomberg(1)",
-      "sample_headlines": [
-        "Nvidia executive takes on duties of employee Huang had affair with",
-        "Dollar Jumps to Highest Since Trump\u2019s 2025 Tariffs Unveiled"
-      ]
-    },
-    {
-      "topic": "Crypto",
-      "count": 2,
-      "pct": 2.9,
-      "sources": "CNBC(2)",
-      "sample_headlines": [
-        "Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000",
-        "Trump made a fortune in crypto. Now billions in family wealth are evaporating"
+        "Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
+        "Latest Oil Market News and Analysis for Dec. 17",
+        "Oil Pipeline Companies Push to Overhaul Contracting Rules"
       ]
     },
     {
       "topic": "Recession / Slowdown",
       "count": 1,
       "pct": 1.4,
+      "sources": "CNBC(1)",
+      "sample_headlines": [
+        "Cyberattacks disrupt unemployment claims and payments. Here\u2019s where workers face delays"
+      ]
+    },
+    {
+      "topic": "Trade / Tariffs",
+      "count": 1,
+      "pct": 1.4,
       "sources": "MarketWatch(1)",
       "sample_headlines": [
-        "Bond-market warnings about an economic slowdown are growing louder by the day"
+        "The AI boom is driving up the cost of critical U.S. imports at the fastest pace on record"
+      ]
+    },
+    {
+      "topic": "Fiscal / Government spending",
+      "count": 1,
+      "pct": 1.4,
+      "sources": "CNBC(1)",
+      "sample_headlines": [
+        "Congress passes bill to fix retirement rules, enhance taxpayer protections. Here's what to know"
       ]
     }
   ]
