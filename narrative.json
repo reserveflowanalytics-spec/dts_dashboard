@@ -1,86 +1,91 @@
 {
   "dominant": "AI / Tech",
   "total_headlines": 68,
-  "fetched_at": "2026-12-18T22:01:23.914929+00:00",
+  "fetched_at": "2026-12-19T22:01:10.130675+00:00",
   "topics": [
     {
       "topic": "AI / Tech",
-      "count": 13,
-      "pct": 19.1,
-      "sources": "CNBC(9), Bloomberg(2), MarketWatch(1), FT(1)",
+      "count": 11,
+      "pct": 16.2,
+      "sources": "CNBC(5), MarketWatch(3), Bloomberg(3)",
       "sample_headlines": [
+        "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron\u2019s $100 billion AI chip bet",
         "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
         "Amazon signs deal with rival Zipline to boost drone deliveries",
-        "Micron offers year-end reassurance on AI buildout. But skepticism remains",
-        "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron\u2019s $100 billion AI chip bet",
-        "Google launches Gemini Helium AI model that can cut coding costs"
-      ]
-    },
-    {
-      "topic": "Equities / Market moves",
-      "count": 12,
-      "pct": 17.6,
-      "sources": "Bloomberg(5), CNBC(4), FT(2), MarketWatch(1)",
-      "sample_headlines": [
-        "Another hot IPO is fast-tracked into the Nasdaq 100 \u2014 plus, Micron moves up the AI food chain",
-        "Anthropic is set to join the Nasdaq-100. The shares should be in demand",
-        "We're buying again in a market still oversold even after Thursday's incredible rally",
-        "Copper price forecast for 2027: Can the metals market's fading AI trade rally?",
-        "Perella Weinberg\u2019s stock plunge exposes Wall Street\u2019s increasing run-on-the-rainmaker risk"
-      ]
-    },
-    {
-      "topic": "Iran / Middle East conflict",
-      "count": 6,
-      "pct": 8.8,
-      "sources": "CNBC(3), MarketWatch(1), FT(1), Bloomberg(1)",
-      "sample_headlines": [
-        "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
-        "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
-        "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
-        "Warren Buffett\u2019s will is full of information \u2014 but is it too much information?",
-        "Kevin Warsh\u2019s battle against inflation spells \u2018tough love\u2019 for Wall Street"
-      ]
-    },
-    {
-      "topic": "Oil / Energy",
-      "count": 3,
-      "pct": 4.4,
-      "sources": "Bloomberg(2), CNBC(1)",
-      "sample_headlines": [
-        "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
-        "Latest Oil Market News and Analysis for Dec. 18",
-        "US Natural Gas Dips on Warm Outlooks Nationwide, Storage Surplus"
+        "Google launches Gemini Helium AI model that can cut coding costs",
+        "Nvidia is making AI cloud providers police their customers\u2019 customers, documents show"
       ]
     },
     {
       "topic": "Fed / Rates / Inflation",
+      "count": 4,
+      "pct": 5.9,
+      "sources": "CNBC(2), MarketWatch(2)",
+      "sample_headlines": [
+        "The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019?",
+        "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+        "Wired headphones and digital cameras are topping wish lists again. Why the \u2018retro tech\u2019 comeback is just beginning.",
+        "The economy is beset by high inflation and an AI backlash. Will the new year be better?"
+      ]
+    },
+    {
+      "topic": "Iran / Middle East conflict",
       "count": 3,
       "pct": 4.4,
       "sources": "CNBC(2), FT(1)",
       "sample_headlines": [
-        "The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019?",
-        "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-        "Kevin Warsh\u2019s battle against inflation spells \u2018tough love\u2019 for Wall Street"
+        "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
+        "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
+        "Iran stand-off threatens to derail US defence bill for first time in 65 years"
       ]
     },
     {
-      "topic": "Fiscal / Government spending",
+      "topic": "Equities / Market moves",
+      "count": 3,
+      "pct": 4.4,
+      "sources": "CNBC(2), FT(1)",
+      "sample_headlines": [
+        "From market rout to rally: How we navigated Wall Street's wild week in stocks",
+        "Anthropic is set to join the Nasdaq-100. The shares should be in demand",
+        "Vance and Rubio pivot away from Trump as 2028 shadow campaign heats up"
+      ]
+    },
+    {
+      "topic": "China",
       "count": 2,
       "pct": 2.9,
-      "sources": "CNBC(1), MarketWatch(1)",
+      "sources": "FT(1), Bloomberg(1)",
       "sample_headlines": [
-        "Congress passes bill to fix retirement rules, enhance taxpayer protections. Here's what to know",
-        "We traveled to Italy on a Social Security budget \u2014 and saved hundreds using AI"
+        "China pulls first screenings of \u2018Dune: Part Three\u2019",
+        "China\u2019s November Power Use Rises at Second Half\u2019s Fastest Pace"
       ]
     },
     {
       "topic": "Crypto",
+      "count": 2,
+      "pct": 2.9,
+      "sources": "CNBC(1), Bloomberg(1)",
+      "sample_headlines": [
+        "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
+        "Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics"
+      ]
+    },
+    {
+      "topic": "Oil / Energy",
+      "count": 1,
+      "pct": 1.5,
+      "sources": "Bloomberg(1)",
+      "sample_headlines": [
+        "Iraq Lures Exxon, Chevron With Oil Riches as OPEC Relations Sour"
+      ]
+    },
+    {
+      "topic": "Fiscal / Government spending",
       "count": 1,
       "pct": 1.5,
       "sources": "CNBC(1)",
       "sample_headlines": [
-        "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning"
+        "Congress passes bill to fix retirement rules, enhance taxpayer protections. Here's what to know"
       ]
     }
   ]
