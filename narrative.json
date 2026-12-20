@@ -1,91 +1,86 @@
 {
-  "dominant": "AI / Tech",
-  "total_headlines": 68,
-  "fetched_at": "2026-12-19T22:01:10.130675+00:00",
+  "dominant": "No clear dominant narrative",
+  "total_headlines": 66,
+  "fetched_at": "2026-12-20T22:01:30.437445+00:00",
   "topics": [
     {
       "topic": "AI / Tech",
-      "count": 11,
-      "pct": 16.2,
-      "sources": "CNBC(5), MarketWatch(3), Bloomberg(3)",
+      "count": 8,
+      "pct": 12.1,
+      "sources": "CNBC(3), MarketWatch(2), FT(2), Bloomberg(1)",
       "sample_headlines": [
-        "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron\u2019s $100 billion AI chip bet",
-        "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
-        "Amazon signs deal with rival Zipline to boost drone deliveries",
-        "Google launches Gemini Helium AI model that can cut coding costs",
-        "Nvidia is making AI cloud providers police their customers\u2019 customers, documents show"
+        "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+        "Anthropic to block Claude from being used to pretrain new AI models",
+        "Beware AI toys this holiday season: They could make raising successful kids harder, childhood development experts say",
+        "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
+        "Why cybersecurity stocks are a \u2018contra-AI trade\u2019 built to win in almost any scenario, according to BofA"
+      ]
+    },
+    {
+      "topic": "Iran / Middle East conflict",
+      "count": 5,
+      "pct": 7.6,
+      "sources": "CNBC(2), Bloomberg(2), FT(1)",
+      "sample_headlines": [
+        "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
+        "Beware AI toys this holiday season: They could make raising successful kids harder, childhood development experts say",
+        "Europe warned of threat to tax revenues from AI revolution",
+        "Israel Gives Hamas Three Months to Disarm or Face Action",
+        "How China\u2019s Milk Tea Wars Sparked an Export Boom"
+      ]
+    },
+    {
+      "topic": "Equities / Market moves",
+      "count": 5,
+      "pct": 7.6,
+      "sources": "CNBC(2), Bloomberg(2), MarketWatch(1)",
+      "sample_headlines": [
+        "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
+        "Running shoes are booming. Wall Street isn't sold",
+        "Stocks just surged out of correction territory \u2014 why that\u2019s actually bad news for the bulls",
+        "What It Takes to Rebuild Black Wall Street",
+        "US Senate Confirms New Wall Street Regulators, CFPB Director"
       ]
     },
     {
       "topic": "Fed / Rates / Inflation",
       "count": 4,
-      "pct": 5.9,
-      "sources": "CNBC(2), MarketWatch(2)",
+      "pct": 6.1,
+      "sources": "CNBC(3), Bloomberg(1)",
       "sample_headlines": [
-        "The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019?",
-        "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-        "Wired headphones and digital cameras are topping wish lists again. Why the \u2018retro tech\u2019 comeback is just beginning.",
-        "The economy is beset by high inflation and an AI backlash. Will the new year be better?"
+        "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
+        "Dec. 31 is the deadline to sign up for a bigger federal student loan autopay discount. Here\u2019s how to get it",
+        "I'm a psychologist who studies couples: People in the happiest relationships do 4 things during the holidays\u2014that most neglect",
+        "Bond Traders Look to January Data With 2027 Fed Bets at Stake"
       ]
     },
     {
-      "topic": "Iran / Middle East conflict",
-      "count": 3,
-      "pct": 4.4,
-      "sources": "CNBC(2), FT(1)",
-      "sample_headlines": [
-        "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
-        "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
-        "Iran stand-off threatens to derail US defence bill for first time in 65 years"
-      ]
-    },
-    {
-      "topic": "Equities / Market moves",
-      "count": 3,
-      "pct": 4.4,
-      "sources": "CNBC(2), FT(1)",
-      "sample_headlines": [
-        "From market rout to rally: How we navigated Wall Street's wild week in stocks",
-        "Anthropic is set to join the Nasdaq-100. The shares should be in demand",
-        "Vance and Rubio pivot away from Trump as 2028 shadow campaign heats up"
-      ]
-    },
-    {
-      "topic": "China",
+      "topic": "Trade / Tariffs",
       "count": 2,
-      "pct": 2.9,
-      "sources": "FT(1), Bloomberg(1)",
-      "sample_headlines": [
-        "China pulls first screenings of \u2018Dune: Part Three\u2019",
-        "China\u2019s November Power Use Rises at Second Half\u2019s Fastest Pace"
-      ]
-    },
-    {
-      "topic": "Crypto",
-      "count": 2,
-      "pct": 2.9,
+      "pct": 3.0,
       "sources": "CNBC(1), Bloomberg(1)",
       "sample_headlines": [
-        "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
-        "Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics"
-      ]
-    },
-    {
-      "topic": "Oil / Energy",
-      "count": 1,
-      "pct": 1.5,
-      "sources": "Bloomberg(1)",
-      "sample_headlines": [
-        "Iraq Lures Exxon, Chevron With Oil Riches as OPEC Relations Sour"
+        "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+        "How China\u2019s Milk Tea Wars Sparked an Export Boom"
       ]
     },
     {
       "topic": "Fiscal / Government spending",
+      "count": 2,
+      "pct": 3.0,
+      "sources": "FT(1), Bloomberg(1)",
+      "sample_headlines": [
+        "Europe warned of threat to tax revenues from AI revolution",
+        "Treasury Needs Better Leadership, Lutnick \u2018Needs to Go,\u2019 says Rep. Ivey"
+      ]
+    },
+    {
+      "topic": "China",
       "count": 1,
       "pct": 1.5,
-      "sources": "CNBC(1)",
+      "sources": "Bloomberg(1)",
       "sample_headlines": [
-        "Congress passes bill to fix retirement rules, enhance taxpayer protections. Here's what to know"
+        "How China\u2019s Milk Tea Wars Sparked an Export Boom"
       ]
     }
   ]
