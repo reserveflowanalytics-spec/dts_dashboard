@@ -1,16 +1,16 @@
 {
-  "as_of": "2026-12-17",
-  "computed_at": "2026-12-20T22:01:48Z",
+  "as_of": "2026-12-18",
+  "computed_at": "2026-12-21T22:01:47Z",
   "bias": "BULLISH",
   "conviction": "technicals only",
-  "bias_reason": "SPX 7,197 above SMA20 7,188; long since 2026-12-17; fiscal regime Restrictive does not agree (reported, not acted on).",
-  "action": "Long since 2026-12-17 (7,197). Stop 6,997, trailing 200 points below the 7,197 highest close. The stop is the only exit; closes below SMA20 (7,188) do not exit.",
-  "stop": 6996.6,
+  "bias_reason": "SPX 7,301 above SMA20 7,194; long since 2026-12-17; fiscal regime Restrictive does not agree (reported, not acted on).",
+  "action": "Long since 2026-12-17 (7,197). Stop 7,101, trailing 200 points below the 7,301 highest close. The stop is the only exit; closes below SMA20 (7,194) do not exit.",
+  "stop": 7101.33,
   "signals": {
     "fiscal_regime": "Restrictive",
     "tech_regime": "bullish",
-    "tech_close": 7196.6,
-    "tech_sma20": 7187.86,
+    "tech_close": 7301.33,
+    "tech_sma20": 7194.13,
     "rs_conviction_level": "low",
     "rs_conviction_label": "Low \u2014 only 4/11 pairs aligned, mixed signals",
     "rs_aligned_pairs": "4/11",
@@ -19,28 +19,28 @@
   },
   "overweight_pairs": [
     {
-      "pair": "GLD/SPY",
-      "rationale": "Hard asset vs equity",
-      "roc_20d": 0.94
+      "pair": "XLY/XLV",
+      "rationale": "Discretionary vs healthcare",
+      "roc_20d": 1.21
     }
   ],
   "underweight_pairs": [
     {
       "pair": "KRE/XLU",
       "rationale": "Regional banks vs utilities",
-      "roc_20d": -11.34
+      "roc_20d": -11.57
     },
     {
       "pair": "XLB/XLRE",
       "rationale": "Materials vs real estate",
-      "roc_20d": -5.23
+      "roc_20d": -4.11
     },
     {
       "pair": "XLF/XLU",
       "rationale": "Financials vs utilities",
-      "roc_20d": -1.98
+      "roc_20d": -1.11
     }
   ],
   "watch_upgrade": "Fiscal regime turns Supportive -> VERY BULLISH (label only)",
-  "watch_downgrade": "Close at or below the 6,997 stop -> exit, flat"
+  "watch_downgrade": "Close at or below the 7,101 stop -> exit, flat"
 }
