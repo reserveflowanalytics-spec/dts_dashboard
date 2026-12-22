@@ -1,113 +1,98 @@
 {
   "dominant": "AI / Tech",
-  "total_headlines": 68,
-  "fetched_at": "2026-12-21T22:01:32.115437+00:00",
+  "total_headlines": 69,
+  "fetched_at": "2026-12-22T22:01:33.114956+00:00",
   "topics": [
     {
       "topic": "AI / Tech",
-      "count": 14,
-      "pct": 20.6,
-      "sources": "CNBC(8), FT(3), MarketWatch(2), Bloomberg(1)",
+      "count": 23,
+      "pct": 33.3,
+      "sources": "CNBC(10), Bloomberg(6), FT(5), MarketWatch(2)",
       "sample_headlines": [
-        "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
-        "Timoth\u00e9e Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
-        "Nvidia CEO Jensen Huang vows to work \u2018tirelessly\u2019 to regain trust. Here's his holiday letter to employees",
-        "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
-        "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents"
+        "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
+        "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
+        "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
+        "Op-ed: The AI chip exports bill threat most likely to trigger Chinese retaliation",
+        "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027"
       ]
     },
     {
       "topic": "Equities / Market moves",
-      "count": 10,
-      "pct": 14.7,
-      "sources": "CNBC(5), Bloomberg(5)",
+      "count": 9,
+      "pct": 13.0,
+      "sources": "CNBC(4), Bloomberg(3), MarketWatch(2)",
       "sample_headlines": [
-        "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
+        "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
+        "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
+        "Jim Cramer breaks down the catalysts behind Wall Street\u2019s remarkable turnaround",
         "Sotheby's, Christie's post record 2026 sales as demand surges for art, dinosaur fossils and other collectibles",
-        "Anthropic is joining the Nasdaq-100. What it means for index fund investors",
-        "How wealthy investors use stock market volatility to save on taxes",
-        "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027"
+        "SpaceX achieves its \u2018holy grail\u2019 \u2014 and Wall Street should pay attention"
       ]
     },
     {
       "topic": "Iran / Middle East conflict",
-      "count": 5,
-      "pct": 7.4,
-      "sources": "CNBC(4), Bloomberg(1)",
+      "count": 6,
+      "pct": 8.7,
+      "sources": "CNBC(5), Bloomberg(1)",
       "sample_headlines": [
-        "Congress passes bill to ban prediction market event contracts on terrorism, death, war & military operations",
+        "Senate Democrat calls Hegseth to testify before Congress on Iran war",
+        "Israel's Eisenkot lands in Florida for first meeting with Trump",
+        "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
         "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
-        "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
-        "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
-        "Historian Adam Tooze: Are We on the Brink of Another World War?"
+        "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations"
       ]
     },
     {
       "topic": "Fed / Rates / Inflation",
-      "count": 5,
-      "pct": 7.4,
-      "sources": "CNBC(3), Bloomberg(2)",
+      "count": 4,
+      "pct": 5.8,
+      "sources": "CNBC(3), Bloomberg(1)",
       "sample_headlines": [
-        "10-year Treasury yield retakes 5%. Here\u2019s why it\u2019s rising before the holidays",
+        "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
         "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
-        "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
-        "RBNZ\u2019s Breman Says Weak Kiwi Dollar Problematic in Inflation Fight",
-        "Gold Slips as Energy Prices Lift Yields Before US Inflation Data"
+        "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+        "Gold Drop Extends as Traders Weigh Energy-Driven Inflation Risks"
       ]
     },
     {
       "topic": "Trade / Tariffs",
-      "count": 5,
-      "pct": 7.4,
-      "sources": "FT(2), Bloomberg(2), CNBC(1)",
+      "count": 4,
+      "pct": 5.8,
+      "sources": "CNBC(2), FT(2)",
       "sample_headlines": [
-        "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
-        "US lawmakers vote for sweeping controls on AI chip exports to China",
-        "Abramovich helped Kremlin build sanctions-busting network, say insiders",
-        "Odd Lots: Why the T-34 Tank Is So Important in World History",
-        "EU Set to Cut Tariffs on Venezuelan Goods as Trade Surges"
+        "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
+        "Op-ed: The AI chip exports bill threat most likely to trigger Chinese retaliation",
+        "Chip stocks fall on US export curbs",
+        "What US chip export controls will mean for Nvidia and the world"
       ]
     },
     {
       "topic": "Oil / Energy",
-      "count": 4,
-      "pct": 5.9,
-      "sources": "Bloomberg(4)",
+      "count": 2,
+      "pct": 2.9,
+      "sources": "Bloomberg(2)",
       "sample_headlines": [
-        "TC Energy Plans C$5.8 Billion Spending for Canada Gas Lines",
-        "Gold Slips as Energy Prices Lift Yields Before US Inflation Data",
-        "Latest Oil Market News and Analysis for Dec. 21",
-        "China in Talks to Help $20 Billion Financing for Argentina LNG"
-      ]
-    },
-    {
-      "topic": "Fiscal / Government spending",
-      "count": 3,
-      "pct": 4.4,
-      "sources": "CNBC(3)",
-      "sample_headlines": [
-        "10-year Treasury yield retakes 5%. Here\u2019s why it\u2019s rising before the holidays",
-        "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
-        "How wealthy investors use stock market volatility to save on taxes"
+        "Latest Oil Market News and Analysis for Dec. 22",
+        "Gold Drop Extends as Traders Weigh Energy-Driven Inflation Risks"
       ]
     },
     {
       "topic": "China",
       "count": 2,
       "pct": 2.9,
-      "sources": "FT(1), Bloomberg(1)",
+      "sources": "CNBC(2)",
       "sample_headlines": [
-        "US lawmakers vote for sweeping controls on AI chip exports to China",
-        "China in Talks to Help $20 Billion Financing for Argentina LNG"
+        "Op-ed: The AI chip exports bill threat most likely to trigger Chinese retaliation",
+        "China's record-low bond yields are stoking worries of a Japan-style stagnation"
       ]
     },
     {
-      "topic": "Crypto",
+      "topic": "Fiscal / Government spending",
       "count": 1,
-      "pct": 1.5,
-      "sources": "Bloomberg(1)",
+      "pct": 1.4,
+      "sources": "CNBC(1)",
       "sample_headlines": [
-        "Bitcoin (BTC) Weakens as AI Stock Rebound Bypasses Digital Assets"
+        "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected"
       ]
     }
   ]
