@@ -1,98 +1,114 @@
 {
   "dominant": "AI / Tech",
-  "total_headlines": 69,
-  "fetched_at": "2026-12-22T22:01:33.114956+00:00",
+  "total_headlines": 68,
+  "fetched_at": "2026-12-23T22:01:37.777420+00:00",
   "topics": [
     {
       "topic": "AI / Tech",
-      "count": 23,
-      "pct": 33.3,
-      "sources": "CNBC(10), Bloomberg(6), FT(5), MarketWatch(2)",
+      "count": 12,
+      "pct": 17.6,
+      "sources": "CNBC(8), MarketWatch(2), Bloomberg(2)",
       "sample_headlines": [
-        "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
-        "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
-        "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
-        "Op-ed: The AI chip exports bill threat most likely to trigger Chinese retaliation",
-        "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027"
-      ]
-    },
-    {
-      "topic": "Equities / Market moves",
-      "count": 9,
-      "pct": 13.0,
-      "sources": "CNBC(4), Bloomberg(3), MarketWatch(2)",
-      "sample_headlines": [
-        "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
-        "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
-        "Jim Cramer breaks down the catalysts behind Wall Street\u2019s remarkable turnaround",
-        "Sotheby's, Christie's post record 2026 sales as demand surges for art, dinosaur fossils and other collectibles",
-        "SpaceX achieves its \u2018holy grail\u2019 \u2014 and Wall Street should pay attention"
+        "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+        "Altimeter\u2019s Gerstner got back into buying Nvidia and CoreWeave after stocks got \u2018too cheap to ignore\u2019",
+        "Trump leaves open whether he\u2019ll sign AI chip export control bill",
+        "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
+        "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia"
       ]
     },
     {
       "topic": "Iran / Middle East conflict",
-      "count": 6,
-      "pct": 8.7,
-      "sources": "CNBC(5), Bloomberg(1)",
+      "count": 5,
+      "pct": 7.4,
+      "sources": "CNBC(3), FT(1), Bloomberg(1)",
       "sample_headlines": [
-        "Senate Democrat calls Hegseth to testify before Congress on Iran war",
-        "Israel's Eisenkot lands in Florida for first meeting with Trump",
-        "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
-        "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
-        "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations"
+        "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
+        "Trump says 'no immediate plan' for new military action against Iran",
+        "Ukrainian debt \u2018unsustainable,\u2019 IMF warns, ahead of holiday ceasefire with Russia",
+        "Oil prices to fall in 2027 as Middle East exports return, Wall Street banks forecast",
+        "Pension Funds Warn Cyber Spending Will Eat Into Company Profits"
       ]
     },
     {
       "topic": "Fed / Rates / Inflation",
-      "count": 4,
-      "pct": 5.8,
-      "sources": "CNBC(3), Bloomberg(1)",
+      "count": 5,
+      "pct": 7.4,
+      "sources": "Bloomberg(3), CNBC(2)",
       "sample_headlines": [
-        "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
-        "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
-        "China's record-low bond yields are stoking worries of a Japan-style stagnation",
-        "Gold Drop Extends as Traders Weigh Energy-Driven Inflation Risks"
+        "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+        "10-year Treasury yield rises to 5.02% as inflation remains elevated",
+        "Gold Wavers as Traders Assess Fed Rate Path After Inflation Data",
+        "Treasuries Steady as PCE Inflation Affirms Outlook for Fed Hikes",
+        "MUFG Sees US Two-Year Yield at 3.75% in 2027 on Fed Rate Cuts"
       ]
     },
     {
-      "topic": "Trade / Tariffs",
-      "count": 4,
-      "pct": 5.8,
-      "sources": "CNBC(2), FT(2)",
+      "topic": "Equities / Market moves",
+      "count": 5,
+      "pct": 7.4,
+      "sources": "FT(2), Bloomberg(2), MarketWatch(1)",
       "sample_headlines": [
-        "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
-        "Op-ed: The AI chip exports bill threat most likely to trigger Chinese retaliation",
-        "Chip stocks fall on US export curbs",
-        "What US chip export controls will mean for Nvidia and the world"
+        "Does the stock market close early tomorrow for Christmas Eve? What\u2019s open on Christmas Day?",
+        "Oil prices to fall in 2027 as Middle East exports return, Wall Street banks forecast",
+        "PwC boss sparked concern by downing whiskey on stage with Jensen Huang",
+        "US Stocks Rally as Nvidia Rebounds, China Trade Truce Extended",
+        "US Stocks Close Higher in Tech-Fueled Rally: Markets Wrap"
       ]
     },
     {
       "topic": "Oil / Energy",
-      "count": 2,
-      "pct": 2.9,
-      "sources": "Bloomberg(2)",
+      "count": 4,
+      "pct": 5.9,
+      "sources": "Bloomberg(2), CNBC(1), FT(1)",
       "sample_headlines": [
-        "Latest Oil Market News and Analysis for Dec. 22",
-        "Gold Drop Extends as Traders Weigh Energy-Driven Inflation Risks"
+        "States launch home energy rebates after hiatus \u2014 some consumers can get $14,000 or more",
+        "Oil prices to fall in 2027 as Middle East exports return, Wall Street banks forecast",
+        "Latest Oil Market News and Analysis for Dec. 23",
+        "Russian Gasoline Price Rise Slows on Repairs to Some Refineries"
+      ]
+    },
+    {
+      "topic": "Crypto",
+      "count": 4,
+      "pct": 5.9,
+      "sources": "CNBC(3), FT(1)",
+      "sample_headlines": [
+        "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+        "UAE \u2018Spy Sheikh\u2019 gives up 49% Trump crypto stake weeks before Democrats gain power",
+        "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
+        "Investors backed by powerful UAE royal divest from Trump crypto firm"
+      ]
+    },
+    {
+      "topic": "Trade / Tariffs",
+      "count": 3,
+      "pct": 4.4,
+      "sources": "CNBC(2), FT(1)",
+      "sample_headlines": [
+        "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+        "Trump leaves open whether he\u2019ll sign AI chip export control bill",
+        "Oil prices to fall in 2027 as Middle East exports return, Wall Street banks forecast"
       ]
     },
     {
       "topic": "China",
-      "count": 2,
-      "pct": 2.9,
-      "sources": "CNBC(2)",
+      "count": 3,
+      "pct": 4.4,
+      "sources": "CNBC(1), FT(1), Bloomberg(1)",
       "sample_headlines": [
-        "Op-ed: The AI chip exports bill threat most likely to trigger Chinese retaliation",
-        "China's record-low bond yields are stoking worries of a Japan-style stagnation"
+        "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+        "US and China agree 6-month extension to trade truce",
+        "US Stocks Rally as Nvidia Rebounds, China Trade Truce Extended"
       ]
     },
     {
       "topic": "Fiscal / Government spending",
-      "count": 1,
-      "pct": 1.4,
-      "sources": "CNBC(1)",
+      "count": 2,
+      "pct": 2.9,
+      "sources": "CNBC(2)",
       "sample_headlines": [
-        "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected"
+        "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
+        "10-year Treasury yield rises to 5.02% as inflation remains elevated"
       ]
     }
   ]
