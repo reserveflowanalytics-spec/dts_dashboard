@@ -1,114 +1,112 @@
 {
   "dominant": "AI / Tech",
-  "total_headlines": 68,
-  "fetched_at": "2026-12-23T22:01:37.777420+00:00",
+  "total_headlines": 67,
+  "fetched_at": "2026-12-24T22:01:44.126008+00:00",
   "topics": [
     {
       "topic": "AI / Tech",
-      "count": 12,
-      "pct": 17.6,
-      "sources": "CNBC(8), MarketWatch(2), Bloomberg(2)",
+      "count": 13,
+      "pct": 19.4,
+      "sources": "CNBC(9), MarketWatch(2), FT(1), Bloomberg(1)",
       "sample_headlines": [
+        "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
         "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+        "Christmas Eve rally lifts our stocks \u2014 and why we\u2019re not sweating Meta\u2019s glasses setback",
         "Altimeter\u2019s Gerstner got back into buying Nvidia and CoreWeave after stocks got \u2018too cheap to ignore\u2019",
-        "Trump leaves open whether he\u2019ll sign AI chip export control bill",
-        "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
         "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia"
       ]
     },
     {
       "topic": "Iran / Middle East conflict",
-      "count": 5,
-      "pct": 7.4,
-      "sources": "CNBC(3), FT(1), Bloomberg(1)",
+      "count": 6,
+      "pct": 9.0,
+      "sources": "CNBC(3), MarketWatch(1), FT(1), Bloomberg(1)",
       "sample_headlines": [
         "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
+        "AI is accelerating cyberattacks \u2014 experts warn of even more damage in 2027",
         "Trump says 'no immediate plan' for new military action against Iran",
-        "Ukrainian debt \u2018unsustainable,\u2019 IMF warns, ahead of holiday ceasefire with Russia",
-        "Oil prices to fall in 2027 as Middle East exports return, Wall Street banks forecast",
-        "Pension Funds Warn Cyber Spending Will Eat Into Company Profits"
+        "\u2018I\u2019m no Warren Buffett\u2019: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+        "Democrats say they will oppose any US military action in Cuba"
       ]
     },
     {
-      "topic": "Fed / Rates / Inflation",
+      "topic": "Oil / Energy",
       "count": 5,
-      "pct": 7.4,
+      "pct": 7.5,
       "sources": "Bloomberg(3), CNBC(2)",
       "sample_headlines": [
-        "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
-        "10-year Treasury yield rises to 5.02% as inflation remains elevated",
-        "Gold Wavers as Traders Assess Fed Rate Path After Inflation Data",
-        "Treasuries Steady as PCE Inflation Affirms Outlook for Fed Hikes",
-        "MUFG Sees US Two-Year Yield at 3.75% in 2027 on Fed Rate Cuts"
+        "States launch home energy rebates after hiatus \u2014 some consumers can get $14,000 or more",
+        "The controversial Rosebank oil field in Britain highlights a global energy tension",
+        "Latest Oil Market News and Analysis for Dec. 24",
+        "Gold Climbs as Oil Prices Retreat Despite Bets on Fed Rate Hikes",
+        "Ares Fund to Acquire Clean Energy Backer XPLR for $1 Billion"
       ]
     },
     {
       "topic": "Equities / Market moves",
       "count": 5,
-      "pct": 7.4,
-      "sources": "FT(2), Bloomberg(2), MarketWatch(1)",
+      "pct": 7.5,
+      "sources": "Bloomberg(2), CNBC(1), MarketWatch(1), FT(1)",
       "sample_headlines": [
-        "Does the stock market close early tomorrow for Christmas Eve? What\u2019s open on Christmas Day?",
-        "Oil prices to fall in 2027 as Middle East exports return, Wall Street banks forecast",
-        "PwC boss sparked concern by downing whiskey on stage with Jensen Huang",
-        "US Stocks Rally as Nvidia Rebounds, China Trade Truce Extended",
-        "US Stocks Close Higher in Tech-Fueled Rally: Markets Wrap"
+        "Christmas Eve rally lifts our stocks \u2014 and why we\u2019re not sweating Meta\u2019s glasses setback",
+        "Is the stock market open on Christmas? Will the post office deliver mail?",
+        "Wall Street buybacks hit record $1.2tn despite AI spending boom",
+        "A Year of Market Shocks Leaves Wall Street Split on 2027 Trades",
+        "XPLR Infrastructure Soars, SK Hynix Down | Stock Movers"
       ]
     },
     {
-      "topic": "Oil / Energy",
+      "topic": "Fed / Rates / Inflation",
       "count": 4,
-      "pct": 5.9,
-      "sources": "Bloomberg(2), CNBC(1), FT(1)",
+      "pct": 6.0,
+      "sources": "CNBC(2), Bloomberg(2)",
       "sample_headlines": [
-        "States launch home energy rebates after hiatus \u2014 some consumers can get $14,000 or more",
-        "Oil prices to fall in 2027 as Middle East exports return, Wall Street banks forecast",
-        "Latest Oil Market News and Analysis for Dec. 23",
-        "Russian Gasoline Price Rise Slows on Repairs to Some Refineries"
+        "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+        "Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
+        "Gold Climbs as Oil Prices Retreat Despite Bets on Fed Rate Hikes",
+        "Stocks pare gains after final inflation print of the year"
+      ]
+    },
+    {
+      "topic": "China",
+      "count": 4,
+      "pct": 6.0,
+      "sources": "Bloomberg(3), CNBC(1)",
+      "sample_headlines": [
+        "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+        "EM Stocks, Currencies Gain as US-China Trade Truce Extended",
+        "Soy Steady as Market Weighs Extension of US-China Trade Truce",
+        "Stocks edge higher following US-China trade truce extension"
       ]
     },
     {
       "topic": "Crypto",
       "count": 4,
-      "pct": 5.9,
+      "pct": 6.0,
       "sources": "CNBC(3), FT(1)",
       "sample_headlines": [
+        "UAE \u2018Spy Sheikh\u2019 gives up 49% stake in Trump family\u2019s proposed crypto bank, source says",
         "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
-        "UAE \u2018Spy Sheikh\u2019 gives up 49% Trump crypto stake weeks before Democrats gain power",
         "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
-        "Investors backed by powerful UAE royal divest from Trump crypto firm"
+        "Trump family crypto ventures hard hit in digital assets slump"
       ]
     },
     {
       "topic": "Trade / Tariffs",
-      "count": 3,
-      "pct": 4.4,
-      "sources": "CNBC(2), FT(1)",
+      "count": 1,
+      "pct": 1.5,
+      "sources": "CNBC(1)",
       "sample_headlines": [
-        "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-        "Trump leaves open whether he\u2019ll sign AI chip export control bill",
-        "Oil prices to fall in 2027 as Middle East exports return, Wall Street banks forecast"
-      ]
-    },
-    {
-      "topic": "China",
-      "count": 3,
-      "pct": 4.4,
-      "sources": "CNBC(1), FT(1), Bloomberg(1)",
-      "sample_headlines": [
-        "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-        "US and China agree 6-month extension to trade truce",
-        "US Stocks Rally as Nvidia Rebounds, China Trade Truce Extended"
+        "U.S., China extend trade truce by six months as Trump weighs AI chip export bill"
       ]
     },
     {
       "topic": "Fiscal / Government spending",
-      "count": 2,
-      "pct": 2.9,
-      "sources": "CNBC(2)",
+      "count": 1,
+      "pct": 1.5,
+      "sources": "MarketWatch(1)",
       "sample_headlines": [
-        "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
-        "10-year Treasury yield rises to 5.02% as inflation remains elevated"
+        "This new $2,000 charitable tax deduction is another great reason to donate before Dec. 31"
       ]
     }
   ]

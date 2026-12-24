@@ -1,19 +1,19 @@
 {
-  "as_of": "2026-12-22",
-  "computed_at": "2026-12-23T22:01:58Z",
+  "as_of": "2026-12-23",
+  "computed_at": "2026-12-24T22:02:01Z",
   "bias": "BULLISH",
   "conviction": "technicals only",
-  "bias_reason": "SPX 7,318 above SMA20 7,220; long since 2026-12-17; fiscal regime Restrictive does not agree (reported, not acted on).",
-  "action": "Long since 2026-12-17 (7,197). Stop 7,149, trailing 200 points below the 7,349 highest close. The stop is the only exit; closes below SMA20 (7,220) do not exit.",
-  "stop": 7149.16,
+  "bias_reason": "SPX 7,378 above SMA20 7,229; long since 2026-12-17; fiscal regime Restrictive does not agree (reported, not acted on).",
+  "action": "Long since 2026-12-17 (7,197). Stop 7,178, trailing 200 points below the 7,378 highest close. The stop is the only exit; closes below SMA20 (7,229) do not exit.",
+  "stop": 7178.44,
   "signals": {
     "fiscal_regime": "Restrictive",
     "tech_regime": "bullish",
-    "tech_close": 7318.07,
-    "tech_sma20": 7220.12,
+    "tech_close": 7378.44,
+    "tech_sma20": 7228.98,
     "rs_conviction_level": "unknown",
-    "rs_conviction_label": "Moderate \u2014 5/11 pairs aligned with regime",
-    "rs_aligned_pairs": "5/11",
+    "rs_conviction_label": "Moderate \u2014 6/11 pairs aligned with regime",
+    "rs_aligned_pairs": "6/11",
     "tier1_open": true,
     "macro_confluence": "0/3"
   },
@@ -21,31 +21,36 @@
     {
       "pair": "XLY/XLV",
       "rationale": "Discretionary vs healthcare",
-      "roc_20d": 3.86
+      "roc_20d": 3.17
     },
     {
       "pair": "XLY/XLP",
       "rationale": "Consumer discretionary vs staples",
-      "roc_20d": 7.52
+      "roc_20d": 3.76
+    },
+    {
+      "pair": "XLI/XLP",
+      "rationale": "Industrials vs staples",
+      "roc_20d": 7.72
     }
   ],
   "underweight_pairs": [
     {
       "pair": "KRE/XLU",
       "rationale": "Regional banks vs utilities",
-      "roc_20d": -11.5
+      "roc_20d": -12.48
     },
     {
       "pair": "XLB/XLRE",
       "rationale": "Materials vs real estate",
-      "roc_20d": -2.49
+      "roc_20d": -4.45
     },
     {
       "pair": "XLF/XLU",
       "rationale": "Financials vs utilities",
-      "roc_20d": -0.09
+      "roc_20d": -1.36
     }
   ],
   "watch_upgrade": "Fiscal regime turns Supportive -> VERY BULLISH (label only)",
-  "watch_downgrade": "Close at or below the 7,149 stop -> exit, flat"
+  "watch_downgrade": "Close at or below the 7,178 stop -> exit, flat"
 }
