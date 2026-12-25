@@ -1,112 +1,104 @@
 {
   "dominant": "AI / Tech",
-  "total_headlines": 67,
-  "fetched_at": "2026-12-24T22:01:44.126008+00:00",
+  "total_headlines": 47,
+  "fetched_at": "2026-12-25T22:01:29.451899+00:00",
   "topics": [
     {
       "topic": "AI / Tech",
-      "count": 13,
-      "pct": 19.4,
-      "sources": "CNBC(9), MarketWatch(2), FT(1), Bloomberg(1)",
+      "count": 9,
+      "pct": 19.1,
+      "sources": "CNBC(5), MarketWatch(2), FT(2)",
       "sample_headlines": [
+        "AI is accelerating cyberattacks. The playbook looks familiar",
         "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
         "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
         "Christmas Eve rally lifts our stocks \u2014 and why we\u2019re not sweating Meta\u2019s glasses setback",
-        "Altimeter\u2019s Gerstner got back into buying Nvidia and CoreWeave after stocks got \u2018too cheap to ignore\u2019",
-        "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia"
+        "AI is accelerating cyberattacks \u2014 experts warn of even more damage in 2027"
       ]
     },
     {
       "topic": "Iran / Middle East conflict",
       "count": 6,
-      "pct": 9.0,
-      "sources": "CNBC(3), MarketWatch(1), FT(1), Bloomberg(1)",
+      "pct": 12.8,
+      "sources": "FT(3), CNBC(2), MarketWatch(1)",
       "sample_headlines": [
         "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
         "AI is accelerating cyberattacks \u2014 experts warn of even more damage in 2027",
-        "Trump says 'no immediate plan' for new military action against Iran",
         "\u2018I\u2019m no Warren Buffett\u2019: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-        "Democrats say they will oppose any US military action in Cuba"
-      ]
-    },
-    {
-      "topic": "Oil / Energy",
-      "count": 5,
-      "pct": 7.5,
-      "sources": "Bloomberg(3), CNBC(2)",
-      "sample_headlines": [
-        "States launch home energy rebates after hiatus \u2014 some consumers can get $14,000 or more",
-        "The controversial Rosebank oil field in Britain highlights a global energy tension",
-        "Latest Oil Market News and Analysis for Dec. 24",
-        "Gold Climbs as Oil Prices Retreat Despite Bets on Fed Rate Hikes",
-        "Ares Fund to Acquire Clean Energy Backer XPLR for $1 Billion"
+        "How the Gulf conflict reshaped the global airline map",
+        "US chip controls would cause \u2018massive shocks\u2019 to supply chains, warns China"
       ]
     },
     {
       "topic": "Equities / Market moves",
-      "count": 5,
-      "pct": 7.5,
-      "sources": "Bloomberg(2), CNBC(1), MarketWatch(1), FT(1)",
+      "count": 6,
+      "pct": 12.8,
+      "sources": "FT(3), CNBC(1), MarketWatch(1), Bloomberg(1)",
       "sample_headlines": [
         "Christmas Eve rally lifts our stocks \u2014 and why we\u2019re not sweating Meta\u2019s glasses setback",
         "Is the stock market open on Christmas? Will the post office deliver mail?",
-        "Wall Street buybacks hit record $1.2tn despite AI spending boom",
-        "A Year of Market Shocks Leaves Wall Street Split on 2027 Trades",
-        "XPLR Infrastructure Soars, SK Hynix Down | Stock Movers"
-      ]
-    },
-    {
-      "topic": "Fed / Rates / Inflation",
-      "count": 4,
-      "pct": 6.0,
-      "sources": "CNBC(2), Bloomberg(2)",
-      "sample_headlines": [
-        "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
-        "Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
-        "Gold Climbs as Oil Prices Retreat Despite Bets on Fed Rate Hikes",
-        "Stocks pare gains after final inflation print of the year"
+        "Gold to recover in 2027 after savage year-end sell-off, say Wall Street banks",
+        "Finland says downed object was probably a Russian cruise missile",
+        "Suite spot: how 5-star hotels are bucking luxury downturn"
       ]
     },
     {
       "topic": "China",
       "count": 4,
-      "pct": 6.0,
-      "sources": "Bloomberg(3), CNBC(1)",
+      "pct": 8.5,
+      "sources": "Bloomberg(2), CNBC(1), FT(1)",
       "sample_headlines": [
         "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-        "EM Stocks, Currencies Gain as US-China Trade Truce Extended",
-        "Soy Steady as Market Weighs Extension of US-China Trade Truce",
-        "Stocks edge higher following US-China trade truce extension"
+        "US chip controls would cause \u2018massive shocks\u2019 to supply chains, warns China",
+        "China\u2019s Central Bank Flags Bond-Market Risks After Yields Slide",
+        "China Stocks Erase Rally Sparked by Authorities\u2019 Rare Midday Vow"
       ]
     },
     {
-      "topic": "Crypto",
-      "count": 4,
-      "pct": 6.0,
-      "sources": "CNBC(3), FT(1)",
+      "topic": "Oil / Energy",
+      "count": 2,
+      "pct": 4.3,
+      "sources": "CNBC(1), Bloomberg(1)",
       "sample_headlines": [
-        "UAE \u2018Spy Sheikh\u2019 gives up 49% stake in Trump family\u2019s proposed crypto bank, source says",
-        "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
-        "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
-        "Trump family crypto ventures hard hit in digital assets slump"
+        "The controversial Rosebank oil field in Britain highlights a global energy tension",
+        "Everybody\u2019s Business: In a Year of Runaway Inflation, Oil Prices Cool"
+      ]
+    },
+    {
+      "topic": "Fed / Rates / Inflation",
+      "count": 2,
+      "pct": 4.3,
+      "sources": "FT(1), Bloomberg(1)",
+      "sample_headlines": [
+        "Amazon opens door to AI shopping assistants despite ad revenue threat",
+        "Everybody\u2019s Business: In a Year of Runaway Inflation, Oil Prices Cool"
+      ]
+    },
+    {
+      "topic": "Recession / Slowdown",
+      "count": 1,
+      "pct": 2.1,
+      "sources": "FT(1)",
+      "sample_headlines": [
+        "Suite spot: how 5-star hotels are bucking luxury downturn"
       ]
     },
     {
       "topic": "Trade / Tariffs",
       "count": 1,
-      "pct": 1.5,
+      "pct": 2.1,
       "sources": "CNBC(1)",
       "sample_headlines": [
         "U.S., China extend trade truce by six months as Trump weighs AI chip export bill"
       ]
     },
     {
-      "topic": "Fiscal / Government spending",
+      "topic": "Crypto",
       "count": 1,
-      "pct": 1.5,
-      "sources": "MarketWatch(1)",
+      "pct": 2.1,
+      "sources": "CNBC(1)",
       "sample_headlines": [
-        "This new $2,000 charitable tax deduction is another great reason to donate before Dec. 31"
+        "UAE \u2018Spy Sheikh\u2019 gives up 49% stake in Trump family\u2019s proposed crypto bank, source says"
       ]
     }
   ]
