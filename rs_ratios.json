@@ -1,25 +1,25 @@
 {
-  "generated": "2026-12-25",
+  "generated": "2026-12-26",
   "regime": "Restrictive",
   "fiscal_momentum": -6040.0,
   "tga_trend": "Drawing",
   "etf_prices": {
+    "HYG": 76.2,
     "XLE": 61.54,
-    "GLD": 331.31,
-    "XLI": 168.57,
-    "XLF": 55.52,
-    "XLU": 43.35,
-    "XLB": 49.31,
     "TLT": 79.89,
     "XLV": 179.76,
-    "XLK": 166.81,
-    "HYG": 76.2,
     "XLRE": 44.64,
+    "XLK": 166.81,
     "KRE": 61.01,
-    "IWM": 266.77,
+    "XLU": 43.35,
+    "XLF": 55.52,
     "XLP": 88.37,
+    "IWM": 266.77,
     "SPY": 734.44,
-    "XLY": 118.39
+    "XLI": 168.57,
+    "XLY": 118.39,
+    "GLD": 331.31,
+    "XLB": 49.31
   },
   "pairs": [
     {

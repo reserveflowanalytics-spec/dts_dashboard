@@ -1,101 +1,83 @@
 {
-  "dominant": "AI / Tech",
-  "total_headlines": 47,
-  "fetched_at": "2026-12-25T22:01:29.451899+00:00",
+  "dominant": "No clear dominant narrative",
+  "total_headlines": 36,
+  "fetched_at": "2026-12-26T22:01:16.091713+00:00",
   "topics": [
     {
       "topic": "AI / Tech",
-      "count": 9,
-      "pct": 19.1,
-      "sources": "CNBC(5), MarketWatch(2), FT(2)",
+      "count": 4,
+      "pct": 11.1,
+      "sources": "CNBC(2), MarketWatch(1), FT(1)",
       "sample_headlines": [
-        "AI is accelerating cyberattacks. The playbook looks familiar",
-        "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
-        "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-        "Christmas Eve rally lifts our stocks \u2014 and why we\u2019re not sweating Meta\u2019s glasses setback",
-        "AI is accelerating cyberattacks \u2014 experts warn of even more damage in 2027"
+        "An AI attack on a central bank and UBS in Miami? One bank\u2019s 10 wild predictions for 2027",
+        "Tech CEO\u2019s top interview tip: Be ready to explain how you caught AI mistakes",
+        "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
+        "Amazon falls further behind Starlink in satellite internet race"
       ]
     },
     {
       "topic": "Iran / Middle East conflict",
-      "count": 6,
-      "pct": 12.8,
-      "sources": "FT(3), CNBC(2), MarketWatch(1)",
+      "count": 2,
+      "pct": 5.6,
+      "sources": "CNBC(1), FT(1)",
       "sample_headlines": [
-        "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
-        "AI is accelerating cyberattacks \u2014 experts warn of even more damage in 2027",
-        "\u2018I\u2019m no Warren Buffett\u2019: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-        "How the Gulf conflict reshaped the global airline map",
-        "US chip controls would cause \u2018massive shocks\u2019 to supply chains, warns China"
-      ]
-    },
-    {
-      "topic": "Equities / Market moves",
-      "count": 6,
-      "pct": 12.8,
-      "sources": "FT(3), CNBC(1), MarketWatch(1), Bloomberg(1)",
-      "sample_headlines": [
-        "Christmas Eve rally lifts our stocks \u2014 and why we\u2019re not sweating Meta\u2019s glasses setback",
-        "Is the stock market open on Christmas? Will the post office deliver mail?",
-        "Gold to recover in 2027 after savage year-end sell-off, say Wall Street banks",
-        "Finland says downed object was probably a Russian cruise missile",
-        "Suite spot: how 5-star hotels are bucking luxury downturn"
-      ]
-    },
-    {
-      "topic": "China",
-      "count": 4,
-      "pct": 8.5,
-      "sources": "Bloomberg(2), CNBC(1), FT(1)",
-      "sample_headlines": [
-        "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-        "US chip controls would cause \u2018massive shocks\u2019 to supply chains, warns China",
-        "China\u2019s Central Bank Flags Bond-Market Risks After Yields Slide",
-        "China Stocks Erase Rally Sparked by Authorities\u2019 Rare Midday Vow"
+        "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+        "Russia launches missile strikes on Ukraine as ceasefire ends"
       ]
     },
     {
       "topic": "Oil / Energy",
       "count": 2,
-      "pct": 4.3,
-      "sources": "CNBC(1), Bloomberg(1)",
+      "pct": 5.6,
+      "sources": "Bloomberg(2)",
       "sample_headlines": [
-        "The controversial Rosebank oil field in Britain highlights a global energy tension",
-        "Everybody\u2019s Business: In a Year of Runaway Inflation, Oil Prices Cool"
+        "Russian LNG Rushes to Make It to EU Before Looming Import Ban",
+        "Petroecuador Halts Output at Key Refinery After El Ni\u00f1o Floods"
       ]
     },
     {
-      "topic": "Fed / Rates / Inflation",
+      "topic": "China",
       "count": 2,
-      "pct": 4.3,
+      "pct": 5.6,
       "sources": "FT(1), Bloomberg(1)",
       "sample_headlines": [
-        "Amazon opens door to AI shopping assistants despite ad revenue threat",
-        "Everybody\u2019s Business: In a Year of Runaway Inflation, Oil Prices Cool"
+        "China on course for $300bn tax record after crackdown on wealthy",
+        "China Plans Controls for Solar, Battery Output Capacity in 2027"
       ]
     },
     {
-      "topic": "Recession / Slowdown",
-      "count": 1,
-      "pct": 2.1,
-      "sources": "FT(1)",
+      "topic": "Equities / Market moves",
+      "count": 2,
+      "pct": 5.6,
+      "sources": "FT(2)",
       "sample_headlines": [
-        "Suite spot: how 5-star hotels are bucking luxury downturn"
+        "The wild year in the world\u2019s hottest stock market",
+        "China on course for $300bn tax record after crackdown on wealthy"
+      ]
+    },
+    {
+      "topic": "Fiscal / Government spending",
+      "count": 2,
+      "pct": 5.6,
+      "sources": "MarketWatch(1), FT(1)",
+      "sample_headlines": [
+        "Gifting $19,000 tax-free sounds simple \u2014 until family expectations and strings attached get in the way",
+        "China on course for $300bn tax record after crackdown on wealthy"
       ]
     },
     {
       "topic": "Trade / Tariffs",
       "count": 1,
-      "pct": 2.1,
-      "sources": "CNBC(1)",
+      "pct": 2.8,
+      "sources": "Bloomberg(1)",
       "sample_headlines": [
-        "U.S., China extend trade truce by six months as Trump weighs AI chip export bill"
+        "Russian LNG Rushes to Make It to EU Before Looming Import Ban"
       ]
     },
     {
       "topic": "Crypto",
       "count": 1,
-      "pct": 2.1,
+      "pct": 2.8,
       "sources": "CNBC(1)",
       "sample_headlines": [
         "UAE \u2018Spy Sheikh\u2019 gives up 49% stake in Trump family\u2019s proposed crypto bank, source says"
