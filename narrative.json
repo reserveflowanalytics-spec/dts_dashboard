@@ -1,86 +1,82 @@
 {
-  "dominant": "No clear dominant narrative",
-  "total_headlines": 36,
-  "fetched_at": "2026-12-26T22:01:16.091713+00:00",
+  "dominant": "Equities / Market moves",
+  "total_headlines": 38,
+  "fetched_at": "2026-12-27T22:01:29.905640+00:00",
   "topics": [
     {
+      "topic": "Equities / Market moves",
+      "count": 9,
+      "pct": 23.7,
+      "sources": "MarketWatch(3), FT(2), Bloomberg(2), CNBC(1), Google News(1)",
+      "sample_headlines": [
+        "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
+        "The stock market hasn\u2019t bottomed yet. Here\u2019s why I\u2019m buying anyway.",
+        "Why history gives the stock market a 74.1% chance of rising again in 2027",
+        "Wall Street\u2019s big year-end worry: Will Santa skip town for the 4th year in a row?",
+        "The Stock Market Sounds an Alarm as Investors Get Bad News About President Trump\u2019s Economy - Yahoo Finance"
+      ]
+    },
+    {
       "topic": "AI / Tech",
-      "count": 4,
-      "pct": 11.1,
-      "sources": "CNBC(2), MarketWatch(1), FT(1)",
+      "count": 6,
+      "pct": 15.8,
+      "sources": "CNBC(2), Bloomberg(2), MarketWatch(1), FT(1)",
       "sample_headlines": [
         "An AI attack on a central bank and UBS in Miami? One bank\u2019s 10 wild predictions for 2027",
-        "Tech CEO\u2019s top interview tip: Be ready to explain how you caught AI mistakes",
+        "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
         "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
-        "Amazon falls further behind Starlink in satellite internet race"
+        "AI debt insurance cost surges to record level",
+        "12 Defining Market\u00a0Trades of 2026:\u00a0Iran War Bets, AI Riches, Polymarket Profit"
       ]
     },
     {
       "topic": "Iran / Middle East conflict",
-      "count": 2,
-      "pct": 5.6,
-      "sources": "CNBC(1), FT(1)",
+      "count": 5,
+      "pct": 13.2,
+      "sources": "CNBC(2), FT(2), Bloomberg(1)",
       "sample_headlines": [
+        "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
         "U.S. Navy warship spotted off Cuba as fears of a strike grow",
-        "Russia launches missile strikes on Ukraine as ceasefire ends"
-      ]
-    },
-    {
-      "topic": "Oil / Energy",
-      "count": 2,
-      "pct": 5.6,
-      "sources": "Bloomberg(2)",
-      "sample_headlines": [
-        "Russian LNG Rushes to Make It to EU Before Looming Import Ban",
-        "Petroecuador Halts Output at Key Refinery After El Ni\u00f1o Floods"
+        "US builds up military presence near Cuba as speculation of strike mounts",
+        "Kremlin\u2019s war against Ukraine spills across borders",
+        "12 Defining Market\u00a0Trades of 2026:\u00a0Iran War Bets, AI Riches, Polymarket Profit"
       ]
     },
     {
       "topic": "China",
       "count": 2,
-      "pct": 5.6,
-      "sources": "FT(1), Bloomberg(1)",
+      "pct": 5.3,
+      "sources": "CNBC(1), Bloomberg(1)",
       "sample_headlines": [
-        "China on course for $300bn tax record after crackdown on wealthy",
-        "China Plans Controls for Solar, Battery Output Capacity in 2027"
+        "China's lookalike cars are forcing Western automakers into a fight on two fronts",
+        "China\u2019s Stock Market Group Calls for Coordinated Support: Report"
       ]
     },
     {
-      "topic": "Equities / Market moves",
-      "count": 2,
-      "pct": 5.6,
-      "sources": "FT(2)",
+      "topic": "Oil / Energy",
+      "count": 1,
+      "pct": 2.6,
+      "sources": "CNBC(1)",
       "sample_headlines": [
-        "The wild year in the world\u2019s hottest stock market",
-        "China on course for $300bn tax record after crackdown on wealthy"
+        "Iran's nuclear activities are 'stronger than before,' atomic energy chief says"
       ]
     },
     {
-      "topic": "Fiscal / Government spending",
-      "count": 2,
-      "pct": 5.6,
-      "sources": "MarketWatch(1), FT(1)",
+      "topic": "Fed / Rates / Inflation",
+      "count": 1,
+      "pct": 2.6,
+      "sources": "Bloomberg(1)",
       "sample_headlines": [
-        "Gifting $19,000 tax-free sounds simple \u2014 until family expectations and strings attached get in the way",
-        "China on course for $300bn tax record after crackdown on wealthy"
+        "US Bond Market Focus Turns to Fed Minutes in Last Week of Year"
       ]
     },
     {
       "topic": "Trade / Tariffs",
       "count": 1,
-      "pct": 2.8,
-      "sources": "Bloomberg(1)",
-      "sample_headlines": [
-        "Russian LNG Rushes to Make It to EU Before Looming Import Ban"
-      ]
-    },
-    {
-      "topic": "Crypto",
-      "count": 1,
-      "pct": 2.8,
+      "pct": 2.6,
       "sources": "CNBC(1)",
       "sample_headlines": [
-        "UAE \u2018Spy Sheikh\u2019 gives up 49% stake in Trump family\u2019s proposed crypto bank, source says"
+        "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio"
       ]
     }
   ]
