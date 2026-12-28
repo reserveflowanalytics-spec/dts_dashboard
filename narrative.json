@@ -1,82 +1,105 @@
 {
-  "dominant": "Equities / Market moves",
-  "total_headlines": 38,
-  "fetched_at": "2026-12-27T22:01:29.905640+00:00",
+  "dominant": "Iran / Middle East conflict",
+  "total_headlines": 61,
+  "fetched_at": "2026-12-28T22:01:46.382245+00:00",
   "topics": [
     {
-      "topic": "Equities / Market moves",
-      "count": 9,
-      "pct": 23.7,
-      "sources": "MarketWatch(3), FT(2), Bloomberg(2), CNBC(1), Google News(1)",
+      "topic": "Iran / Middle East conflict",
+      "count": 16,
+      "pct": 26.2,
+      "sources": "Bloomberg(9), FT(4), CNBC(2), MarketWatch(1)",
       "sample_headlines": [
-        "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
-        "The stock market hasn\u2019t bottomed yet. Here\u2019s why I\u2019m buying anyway.",
-        "Why history gives the stock market a 74.1% chance of rising again in 2027",
-        "Wall Street\u2019s big year-end worry: Will Santa skip town for the 4th year in a row?",
-        "The Stock Market Sounds an Alarm as Investors Get Bad News About President Trump\u2019s Economy - Yahoo Finance"
+        "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
+        "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
+        "Social Security\u2019s new name for age 62 comes with a warning \u2014 a \u2018minimum\u2019 claim could now lock in a 45% cut for life",
+        "Trump gives Cuba a \u2018short\u2019 window to negotiate after US strikes",
+        "Democrats move to block further strikes as international condemnation grows"
+      ]
+    },
+    {
+      "topic": "Equities / Market moves",
+      "count": 11,
+      "pct": 18.0,
+      "sources": "Bloomberg(5), CNBC(3), MarketWatch(2), FT(1)",
+      "sample_headlines": [
+        "FAA bars U.S. commercial flights from Cuban airspace after attack, flights rerouted",
+        "U.S. investors double down on domestic prediction markets after regulatory losses in India",
+        "Op-ed: The hidden economic cost of the U.S. measles resurgence",
+        "Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears",
+        "The \u2018Dogs of the Dow\u2019 have lagged the S&P 500 for years. This blue-chip strategy does better."
       ]
     },
     {
       "topic": "AI / Tech",
-      "count": 6,
-      "pct": 15.8,
-      "sources": "CNBC(2), Bloomberg(2), MarketWatch(1), FT(1)",
+      "count": 8,
+      "pct": 13.1,
+      "sources": "CNBC(3), Bloomberg(3), MarketWatch(2)",
       "sample_headlines": [
-        "An AI attack on a central bank and UBS in Miami? One bank\u2019s 10 wild predictions for 2027",
-        "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
-        "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
-        "AI debt insurance cost surges to record level",
-        "12 Defining Market\u00a0Trades of 2026:\u00a0Iran War Bets, AI Riches, Polymarket Profit"
-      ]
-    },
-    {
-      "topic": "Iran / Middle East conflict",
-      "count": 5,
-      "pct": 13.2,
-      "sources": "CNBC(2), FT(2), Bloomberg(1)",
-      "sample_headlines": [
-        "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
-        "U.S. Navy warship spotted off Cuba as fears of a strike grow",
-        "US builds up military presence near Cuba as speculation of strike mounts",
-        "Kremlin\u2019s war against Ukraine spills across borders",
-        "12 Defining Market\u00a0Trades of 2026:\u00a0Iran War Bets, AI Riches, Polymarket Profit"
-      ]
-    },
-    {
-      "topic": "China",
-      "count": 2,
-      "pct": 5.3,
-      "sources": "CNBC(1), Bloomberg(1)",
-      "sample_headlines": [
-        "China's lookalike cars are forcing Western automakers into a fight on two fronts",
-        "China\u2019s Stock Market Group Calls for Coordinated Support: Report"
+        "Nvidia may be a coiled spring. Here's how Mike Khouw is trading it",
+        "From AI bets to oil shocks: Turbulent 2026 in six charts",
+        "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+        "The \u2018Dogs of the Dow\u2019 have lagged the S&P 500 for years. This blue-chip strategy does better.",
+        "It\u2019s not just chips \u2014 how new controls on exports to China could hit the broader AI trade"
       ]
     },
     {
       "topic": "Oil / Energy",
-      "count": 1,
-      "pct": 2.6,
-      "sources": "CNBC(1)",
+      "count": 6,
+      "pct": 9.8,
+      "sources": "CNBC(3), Bloomberg(2), MarketWatch(1)",
       "sample_headlines": [
-        "Iran's nuclear activities are 'stronger than before,' atomic energy chief says"
-      ]
-    },
-    {
-      "topic": "Fed / Rates / Inflation",
-      "count": 1,
-      "pct": 2.6,
-      "sources": "Bloomberg(1)",
-      "sample_headlines": [
-        "US Bond Market Focus Turns to Fed Minutes in Last Week of Year"
+        "Nvidia may be a coiled spring. Here's how Mike Khouw is trading it",
+        "From AI bets to oil shocks: Turbulent 2026 in six charts",
+        "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
+        "Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears",
+        "Latest Oil Market News and Analysis for Dec. 28"
       ]
     },
     {
       "topic": "Trade / Tariffs",
-      "count": 1,
-      "pct": 2.6,
-      "sources": "CNBC(1)",
+      "count": 5,
+      "pct": 8.2,
+      "sources": "CNBC(2), MarketWatch(1), FT(1), Bloomberg(1)",
       "sample_headlines": [
-        "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio"
+        "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
+        "Trump says he will let export control bill become law without his signature",
+        "It\u2019s not just chips \u2014 how new controls on exports to China could hit the broader AI trade",
+        "Trump will not sign China export controls bill but says it will become law",
+        "US Stocks Slip as Trump Says He Won\u2019t Veto Curbs on Chip Exports"
+      ]
+    },
+    {
+      "topic": "China",
+      "count": 5,
+      "pct": 8.2,
+      "sources": "FT(2), CNBC(1), MarketWatch(1), Bloomberg(1)",
+      "sample_headlines": [
+        "China's lookalike cars are forcing Western automakers into a fight on two fronts",
+        "It\u2019s not just chips \u2014 how new controls on exports to China could hit the broader AI trade",
+        "China puts brakes on infrastructure spending splurge",
+        "Trump will not sign China export controls bill but says it will become law",
+        "Soybeans, Grains Tumble as US Chip Curbs Risk China Retaliation"
+      ]
+    },
+    {
+      "topic": "Fed / Rates / Inflation",
+      "count": 3,
+      "pct": 4.9,
+      "sources": "MarketWatch(2), CNBC(1)",
+      "sample_headlines": [
+        "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+        "Trump calls the Fed America\u2019s biggest enemy. Here\u2019s why \u2014 and why he can\u2019t stop rate hikes.",
+        "Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears"
+      ]
+    },
+    {
+      "topic": "Fiscal / Government spending",
+      "count": 2,
+      "pct": 3.3,
+      "sources": "MarketWatch(1), Bloomberg(1)",
+      "sample_headlines": [
+        "Gifting $19,000 tax-free sounds simple \u2014 until family expectations and strings attached get in the way",
+        "Brazil Treasury Projects Rising Gross Debt in Lula\u2019s Fourth Term"
       ]
     }
   ]
