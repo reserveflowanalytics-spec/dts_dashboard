@@ -1,16 +1,16 @@
 {
-  "as_of": "2026-12-24",
-  "computed_at": "2026-12-28T22:02:07Z",
+  "as_of": "2026-12-28",
+  "computed_at": "2026-12-29T22:02:16Z",
   "bias": "BULLISH",
   "conviction": "technicals only",
-  "bias_reason": "SPX 7,431 above SMA20 7,241; long since 2026-12-17; fiscal regime Restrictive does not agree (reported, not acted on).",
-  "action": "Long since 2026-12-17 (7,197). Stop 7,231, trailing 200 points below the 7,431 highest close. The stop is the only exit; closes below SMA20 (7,241) do not exit.",
+  "bias_reason": "SPX 7,419 above SMA20 7,247; long since 2026-12-17; fiscal regime Restrictive does not agree (reported, not acted on).",
+  "action": "Long since 2026-12-17 (7,197). Stop 7,231, trailing 200 points below the 7,431 highest close. The stop is the only exit; closes below SMA20 (7,247) do not exit.",
   "stop": 7230.93,
   "signals": {
     "fiscal_regime": "Restrictive",
     "tech_regime": "bullish",
-    "tech_close": 7430.93,
-    "tech_sma20": 7241.39,
+    "tech_close": 7418.97,
+    "tech_sma20": 7247.46,
     "rs_conviction_level": "unknown",
     "rs_conviction_label": "Moderate \u2014 7/11 pairs aligned with regime",
     "rs_aligned_pairs": "7/11",
@@ -21,34 +21,34 @@
     {
       "pair": "XLY/XLV",
       "rationale": "Discretionary vs healthcare",
-      "roc_20d": 2.35
+      "roc_20d": 0.16
     },
     {
       "pair": "XLY/XLP",
       "rationale": "Consumer discretionary vs staples",
-      "roc_20d": 4.23
+      "roc_20d": 1.74
     },
     {
       "pair": "XLI/XLP",
       "rationale": "Industrials vs staples",
-      "roc_20d": 7.24
+      "roc_20d": 5.65
     }
   ],
   "underweight_pairs": [
     {
       "pair": "KRE/XLU",
       "rationale": "Regional banks vs utilities",
-      "roc_20d": -12.07
+      "roc_20d": -12.45
     },
     {
       "pair": "XLB/XLRE",
       "rationale": "Materials vs real estate",
-      "roc_20d": -5.84
+      "roc_20d": -6.71
     },
     {
       "pair": "XLF/XLU",
       "rationale": "Financials vs utilities",
-      "roc_20d": -1.33
+      "roc_20d": -2.26
     }
   ],
   "watch_upgrade": "Fiscal regime turns Supportive -> VERY BULLISH (label only)",
