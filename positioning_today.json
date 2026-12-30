@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-28",
-  "computed_at": "2026-12-30T09:47:19Z",
+  "as_of": "2026-12-29",
+  "computed_at": "2026-12-30T22:02:04Z",
   "bias": "BULLISH",
   "conviction": "technicals only",
   "bias_reason": "SPX 7,393 above SMA20 7,250; long since 2026-12-17; fiscal regime Restrictive does not agree (reported, not acted on).",
@@ -11,44 +11,29 @@
     "tech_regime": "bullish",
     "tech_close": 7393.4,
     "tech_sma20": 7249.9,
-    "rs_conviction_level": "unknown",
-    "rs_conviction_label": "Moderate \u2014 7/11 pairs aligned with regime",
-    "rs_aligned_pairs": "7/11",
+    "rs_conviction_level": "low",
+    "rs_conviction_label": "Low \u2014 only 3/11 pairs aligned, mixed signals",
+    "rs_aligned_pairs": "3/11",
     "tier1_open": true,
     "macro_confluence": "0/3"
   },
   "overweight_pairs": [
     {
-      "pair": "XLY/XLV",
-      "rationale": "Discretionary vs healthcare",
-      "roc_20d": 0.16
-    },
-    {
-      "pair": "XLY/XLP",
-      "rationale": "Consumer discretionary vs staples",
-      "roc_20d": 1.74
-    },
-    {
       "pair": "XLI/XLP",
       "rationale": "Industrials vs staples",
-      "roc_20d": 5.65
+      "roc_20d": 2.84
     }
   ],
   "underweight_pairs": [
     {
       "pair": "KRE/XLU",
       "rationale": "Regional banks vs utilities",
-      "roc_20d": -12.45
+      "roc_20d": -11.97
     },
     {
       "pair": "XLB/XLRE",
       "rationale": "Materials vs real estate",
-      "roc_20d": -6.71
-    },
-    {
-      "pair": "XLF/XLU",
-      "rationale": "Financials vs utilities",
-      "roc_20d": -2.26
+      "roc_20d": -6.26
     }
   ],
   "watch_upgrade": "Fiscal regime turns Supportive -> VERY BULLISH (label only)",
