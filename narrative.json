@@ -1,108 +1,117 @@
 {
-  "dominant": "AI / Tech",
-  "total_headlines": 70,
-  "fetched_at": "2026-12-30T22:01:41.811612+00:00",
+  "dominant": "Iran / Middle East conflict",
+  "total_headlines": 65,
+  "fetched_at": "2026-12-31T22:01:44.867056+00:00",
   "topics": [
     {
-      "topic": "AI / Tech",
-      "count": 11,
-      "pct": 15.7,
-      "sources": "CNBC(4), FT(3), MarketWatch(2), Bloomberg(2)",
-      "sample_headlines": [
-        "Google says the Gemini hack was material. It hasn\u2019t said why",
-        "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
-        "Google says attacker stole code of Gemini AI models in cyber breach",
-        "Amazon shares are doing something unusual",
-        "Palantir deepens U.S. defense ties, with Pentagon AI revenue set to double in 2027, analyst says"
-      ]
-    },
-    {
-      "topic": "Fed / Rates / Inflation",
-      "count": 10,
-      "pct": 14.3,
-      "sources": "Bloomberg(5), CNBC(2), MarketWatch(2), FT(1)",
-      "sample_headlines": [
-        "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
-        "Short-term Treasury yields inch lower as investors assess Fed minutes",
-        "Fed officials backed more aggressive rate hikes in 2027 after inflation fight \u2018stalled\u2019",
-        "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here\u2019s how stocks have typically performed.",
-        "US stocks slip after Fed minutes hint at further rate rises"
-      ]
-    },
-    {
       "topic": "Iran / Middle East conflict",
-      "count": 6,
-      "pct": 8.6,
-      "sources": "CNBC(3), FT(3)",
+      "count": 14,
+      "pct": 21.5,
+      "sources": "CNBC(7), Bloomberg(5), MarketWatch(1), FT(1)",
       "sample_headlines": [
-        "Trump's Cuba strikes raise stakes for Rubio in 2028",
-        "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
-        "What Trump\u2019s Cuba strike could mean for China\u2019s Taiwan plans",
-        "US strikes won\u2019t deliver a brighter future for Cuba",
-        "US debt crisis may be only way to force fiscal reform, warns senator"
+        "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+        "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+        "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+        "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+        "Your boss can put $5,400 toward your student loans in 2027. Here's what to know"
       ]
     },
     {
       "topic": "Equities / Market moves",
-      "count": 5,
-      "pct": 7.1,
-      "sources": "CNBC(3), FT(1), Bloomberg(1)",
+      "count": 11,
+      "pct": 16.9,
+      "sources": "Bloomberg(4), CNBC(3), FT(3), MarketWatch(1)",
       "sample_headlines": [
         "Bombshell court ruling takes down one of crypto\u2019s hottest trades",
         "From diamonds to wine, luxury investments are in a downturn \u2014 but 'emotional dividends' are paying out",
         "China's stock market is headed for its worst year since 2022. Here\u2019s what to expect in 2027",
-        "Five tech giants on track to spend $1.2tn next year as AI dominates Wall Street",
-        "US Futures Edge Higher After S&P 500 \u2018Death Cross\u2019 Signals Bearish Trend"
+        "How the stock market has been transformed heading into 2027",
+        "Copper surges after Trump imposes new tariff"
+      ]
+    },
+    {
+      "topic": "AI / Tech",
+      "count": 8,
+      "pct": 12.3,
+      "sources": "CNBC(3), FT(3), MarketWatch(1), Bloomberg(1)",
+      "sample_headlines": [
+        "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+        "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
+        "Google says the Gemini hack was material. It hasn\u2019t said why",
+        "Nvidia\u2019s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
+        "Groq seeks to dismiss lawsuit over $20bn Nvidia licensing deal"
       ]
     },
     {
       "topic": "Oil / Energy",
+      "count": 7,
+      "pct": 10.8,
+      "sources": "Bloomberg(4), CNBC(2), FT(1)",
+      "sample_headlines": [
+        "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+        "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+        "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
+        "Emerging Stocks Clutch Fourth Year of Gains as Oil Heralds Risk",
+        "Stocks Slide as Oil Surges on Fresh War Worries"
+      ]
+    },
+    {
+      "topic": "Fed / Rates / Inflation",
       "count": 3,
-      "pct": 4.3,
+      "pct": 4.6,
       "sources": "CNBC(1), FT(1), Bloomberg(1)",
       "sample_headlines": [
-        "How Trump is wielding Venezuela's oil to push for regime change in Cuba",
-        "Oil shocks, AI jitters and a crypto crash \u2014 2026 in charts",
-        "Latest Oil Market News and Analysis for Dec. 30"
+        "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+        "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
+        "Gold Set for Worst Year Since 2013 as War and Rate Hikes Bite"
       ]
     },
     {
       "topic": "China",
       "count": 3,
-      "pct": 4.3,
-      "sources": "CNBC(2), Bloomberg(1)",
+      "pct": 4.6,
+      "sources": "CNBC(3)",
       "sample_headlines": [
-        "What Trump\u2019s Cuba strike could mean for China\u2019s Taiwan plans",
-        "China's stock market is headed for its worst year since 2022. Here\u2019s what to expect in 2027",
-        "Ex-WilmerHale Lawyer Probed Over Chinese Espionage Allegation"
-      ]
-    },
-    {
-      "topic": "Crypto",
-      "count": 3,
-      "pct": 4.3,
-      "sources": "CNBC(2), FT(1)",
-      "sample_headlines": [
-        "Bombshell court ruling takes down one of crypto\u2019s hottest trades",
-        "The boldest bitcoin predictions for 2027 are in \u2014 from $25,000 to $150,000",
-        "Oil shocks, AI jitters and a crypto crash \u2014 2026 in charts"
+        "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+        "China's factory activity contracts for a third straight month",
+        "China's stock market is headed for its worst year since 2022. Here\u2019s what to expect in 2027"
       ]
     },
     {
       "topic": "Fiscal / Government spending",
       "count": 3,
-      "pct": 4.3,
-      "sources": "CNBC(1), MarketWatch(1), FT(1)",
+      "pct": 4.6,
+      "sources": "CNBC(1), FT(1), Bloomberg(1)",
       "sample_headlines": [
-        "Short-term Treasury yields inch lower as investors assess Fed minutes",
-        "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here\u2019s how stocks have typically performed.",
-        "US debt crisis may be only way to force fiscal reform, warns senator"
+        "This tiny Asian country is set to be the first to fly tourists in air taxis",
+        "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
+        "US Treasury Benchmark Ends the Year at Highest Level Since 1999"
+      ]
+    },
+    {
+      "topic": "Trade / Tariffs",
+      "count": 2,
+      "pct": 3.1,
+      "sources": "CNBC(1), FT(1)",
+      "sample_headlines": [
+        "Copper prices jump the most since July 2025 after Trump\u2019s 15% tariff",
+        "Copper surges after Trump imposes new tariff"
+      ]
+    },
+    {
+      "topic": "Crypto",
+      "count": 2,
+      "pct": 3.1,
+      "sources": "CNBC(2)",
+      "sample_headlines": [
+        "Bombshell court ruling takes down one of crypto\u2019s hottest trades",
+        "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion"
       ]
     },
     {
       "topic": "Recession / Slowdown",
       "count": 1,
-      "pct": 1.4,
+      "pct": 1.5,
       "sources": "CNBC(1)",
       "sample_headlines": [
         "From diamonds to wine, luxury investments are in a downturn \u2014 but 'emotional dividends' are paying out"

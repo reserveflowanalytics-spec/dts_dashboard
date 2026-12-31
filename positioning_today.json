@@ -1,16 +1,16 @@
 {
-  "as_of": "2026-12-29",
-  "computed_at": "2026-12-30T22:02:04Z",
+  "as_of": "2026-12-30",
+  "computed_at": "2026-12-31T22:02:03Z",
   "bias": "BULLISH",
   "conviction": "technicals only",
-  "bias_reason": "SPX 7,393 above SMA20 7,250; long since 2026-12-17; fiscal regime Restrictive does not agree (reported, not acted on).",
-  "action": "Long since 2026-12-17 (7,197). Stop 7,231, trailing 200 points below the 7,431 highest close. The stop is the only exit; closes below SMA20 (7,250) do not exit.",
+  "bias_reason": "SPX 7,331 above SMA20 7,246; long since 2026-12-17; fiscal regime Restrictive does not agree (reported, not acted on).",
+  "action": "Long since 2026-12-17 (7,197). Stop 7,231, trailing 200 points below the 7,431 highest close. The stop is the only exit; closes below SMA20 (7,246) do not exit.",
   "stop": 7230.93,
   "signals": {
     "fiscal_regime": "Restrictive",
     "tech_regime": "bullish",
-    "tech_close": 7393.4,
-    "tech_sma20": 7249.9,
+    "tech_close": 7331.44,
+    "tech_sma20": 7246.26,
     "rs_conviction_level": "low",
     "rs_conviction_label": "Low \u2014 only 3/11 pairs aligned, mixed signals",
     "rs_aligned_pairs": "3/11",
@@ -21,19 +21,19 @@
     {
       "pair": "XLI/XLP",
       "rationale": "Industrials vs staples",
-      "roc_20d": 2.84
+      "roc_20d": 0.78
     }
   ],
   "underweight_pairs": [
     {
       "pair": "KRE/XLU",
       "rationale": "Regional banks vs utilities",
-      "roc_20d": -11.97
+      "roc_20d": -10.99
     },
     {
       "pair": "XLB/XLRE",
       "rationale": "Materials vs real estate",
-      "roc_20d": -6.26
+      "roc_20d": -6.67
     }
   ],
   "watch_upgrade": "Fiscal regime turns Supportive -> VERY BULLISH (label only)",
