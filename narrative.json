@@ -1,107 +1,85 @@
 {
   "dominant": "Iran / Middle East conflict",
-  "total_headlines": 65,
-  "fetched_at": "2026-12-31T22:01:44.867056+00:00",
+  "total_headlines": 53,
+  "fetched_at": "2027-01-01T22:01:25.958091+00:00",
   "topics": [
     {
       "topic": "Iran / Middle East conflict",
-      "count": 14,
-      "pct": 21.5,
-      "sources": "CNBC(7), Bloomberg(5), MarketWatch(1), FT(1)",
+      "count": 12,
+      "pct": 22.6,
+      "sources": "CNBC(6), FT(4), MarketWatch(2)",
       "sample_headlines": [
-        "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+        "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
+        "Will the Iran war end in 2027? Why experts see a prolonged standoff",
         "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
         "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
-        "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
-        "Your boss can put $5,400 toward your student loans in 2027. Here's what to know"
-      ]
-    },
-    {
-      "topic": "Equities / Market moves",
-      "count": 11,
-      "pct": 16.9,
-      "sources": "Bloomberg(4), CNBC(3), FT(3), MarketWatch(1)",
-      "sample_headlines": [
-        "Bombshell court ruling takes down one of crypto\u2019s hottest trades",
-        "From diamonds to wine, luxury investments are in a downturn \u2014 but 'emotional dividends' are paying out",
-        "China's stock market is headed for its worst year since 2022. Here\u2019s what to expect in 2027",
-        "How the stock market has been transformed heading into 2027",
-        "Copper surges after Trump imposes new tariff"
+        "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes"
       ]
     },
     {
       "topic": "AI / Tech",
-      "count": 8,
-      "pct": 12.3,
-      "sources": "CNBC(3), FT(3), MarketWatch(1), Bloomberg(1)",
-      "sample_headlines": [
-        "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
-        "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
-        "Google says the Gemini hack was material. It hasn\u2019t said why",
-        "Nvidia\u2019s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
-        "Groq seeks to dismiss lawsuit over $20bn Nvidia licensing deal"
-      ]
-    },
-    {
-      "topic": "Oil / Energy",
       "count": 7,
-      "pct": 10.8,
-      "sources": "Bloomberg(4), CNBC(2), FT(1)",
+      "pct": 13.2,
+      "sources": "FT(3), CNBC(2), MarketWatch(1), Bloomberg(1)",
       "sample_headlines": [
-        "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
-        "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
-        "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
-        "Emerging Stocks Clutch Fourth Year of Gains as Oil Heralds Risk",
-        "Stocks Slide as Oil Surges on Fresh War Worries"
+        "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+        "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
+        "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
+        "Hakeem Jeffries calls for pause of advanced AI models",
+        "AI giants must rapidly report safety breaches under US states\u2019 new laws"
       ]
     },
     {
-      "topic": "Fed / Rates / Inflation",
-      "count": 3,
-      "pct": 4.6,
-      "sources": "CNBC(1), FT(1), Bloomberg(1)",
+      "topic": "Equities / Market moves",
+      "count": 5,
+      "pct": 9.4,
+      "sources": "Bloomberg(3), CNBC(1), MarketWatch(1)",
       "sample_headlines": [
-        "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
-        "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
-        "Gold Set for Worst Year Since 2013 as War and Rate Hikes Bite"
+        "Bombshell court ruling takes down one of crypto\u2019s hottest trades",
+        "6 stocks that look attractive because they are beaten down by tax-loss selling",
+        "Indian Companies Raise $33.9 Billion Under RBI\u2019s Swap Window",
+        "Wall Street\u2019s 2027 Risks to Watch Span AI Chaos to Debt Crisis",
+        "How the Stock Market Crash in \u201987 Led to a Marriage Proposal"
       ]
     },
     {
       "topic": "China",
-      "count": 3,
-      "pct": 4.6,
-      "sources": "CNBC(3)",
+      "count": 4,
+      "pct": 7.5,
+      "sources": "CNBC(2), Bloomberg(2)",
       "sample_headlines": [
         "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
         "China's factory activity contracts for a third straight month",
-        "China's stock market is headed for its worst year since 2022. Here\u2019s what to expect in 2027"
+        "Ghana Picks Chinese Firm to Build $3 Billion Expressway",
+        "Chinese Court Declares Evergrande\u2019s Main Onshore Unit Bankrupt"
       ]
     },
     {
-      "topic": "Fiscal / Government spending",
+      "topic": "Oil / Energy",
       "count": 3,
-      "pct": 4.6,
-      "sources": "CNBC(1), FT(1), Bloomberg(1)",
+      "pct": 5.7,
+      "sources": "CNBC(3)",
       "sample_headlines": [
-        "This tiny Asian country is set to be the first to fly tourists in air taxis",
-        "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
-        "US Treasury Benchmark Ends the Year at Highest Level Since 1999"
+        "Energy investing outlook for 2027: Four themes to watch",
+        "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+        "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes"
       ]
     },
     {
       "topic": "Trade / Tariffs",
-      "count": 2,
-      "pct": 3.1,
-      "sources": "CNBC(1), FT(1)",
+      "count": 3,
+      "pct": 5.7,
+      "sources": "CNBC(2), Bloomberg(1)",
       "sample_headlines": [
+        "Trump hikes Canada auto tariffs to 35%",
         "Copper prices jump the most since July 2025 after Trump\u2019s 15% tariff",
-        "Copper surges after Trump imposes new tariff"
+        "Indonesia Launches New Export System to Boost Trade Oversight"
       ]
     },
     {
       "topic": "Crypto",
       "count": 2,
-      "pct": 3.1,
+      "pct": 3.8,
       "sources": "CNBC(2)",
       "sample_headlines": [
         "Bombshell court ruling takes down one of crypto\u2019s hottest trades",
@@ -109,12 +87,31 @@
       ]
     },
     {
-      "topic": "Recession / Slowdown",
+      "topic": "Fiscal / Government spending",
+      "count": 2,
+      "pct": 3.8,
+      "sources": "CNBC(1), MarketWatch(1)",
+      "sample_headlines": [
+        "This tiny Asian country is set to be the first to fly tourists in air taxis",
+        "6 stocks that look attractive because they are beaten down by tax-loss selling"
+      ]
+    },
+    {
+      "topic": "Fed / Rates / Inflation",
       "count": 1,
-      "pct": 1.5,
+      "pct": 1.9,
       "sources": "CNBC(1)",
       "sample_headlines": [
-        "From diamonds to wine, luxury investments are in a downturn \u2014 but 'emotional dividends' are paying out"
+        "The strongest El Ni\u00f1o in decades is set to push up shipping and food prices in 2027"
+      ]
+    },
+    {
+      "topic": "Recession / Slowdown",
+      "count": 1,
+      "pct": 1.9,
+      "sources": "FT(1)",
+      "sample_headlines": [
+        "Switzerland\u2019s surplus bankers: unemployment in sector hits record high"
       ]
     }
   ]
