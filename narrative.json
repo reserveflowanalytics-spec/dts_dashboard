@@ -1,117 +1,107 @@
 {
   "dominant": "Iran / Middle East conflict",
-  "total_headlines": 53,
-  "fetched_at": "2027-01-01T22:01:25.958091+00:00",
+  "total_headlines": 57,
+  "fetched_at": "2027-01-02T12:33:17.767764+00:00",
   "topics": [
     {
       "topic": "Iran / Middle East conflict",
-      "count": 12,
-      "pct": 22.6,
-      "sources": "CNBC(6), FT(4), MarketWatch(2)",
+      "count": 27,
+      "pct": 47.4,
+      "sources": "Bloomberg(10), CNBC(7), FT(7), MarketWatch(2), Google News(1)",
       "sample_headlines": [
-        "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
-        "Will the Iran war end in 2027? Why experts see a prolonged standoff",
+        "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
+        "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
+        "Oil prices could top $100 again, analysts say, amid fresh U.S. strikes on Iran",
         "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
-        "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
-        "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes"
-      ]
-    },
-    {
-      "topic": "AI / Tech",
-      "count": 7,
-      "pct": 13.2,
-      "sources": "FT(3), CNBC(2), MarketWatch(1), Bloomberg(1)",
-      "sample_headlines": [
-        "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
-        "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
-        "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
-        "Hakeem Jeffries calls for pause of advanced AI models",
-        "AI giants must rapidly report safety breaches under US states\u2019 new laws"
-      ]
-    },
-    {
-      "topic": "Equities / Market moves",
-      "count": 5,
-      "pct": 9.4,
-      "sources": "Bloomberg(3), CNBC(1), MarketWatch(1)",
-      "sample_headlines": [
-        "Bombshell court ruling takes down one of crypto\u2019s hottest trades",
-        "6 stocks that look attractive because they are beaten down by tax-loss selling",
-        "Indian Companies Raise $33.9 Billion Under RBI\u2019s Swap Window",
-        "Wall Street\u2019s 2027 Risks to Watch Span AI Chaos to Debt Crisis",
-        "How the Stock Market Crash in \u201987 Led to a Marriage Proposal"
-      ]
-    },
-    {
-      "topic": "China",
-      "count": 4,
-      "pct": 7.5,
-      "sources": "CNBC(2), Bloomberg(2)",
-      "sample_headlines": [
-        "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
-        "China's factory activity contracts for a third straight month",
-        "Ghana Picks Chinese Firm to Build $3 Billion Expressway",
-        "Chinese Court Declares Evergrande\u2019s Main Onshore Unit Bankrupt"
+        "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says"
       ]
     },
     {
       "topic": "Oil / Energy",
-      "count": 3,
-      "pct": 5.7,
-      "sources": "CNBC(3)",
+      "count": 11,
+      "pct": 19.3,
+      "sources": "Bloomberg(6), CNBC(4), MarketWatch(1)",
       "sample_headlines": [
+        "Oil prices could top $100 again, analysts say, amid fresh U.S. strikes on Iran",
         "Energy investing outlook for 2027: Four themes to watch",
         "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
-        "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes"
+        "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+        "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran"
+      ]
+    },
+    {
+      "topic": "AI / Tech",
+      "count": 5,
+      "pct": 8.8,
+      "sources": "CNBC(3), MarketWatch(1), FT(1)",
+      "sample_headlines": [
+        "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+        "Domain experts: How industry experience can help you land your dream AI job",
+        "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
+        "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
+        "Penguin Random House owner targets AI earnings boost"
       ]
     },
     {
       "topic": "Trade / Tariffs",
       "count": 3,
-      "pct": 5.7,
-      "sources": "CNBC(2), Bloomberg(1)",
+      "pct": 5.3,
+      "sources": "CNBC(2), FT(1)",
       "sample_headlines": [
         "Trump hikes Canada auto tariffs to 35%",
         "Copper prices jump the most since July 2025 after Trump\u2019s 15% tariff",
-        "Indonesia Launches New Export System to Boost Trade Oversight"
+        "Trump\u2019s $12bn critical minerals scheme struggles to land import deals"
+      ]
+    },
+    {
+      "topic": "China",
+      "count": 3,
+      "pct": 5.3,
+      "sources": "CNBC(1), FT(1), Bloomberg(1)",
+      "sample_headlines": [
+        "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+        "Western brands confront new reality in China",
+        "Ghana Picks Chinese Firm to Build $3 Billion Expressway"
+      ]
+    },
+    {
+      "topic": "Equities / Market moves",
+      "count": 3,
+      "pct": 5.3,
+      "sources": "Bloomberg(2), MarketWatch(1)",
+      "sample_headlines": [
+        "6 stocks that look attractive because they are beaten down by tax-loss selling",
+        "Iran Strikes Plunge Middle East Into Fresh Turmoil",
+        "Oil Perpetual Futures Soar on Crypto Platform After Iran Strikes"
+      ]
+    },
+    {
+      "topic": "Fed / Rates / Inflation",
+      "count": 2,
+      "pct": 3.5,
+      "sources": "CNBC(1), Bloomberg(1)",
+      "sample_headlines": [
+        "The strongest El Ni\u00f1o in decades is set to push up shipping and food prices in 2027",
+        "Hormuz Shipping Halts Again as Attacks on Iran Reignite Risk"
       ]
     },
     {
       "topic": "Crypto",
       "count": 2,
-      "pct": 3.8,
-      "sources": "CNBC(2)",
+      "pct": 3.5,
+      "sources": "MarketWatch(1), Bloomberg(1)",
       "sample_headlines": [
-        "Bombshell court ruling takes down one of crypto\u2019s hottest trades",
-        "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion"
+        "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+        "Oil Perpetual Futures Soar on Crypto Platform After Iran Strikes"
       ]
     },
     {
       "topic": "Fiscal / Government spending",
-      "count": 2,
-      "pct": 3.8,
-      "sources": "CNBC(1), MarketWatch(1)",
+      "count": 1,
+      "pct": 1.8,
+      "sources": "MarketWatch(1)",
       "sample_headlines": [
-        "This tiny Asian country is set to be the first to fly tourists in air taxis",
         "6 stocks that look attractive because they are beaten down by tax-loss selling"
-      ]
-    },
-    {
-      "topic": "Fed / Rates / Inflation",
-      "count": 1,
-      "pct": 1.9,
-      "sources": "CNBC(1)",
-      "sample_headlines": [
-        "The strongest El Ni\u00f1o in decades is set to push up shipping and food prices in 2027"
-      ]
-    },
-    {
-      "topic": "Recession / Slowdown",
-      "count": 1,
-      "pct": 1.9,
-      "sources": "FT(1)",
-      "sample_headlines": [
-        "Switzerland\u2019s surplus bankers: unemployment in sector hits record high"
       ]
     }
   ]
